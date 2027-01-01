@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Margin · upwraps</title>
+  <meta name="description" content="A whiteboard with an examiner beside it. It sets maths questions from GCSE to Further Maths, marks your answers and shows the working. Connect your own AI and it marks your handwriting too.">
+  <meta property="og:title" content="Margin: a whiteboard that marks your maths">
+  <meta name="theme-color" content="#0b0b0e">
+  <link rel="icon" href="../assets/icons/ti84-evo-ai.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Geist+Mono:wght@400..600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="margin.css">
+</head>
+<body class="dark">
+  <div id="board" tabindex="0" aria-label="Whiteboard">
+    <canvas id="ink"></canvas>
+    <div id="layer"></div>
+  </div>
+
+  <a class="home" href="../" aria-label="Back to upwraps">←</a>
+
+  <div class="bar" id="bar" role="toolbar" aria-label="Tools">
+    <button data-tool="boards" title="Boards (B)"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></button>
+    <span class="sep"></span>
+    <button data-tool="select" title="Select and move (S)"><svg viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.6L10 19z"/></svg></button>
+    <button data-tool="pen" class="on" title="Draw (D), tap again for thickness"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><i class="size" id="size-dot"></i></button>
+    <button data-tool="erase" title="Erase (E)"><svg viewBox="0 0 24 24"><path d="M8 20h12M4 15l8-9 7 7-5 6H9z"/></svg></button>
+    <button data-tool="text" title="Text (T)"><svg viewBox="0 0 24 24"><path d="M5 5h14M12 5v14M9 19h6"/></svg></button>
+    <button data-tool="math" title="Typed maths (M)"><svg viewBox="0 0 24 24"><path d="M17 5H7l6 7-6 7h10"/></svg></button>
+    <button data-tool="line" title="Line (L)"><svg viewBox="0 0 24 24"><path d="M5 19L19 5"/></svg></button>
+    <button data-tool="arrow" title="Arrow (A)"><svg viewBox="0 0 24 24"><path d="M5 19L19 5M10 5h9v9"/></svg></button>
+    <button data-tool="rect" title="Rectangle (R)"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="1.5"/></svg></button>
+    <span class="sep"></span>
+    <span class="swatches" id="swatches"></span>
+    <span class="sep"></span>
+    <button data-act="undo" title="Undo (Ctrl+Z)"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button>
+    <button data-act="redo" title="Redo (Ctrl+Y)"><svg viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 000 12h3"/></svg></button>
+    <button data-act="clear" title="Clear the board"><svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>
+    <span class="sep"></span>
+    <button data-act="image" title="Add a picture"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-9 8"/></svg></button>
+    <button data-act="export" title="Save as PNG (X)"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button>
+    <button data-act="grid" title="Grid: off, small, medium, large (G)"><svg viewBox="0 0 24 24"><path d="M4 9h16M4 15h16M9 4v16M15 4v16"/></svg></button>
+    <button data-act="theme" title="Light or dark (N)"><svg viewBox="0 0 24 24"><path d="M20 14A8 8 0 1110 4a6.5 6.5 0 0010 10z"/></svg></button>
+    <button data-act="full" title="Full screen (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <span class="sep"></span>
+    <button data-act="calc" title="Calculator (K)"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></button>
+    <button data-act="tutor" class="tutor-btn" title="Examiner (C)"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.5L12 15l-1.8-4.5L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .7-.8 2-.7-2-2-.7 2-.8z"/></svg><span>Examiner</span></button>
+  </div>
+
+  <div class="zoom"><button data-z="-1" aria-label="Zoom out">−</button><button data-z="0" id="zlabel" aria-label="Reset zoom">100%</button><button data-z="1" aria-label="Zoom in">+</button></div>
+
+  <aside class="panel" id="boards" hidden aria-label="Boards">
+    <header><b>Boards</b><button class="x" data-close>×</button></header>
+    <div class="list" id="board-list"></div>
+    <button class="btn" id="new-board">New board</button>
+    <p class="fine">Boards are saved in this browser only.</p>
+  </aside>
+
+  <aside class="panel wide" id="tutor" hidden aria-label="Examiner">
+    <header><b>Examiner</b><button class="x" data-close>×</button></header>
+    <nav class="tabs"><button class="on" data-tab="set">Questions</button><button data-tab="learn">Lessons</button><button data-tab="prog">Progress</button><button data-tab="ai">Your AI</button></nav>
+    <section data-pane="set">
+      <label class="fl"><span>Subject</span><select id="subject"></select></label>
+      <label class="fl"><span>Topic</span><select id="topic"></select></label>
+      <button class="btn main" id="set-q">Put a question on the board</button>
+      <p class="fine">It lands as a sheet where you're looking. Work it out on the board, type your final answer on the sheet, and press Mark.</p>
+      <div class="chat" id="chat"></div>
+      <form class="ask" id="ask"><input id="ask-in" placeholder="Ask about the question…" autocomplete="off"><button class="btn">Ask</button></form>
+    </section>
+    <section data-pane="learn" hidden><div id="lessons"></div></section>
+    <section data-pane="prog" hidden><div id="progress"></div><button class="btn" id="reset-prog">Start again</button></section>
+    <section data-pane="ai" hidden>
+      <p>Margin marks typed answers on its own. Connect an AI you already pay for and it can also read your handwriting, mark your working line by line and answer questions.</p>
+      <label class="fl"><span>Provider</span><select id="ai-prov"><option value="anthropic">Claude (Anthropic)</option><option value="openai">OpenAI</option><option value="gemini">Gemini (Google)</option><option value="local">A server on my computer</option></select></label>
+      <label class="fl" id="ai-url-l" hidden><span>Server address</span><input id="ai-url" placeholder="http://localhost:11434/v1"></label>
+      <label class="fl"><span>Model</span><input id="ai-model"></label>
+      <label class="fl" id="ai-key-l"><span>API key</span><input id="ai-key" type="password" autocomplete="off" placeholder="Paste a key"></label>
+      <div class="row"><button class="btn main" id="ai-save">Save</button><button class="btn" id="ai-forget">Forget it</button></div>
+      <p class="fine">The key stays in this browser and goes straight to the company you picked. upwraps never sees it. Use a key with a spending limit.</p>
+    </section>
+  </aside>
+
+  <div class="calc" id="calc" hidden>
+    <header><b>Calculator</b><button class="x" data-close>×</button></header>
+    <input id="calc-in" placeholder="e.g. sqrt(2)*sin(30)" autocomplete="off" spellcheck="false">
+    <output id="calc-out">0</output>
+    <div class="keys" id="calc-keys"></div>
+    <label class="deg"><input type="checkbox" id="calc-deg" checked> Degrees</label>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <input type="file" id="file" accept="image/*" hidden>
+
+  <div class="intro" id="intro" hidden>
+    <div class="card">
+      <h1>Margin</h1>
+      <p>A whiteboard with an examiner beside it. Ask for a question, work it out in the margin, and get marked with the full working shown.</p>
+      <p class="fine">Draw with a mouse, pen or finger. Scroll to move, pinch or Ctrl + scroll to zoom. Press C for the examiner.</p>
+      <div class="row"><button class="btn main" id="intro-go">Give me a question</button><button class="btn" id="intro-skip">Just a board</button></div>
+    </div>
+  </div>
+
+  <script src="qs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

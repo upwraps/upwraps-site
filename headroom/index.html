@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Headroom · upwraps</title>
+  <meta name="description" content="How fast could a block world run on your PC? Pick from 45 CPUs, 43 graphics cards, 11 memory kits and 6 drives, see the limits drawn to scale, then test your own browser.">
+  <meta property="og:title" content="Headroom: how fast could a block world run?">
+  <meta property="og:description" content="45 CPUs, 43 graphics cards, every limit drawn to scale, and a live test in your browser.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/icons/sites.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="headroom.css">
+</head>
+<body>
+  <nav class="top">
+    <a class="brand" href="../">upwraps</a>
+    <a href="#top">Headroom</a>
+    <a href="#machine">The machine</a>
+    <a href="#chunks">The limits</a>
+    <a href="#test">Test yours</a>
+    <a href="#table">Every build</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <canvas id="map" aria-hidden="true"></canvas>
+    <div class="hero-text">
+      <p class="kicker">Headroom</p>
+      <h1>How fast could a block world run on your PC?</h1>
+      <p class="lede">Every box is the new ground one machine can make in a single game tick, a twentieth of a second, drawn to scale. The white box is how most games do it today. The orange boxes are what the same parts could do on paper.</p>
+    </div>
+    <div class="tags" id="tags"></div>
+    <p class="legend"><span><i class="k-w"></i>how games do it now</span><span><i class="k-o"></i>on paper</span><span><i class="k-c"></i>what fits through the pipe</span><span>one square = one chunk, 16 × 16 blocks</span></p>
+  </header>
+
+  <form class="pick" id="pick" aria-label="Pick your parts">
+    <label><span>CPU</span><select id="cpu"></select></label>
+    <label><span>Graphics</span><select id="gpu"></select></label>
+    <label><span>Memory</span><select id="ram"></select></label>
+    <label class="sm"><span>Size</span><select id="gb"></select></label>
+    <label><span>Drive</span><select id="disk"></select></label>
+    <label class="sm"><span>Ready-made</span><select id="preset"><option value="">Pick one</option></select></label>
+  </form>
+
+  <main>
+    <section class="big" id="headline"></section>
+
+    <section id="machine">
+      <p class="num">01</p>
+      <h2>The machine</h2>
+      <p class="intro">The chips are drawn by how many sums they can do each second, and the lines between them by how many gigabytes a second can travel down them, all to the same scale. The thin lines are the problem.</p>
+      <div class="pipes" id="pipes"></div>
+      <p class="note" id="pipe-note"></p>
+    </section>
+
+    <section id="wait">
+      <p class="num">02</p>
+      <h2>The wait</h2>
+      <p class="intro">A core asks for a number and waits for it to arrive. Real times are too short to feel, so here everything runs a billion times slower: one nanosecond becomes one second.</p>
+      <div class="ladder" id="ladder"></div>
+      <div class="grid-wait"><canvas id="cycles" aria-label="Cycles spent waiting for memory"></canvas><div class="wait-side" id="wait-side"></div></div>
+    </section>
+
+    <section id="chunks">
+      <p class="num">03</p>
+      <h2>The limits</h2>
+      <p class="intro">Making new land is the heaviest job a block game has. One chunk here is 16 × 16 × 384 blocks shaped from layers of 3D noise, about 12 million sums for the land, plus about 18 million more for caves, ores, trees and light, which are harder to split up.</p>
+      <div class="bars" id="bars"></div>
+      <div class="facts" id="facts"></div>
+    </section>
+
+    <section id="test">
+      <p class="num">04</p>
+      <h2>Test yours</h2>
+      <p class="intro">This runs a real test chunk in your browser: three layers of noise for every one of its 98,304 blocks. First on one core, then on every core it can get, then on your graphics card if the browser allows WebGPU.</p>
+      <div class="test">
+        <button class="go" id="run" type="button">Run the test</button>
+        <div class="runs" id="runs">
+          <div class="run" data-k="one"><b>One core</b><span>–</span><small>chunks a second</small></div>
+          <div class="run" data-k="all"><b>Every core</b><span>–</span><small>chunks a second</small></div>
+          <div class="run" data-k="gpu"><b>Graphics card</b><span>–</span><small>chunks a second</small></div>
+        </div>
+        <p class="note" id="test-note">It takes about eight seconds and works the fans a little.</p>
+      </div>
+    </section>
+
+    <section id="room">
+      <p class="num">05</p>
+      <h2>Room to keep it</h2>
+      <p class="intro">Speed is half of it. Everything you can see has to sit in memory, and everything you draw has to sit on the graphics card.</p>
+      <div class="cards3" id="room-cards"></div>
+      <div class="faces" id="faces"></div>
+    </section>
+
+    <section id="frame">
+      <p class="num">06</p>
+      <h2>The frame</h2>
+      <p class="intro">The screen sets its own deadline. Miss it and the picture stutters. The graphics card fills pixels absurdly fast; the slow part is the CPU telling it what to draw, one request at a time.</p>
+      <div class="hz" id="hz"></div>
+    </section>
+
+    <section id="table">
+      <p class="num">07</p>
+      <h2>Every build</h2>
+      <p class="intro">Twenty-two machines, from a Steam Deck to a server rack, all worked out the same way. Tap a column to sort it and a row to load it into the picker.</p>
+      <div class="tablewrap"><table id="builds"></table></div>
+    </section>
+
+    <section id="how">
+      <p class="num">08</p>
+      <h2>How the numbers are made</h2>
+      <div class="how" id="how-list"></div>
+    </section>
+  </main>
+
+  <footer><a href="../">upwraps</a><span>Headroom is a thought experiment. Part figures are the makers' own, rounded; nothing here is a promise about any real game.</span></footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

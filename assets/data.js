@@ -26,36 +26,8 @@ window.SITE = {
      The buttons themselves are made at the bottom of this file. */
   projects: [
     {
-      name: "Dihrill",
-      desc: "My Minecraft mod for Horizon, the Rust edition. It follows ore veins, digs tunnels and vertical shafts, and checks the terrain before it breaks anything.",
-      accent: "#8950c7",
-      tags: ["Rust", "Python"],
-      visual: "block",
-      page: ["dihrill"],
-      repo: "https://github.com/upwraps/dihrill",
-      more: [{ label: "Download v0.9.4", url: "https://github.com/upwraps/dihrill/releases/latest" }],
-    },
-    {
-      name: "Endfeather",
-      desc: "A light Discord client for Windows, built on Feathercord with the Endcord mod inside. It runs on the WebView2 that ships with Windows instead of bundling Chromium, so it uses very little RAM, and it parks in the tray, blocks telemetry and loads Endcord's plugins and themes.",
-      accent: "#c084fc",
-      tags: ["C#"],
-      visual: "endfeather",
-      page: ["endfeather"],
-      io: "Endfeather",
-      repo: "https://github.com/upwraps/Endfeather",
-    },
-    {
-      name: "TI-84 Evo AI",
-      desc: "An offline AI helper that runs on the TI-84 Evo itself, in its Python app. It solves equations, takes derivatives and integrals, converts units, does statistics and explains about 50 school topics. Fan project, not affiliated with Texas Instruments.",
-      accent: "#38bdf8",
-      tags: ["Python"],
-      visual: "calc",
-      page: ["ti84-evo-ai","ti84","ti-84-evo-ai","ti84-evo"],
-      repo: "https://github.com/upwraps/ti84-evo-ai",
-    },
-    {
       name: "Tern",
+      short: "Private desktop browser with vertical tabs and blocking",
       desc: "A lean, private desktop browser for Windows, macOS and Linux. Vertical tabs, workspaces and split view, with ad, tracker and malware blocking, HTTPS-only mode and a proxy tunnel built in.",
       accent: "#a78bfa",
       tags: ["JS", "HTML", "CSS"],
@@ -65,16 +37,8 @@ window.SITE = {
       repo: "https://github.com/upwraps/tern-browser",
     },
     {
-      name: "Stratus",
-      desc: "A block-building game you play in your browser, on WebGPU. A reskinned fork of Web Horizon, the Rust rewrite of Minecraft: Java Edition, with a new sky-and-clouds look and one-step Cloudflare deploys.",
-      accent: "#7dd3fc",
-      tags: ["Rust"],
-      visual: "island",
-      page: ["stratus"],
-      repo: "https://github.com/upwraps/stratus",
-    },
-    {
       name: "Nimbus Studio",
+      short: "A full IDE in the browser, with live preview",
       desc: "A full IDE that runs entirely in your browser. Monaco editor, live preview with live reload, a console, an error list, project templates and local folders, with no backend and nothing to install.",
       accent: "#3b82f6",
       tags: ["TS", "CSS"],
@@ -85,16 +49,29 @@ window.SITE = {
     },
     {
       name: "Metro Atlas",
+      short: "Rank 51 metros by skyline, hotels and votes",
       desc: "An explorer for the Metropolitan Prestige Index. Re-weight the ranking, compare 51 metros, and browse 5,158 skyscrapers, 638 hotels and community votes.",
       accent: "#7ba7e1",
       tags: ["JS", "HTML", "CSS"],
       visual: "skyline",
       io: "metro-atlas",
       repo: "https://github.com/upwraps/metro-atlas",
-      ioOnly: true, /* just its github.io page */
+      ioOnly: true, /* its github.io page, plus a way into Little City */
+      more: [{ label: "Build a metro in Little City", url: "/upwraps-site/sites/little-city/?size=metropolis" }],
+    },
+    {
+      name: "up's ai",
+      short: "Use Discord as your own bot, in a fast Windows app",
+      desc: "Use Discord as your own bot, in a fast Windows app drawn on the GPU with no browser inside. Servers, DMs, threads, settings and moderation all go through the bot's normal token, so there's no self-botting. A Claude panel can read and act through the bot and keeps your todos, bugs and ideas.",
+      accent: "#e8559b",
+      tags: ["Rust", "JS"],
+      visual: "upai",
+      page: ["up-ai"],
+      repo: "https://github.com/upwraps/up-ai",
     },
     {
       name: "Drift & Veyra",
+      short: "Change your phone's location, iPhone and Android",
       desc: "Location spoofers for both phones. Drift changes your iPhone's GPS on the iPhone itself, with no jailbreak, cable or subscription. Veyra does the same on Android. Pick a place and your phone reports it as your location.",
       accent: "#22d3ee",
       tags: ["Swift", "Kotlin"],
@@ -106,6 +83,7 @@ window.SITE = {
     },
     {
       name: "Rooq+",
+      short: "Free chess with human-like bots and unlimited reviews",
       desc: "A free chess site with bots that play like real people at each level, game reviews with no daily limit, puzzles, lessons, an opening library and online games. No ads and no paid tier. My copy of Rooq (GPL-3.0) that builds on Windows and macOS, runs its scripts in any shell and checks every push in CI.",
       accent: "#e8c07a",
       tags: ["TypeScript", "Svelte"],
@@ -115,13 +93,62 @@ window.SITE = {
       more: [{ label: "Download source", url: "rooq-plus/download" }],
     },
     {
-      name: "up's ai",
-      desc: "Use Discord as your own bot, in a fast Windows app drawn on the GPU with no browser inside. Servers, DMs, threads, settings and moderation all go through the bot's normal token, so there's no self-botting. A Claude panel can read and act through the bot and keeps your todos, bugs and ideas.",
-      accent: "#e8559b",
-      tags: ["Rust", "JS"],
-      visual: "upai",
-      page: ["up-ai"],
-      repo: "https://github.com/upwraps/up-ai",
+      name: "Dihrill",
+      short: "Mining mod for Horizon that follows ore veins",
+      desc: "My Minecraft mod for Horizon, the Rust edition. It follows ore veins, digs tunnels and vertical shafts, and checks the terrain before it breaks anything.",
+      accent: "#8950c7",
+      tags: ["Rust", "Python"],
+      visual: "block",
+      page: ["dihrill"],
+      repo: "https://github.com/upwraps/dihrill",
+      more: [{ label: "Download v0.9.4", url: "https://github.com/upwraps/dihrill/releases/latest" }],
+    },
+    {
+      name: "Endfeather",
+      short: "Light Discord client for Windows that barely uses RAM",
+      desc: "A light Discord client for Windows, built on Feathercord with the Endcord mod inside. It runs on the WebView2 that ships with Windows instead of bundling Chromium, so it uses very little RAM, and it parks in the tray, blocks telemetry and loads Endcord's plugins and themes.",
+      accent: "#c084fc",
+      tags: ["C#"],
+      visual: "endfeather",
+      page: ["endfeather"],
+      io: "Endfeather",
+      repo: "https://github.com/upwraps/Endfeather",
+    },
+    {
+      name: "TI-84 Evo AI",
+      short: "Offline AI helper on the TI-84 Evo",
+      desc: "An offline AI helper that runs on the TI-84 Evo itself, in its Python app. It solves equations, takes derivatives and integrals, converts units, does statistics and explains about 50 school topics. Fan project, not affiliated with Texas Instruments.",
+      accent: "#38bdf8",
+      tags: ["Python"],
+      visual: "calc",
+      page: ["ti84-evo-ai","ti84","ti-84-evo-ai","ti84-evo"],
+      repo: "https://github.com/upwraps/ti84-evo-ai",
+    },
+    {
+      name: "Stratus",
+      short: "Block-building in the browser on WebGPU",
+      desc: "A block-building game you play in your browser, on WebGPU. A reskinned fork of Web Horizon, the Rust rewrite of Minecraft: Java Edition, with a new sky-and-clouds look and one-step Cloudflare deploys.",
+      accent: "#7dd3fc",
+      tags: ["Rust"],
+      visual: "island",
+      page: ["stratus"],
+      repo: "https://github.com/upwraps/stratus",
+    },
+    {
+      name: "Headroom",
+      short: "How fast a block world could run on your PC",
+      desc: "How fast could a block world run on your PC? Pick from 45 CPUs, 43 graphics cards, 11 memory kits and 6 drives, see every limit drawn to scale, compare 22 ready-made machines, then run a live test in your own browser.",
+      accent: "#ff9a3c",
+      tags: ["JS", "HTML", "CSS"],
+      links: [{ label: "upwraps.pages.dev/headroom", url: "/upwraps-site/headroom/", accent: "#ff9a3c" }],
+    },
+    {
+      name: "Margin",
+      short: "A whiteboard that sets and marks maths questions",
+      desc: "A whiteboard with an examiner beside it. It sets questions on 19 topics from GCSE to Further Maths, marks your answer and shows the full working. Connect your own AI and it reads your handwriting too.",
+      accent: "#8b7cff",
+      tags: ["JS", "HTML", "CSS"],
+      links: [{ label: "upwraps.pages.dev/margin", url: "/upwraps-site/margin/", accent: "#8b7cff" }],
     },
   ],
 
@@ -236,6 +263,8 @@ window.SITE = {
     {
       name: "Little City",
       accent: "#ffb454",
+      tags: ["JS", "GLSL", "HTML"],
+      more: "Start a town, a city or a metropolis on hills, lakes or coast. Then drive a sports car through it, open City Hack in upwrapOS to take over the lights, or watch a real day pass in ten seconds.",
       visual: "city",
       url: "little-city/",
       desc: "A whole seaside city in one browser tab, different every time. Fly over it, ride along with the traffic, walk its furnished top floors, or watch it go up floor by floor in real time.",
@@ -243,10 +272,13 @@ window.SITE = {
         { label: "Visit Little City", url: "little-city/", accent: "#ffb454" },
         { label: "Play now", url: "sites/little-city/", accent: "#d4d4d8" },
         { label: "Read the guide", url: "little-city/guide/", accent: "#d4d4d8" },
+        { label: "Rank real metros in Metro Atlas", url: "https://upwraps.github.io/metro-atlas/", accent: "#7ba7e1" },
       ],
     },
     {
       name: "upwrapOS",
+      short: "A desktop in your browser, with every app as a window",
+      tags: ["JS"],
       accent: "#38bdf8",
       visual: "os",
       url: "upwrapos/",
@@ -260,6 +292,8 @@ window.SITE = {
 
   siteHub: {
     name: "/upwraps-site/sites",
+      short: "Free games, tools and simulations, one page each",
+      tags: ["JS"],
     accent: "#a3e635",
     desc: "{n} free games, tools, simulations and sound toys that all run in your browser, with no sign-up, no ads and nothing to install. Everything has its own page you can link to, and upwrapOS runs the lot as a desktop with windows.",
     cats: [
@@ -278,6 +312,8 @@ window.SITE = {
   // the Roblox games stop, right after /sites. The full page is /games/
   games: {
     name: "Games",
+      short: "Two Roblox games in the making",
+      tags: ["Luau"],
     accent: "#ff9d3c",
     desc: "We're making two Roblox games. Neither is out yet, but you can see both, and work a shift at the TVA desk right in your browser.",
     list: [
@@ -305,7 +341,7 @@ window.SITE = {
 };
 
 /* Project pages on this site. sites/build.js writes this line from the folders it finds, so a new one gets its link by itself */
-SITE.pages = ["endfeather","nimbus-studio","rooq-plus","stratus","tern","ti84-evo-ai"];
+SITE.pages = ["endfeather","headroom","margin","nimbus-studio","rooq-plus","stratus","tern","ti84-evo-ai"];
 /* Two links each: the page here, and the GitHub repo (Metro Atlas: only its github.io page) */
 (() => {
   const plain = "#d4d4d8", bare = (u) => u.replace(/^https:\/\//, "").replace(/\/$/, "");
@@ -318,7 +354,7 @@ SITE.pages = ["endfeather","nimbus-studio","rooq-plus","stratus","tern","ti84-ev
   };
   for (const p of SITE.projects) {
     if (p.parts) { for (const q of p.parts) q.links = both(q, q.accent); p.links = p.parts.flatMap((q) => q.links); }
-    else if (p.repo) p.links = [...both(p, p.accent), ...(p.ioOnly ? [] : p.more || []).map((m) => ({ ...m, accent: plain }))];
+    else if (p.repo) p.links = [...both(p, p.accent), ...(p.more || []).map((m) => ({ ...m, accent: plain }))];
     if (p.links) { p.link = p.links[0].url; p.domain = p.links[0].label; }
     /* anything with a page of its own is listed under Sites too */
     for (const q of p.parts || [p]) if ((q.links || p.links) && (q.ioOnly || (q.links || p.links)[0].url[0] === "/")) { const L = q.links || p.links, i = SITE.sites.findIndex((s) => !s.url), s = { name: q.name, desc: L[0].label, url: L[0].url, accent: q.accent, also: L[0].url[0] === "/" ? L[1] : null }; i < 0 ? SITE.sites.push(s) : SITE.sites.splice(i, 0, s); }

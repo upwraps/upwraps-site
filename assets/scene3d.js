@@ -108,7 +108,9 @@ function grassBlock() {
 function calculator(accent) {
   const W = 1, H = 2.15, D = 0.14, z0 = D / 2;
   const g = new THREE.Group();
-  g.add(rbox(W, H, D, 0.1, std({ color: 0x23262d, roughness: 0.42, metalness: 0.15 }), 6));
+  g.add(rbox(W, H, D, 0.1, new THREE.MeshPhysicalMaterial({ color: 0x17191f, roughness: 0.38, metalness: 0.2, clearcoat: 1, clearcoatRoughness: 0.18 }), 8));
+  const band = rbox(W + 0.018, H + 0.018, D * 0.62, 0.11, std({ color: 0xa7adb6, roughness: 0.28, metalness: 0.92 }), 8); band.position.z = -0.012; g.add(band);
+  const plate = rbox(W - 0.05, H * 0.56, 0.012, 0.06, new THREE.MeshPhysicalMaterial({ color: 0x20232b, roughness: 0.5, metalness: 0.1, clearcoat: 0.6, clearcoatRoughness: 0.4 }), 4); plate.position.set(0, -0.445, z0 + 0.001); g.add(plate);
   // printed face: bezel, brand, small 2nd/alpha labels above keys
   const PX = 1100, s = PX / W;
   const keys = [];
@@ -134,7 +136,8 @@ function calculator(accent) {
     c.fillStyle = "rgba(0,0,0,0)"; c.clearRect(0, 0, w, h);
     // screen bezel
     rr(c, X(-0.46), Y(0.99), 0.92 * s, 0.7 * s, 26); c.fillStyle = "#0b0c0f"; c.fill();
-    txt(c, "TI-84 Evo", X(-0.44), Y(1.025), F(800, 34), "#e8eaee");
+    txt(c, "TI-84 Evo", X(-0.44), Y(1.025), F(800, 36), "#f4f5f8");
+    txt(c, "COLOR · PYTHON · AI", X(-0.44), Y(-1.03), F(700, 18), "rgba(255,255,255,.35)");
     txt(c, "PYTHON", X(0.44), Y(1.025), F(700, 22), accent, "right");
     // key area divider
     c.fillStyle = "rgba(255,255,255,.05)"; c.fillRect(X(-0.47), Y(0.275), 0.94 * s, 2);
@@ -156,10 +159,18 @@ function calculator(accent) {
   const steps = []; { let tt = 0.6; for (const [q] of Q) { steps.push([tt, tt + q.length * KS]); tt += q.length * KS + 1.4; } steps.total = tt + 2.2; }
   const keyFor = (ch) => /[0-9]/.test(ch) ? ch : ch === "x" ? "X,T,θ,n" : ch === "^" ? "^" : ch === "+" ? "+" : ch === "-" ? "−" : ch === "(" ? "(" : ch === ")" ? ")" : ch === "." ? "." : /[a-z=]/.test(ch) ? "alpha" : null;
   const scr = canvasTex(1024, 760, (c, w, h, T = 99) => {
-    c.fillStyle = "#f6f7f9"; c.fillRect(0, 0, w, h);
-    c.fillStyle = "#2d3138"; c.fillRect(0, 0, w, 54);
-    txt(c, "PYTHON SHELL", 22, 37, M(600, 24), "#e6e6e6");
-    txt(c, "EVOAI.py", w - 120, 37, M(600, 24), "#9fd8ff", "right");
+    const bg = c.createLinearGradient(0, 0, 0, h); bg.addColorStop(0, "#0d1220"); bg.addColorStop(1, "#070a12"); c.fillStyle = bg; c.fillRect(0, 0, w, h);
+    const bar = c.createLinearGradient(0, 0, w, 0); bar.addColorStop(0, "#1c2740"); bar.addColorStop(1, "#13192a"); c.fillStyle = bar; c.fillRect(0, 0, w, 54);
+    txt(c, "EVO AI", 22, 37, F(800, 26), "#ffffff"); txt(c, "python shell", 124, 37, M(500, 22), "#7d8aa8");
+    txt(c, "RAD  AUTO", w - 120, 37, M(600, 20), "#9fd8ff", "right");
+    /* the graph of the first answer, y = x² − 5x + 6, with its two roots lit */
+    const gx = 640, gy = 76, gw = 360, gh = 300; rr(c, gx, gy, gw, gh, 16); c.fillStyle = "rgba(255,255,255,.035)"; c.fill();
+    c.strokeStyle = "rgba(160,180,220,.12)"; c.lineWidth = 1; for (let i = 1; i < 6; i++) { c.beginPath(); c.moveTo(gx + (i * gw) / 6, gy + 8); c.lineTo(gx + (i * gw) / 6, gy + gh - 8); c.stroke(); c.beginPath(); c.moveTo(gx + 8, gy + (i * gh) / 6); c.lineTo(gx + gw - 8, gy + (i * gh) / 6); c.stroke(); }
+    const PX2 = (x) => gx + 20 + ((x + 0.5) / 6) * (gw - 40), PY2 = (y) => gy + gh * 0.72 - y * 38;
+    c.strokeStyle = "rgba(220,230,255,.45)"; c.lineWidth = 2; c.beginPath(); c.moveTo(gx + 12, PY2(0)); c.lineTo(gx + gw - 12, PY2(0)); c.stroke(); c.beginPath(); c.moveTo(PX2(0), gy + 12); c.lineTo(PX2(0), gy + gh - 12); c.stroke();
+    c.strokeStyle = accent; c.lineWidth = 5; c.shadowColor = accent; c.shadowBlur = 14; c.beginPath(); for (let i = 0; i <= 60; i++) { const x = -0.3 + (i / 60) * 5.6, y = x * x - 5 * x + 6; i ? c.lineTo(PX2(x), PY2(y)) : c.moveTo(PX2(x), PY2(y)); } c.stroke(); c.shadowBlur = 0;
+    for (const r of [2, 3]) { c.fillStyle = "#ffd166"; c.beginPath(); c.arc(PX2(r), PY2(0), 8, 0, 7); c.fill(); }
+    txt(c, "y = x² − 5x + 6", gx + 18, gy + 34, M(600, 22), "#c7d2fe");
     rr(c, w - 90, 16, 54, 24, 5); c.strokeStyle = "#e6e6e6"; c.lineWidth = 3; c.stroke(); c.fillStyle = "#7ee787"; c.fillRect(w - 86, 20, 38, 16);
     const ph = T >= 99 ? 1e9 : T % steps.total, L = []; pressed = null;
     let caret = true;
@@ -167,9 +178,9 @@ function calculator(accent) {
       if (ph < s1) { const n = Math.floor((ph - s0) / KS); L.push(["> ", q.slice(0, n) + (Math.floor(T * 3) % 2 ? "_" : " ")]); pressed = keyFor(q[n]); caret = false; return; }
       L.push(["> ", q]); if (ph < s1 + 0.3) pressed = "enter"; if (ph >= s1 + 0.35) L.push(["", a]); else caret = false; });
     if (caret) L.push(["> ", Math.floor(T * 3) % 2 || T >= 99 ? "_" : ""]);
-    L.forEach(([p, t], i) => { const y = 112 + i * 62; if (p) { txt(c, p, 26, y, M(600, 36), accent); txt(c, t, 66, y, M(500, 36), "#16181d"); } else txt(c, t, 66, y, M(700, 36), "#0b6bcb"); });
-    c.fillStyle = "#dfe3e8"; c.fillRect(0, h - 70, w, 70);
-    ["Fns…", "a A #", "Tools", "Editor", "Files"].forEach((l, i) => { rr(c, 10 + i * 202, h - 60, 190, 50, 8); c.fillStyle = i === 2 ? "#2d3138" : "#fff"; c.fill(); txt(c, l, 105 + i * 202, h - 26, F(700, 26), i === 2 ? "#fff" : "#2d3138", "center"); });
+    L.slice(-9).forEach(([p, t], i) => { const y = 112 + i * 58; if (p) { txt(c, p, 26, y, M(700, 34), accent); txt(c, t, 64, y, M(500, 34), "#e8ecf6"); } else txt(c, t, 64, y, M(700, 34), "#7ee7b8"); });
+    c.fillStyle = "#121829"; c.fillRect(0, h - 70, w, 70);
+    ["Fns", "a A #", "Tools", "Editor", "Files"].forEach((l, i) => { rr(c, 10 + i * 202, h - 60, 190, 50, 12); c.fillStyle = i === 2 ? accent : "rgba(255,255,255,.07)"; c.fill(); txt(c, l, 105 + i * 202, h - 26, F(700, 25), i === 2 ? "#06121f" : "#c9d1e4", "center"); });
     const gl = c.createLinearGradient(0, 0, w, h); gl.addColorStop(0, "rgba(255,255,255,.16)"); gl.addColorStop(0.45, "rgba(255,255,255,0)"); c.fillStyle = gl; c.fillRect(0, 0, w, h);
   }, { live: true });
   const screen = new THREE.Mesh(roundedPlane(0.84, 0.624, 0.02), unlit(scr));
@@ -178,7 +189,7 @@ function calculator(accent) {
   // real keys: rounded caps with labels from one atlas
   const CW = 256, CH = 128, PER = 8;
   const all = [...keys, ...["▲", "◀", "▶", "▼"].map((l, i) => ({ l, kind: "arrow", x: 0.28 + [0, -0.1, 0.1, 0][i], y: 0.06 + [0.1, 0, 0, -0.1][i], w: 0.09, h: 0.075 }))];
-  const COL = { fn: ["#d4d7dd", "#1b1d22"], dark: ["#33373f", "#f3f4f6"], op: ["#3d424c", "#ffffff"], num: ["#eceef2", "#16181d"], blue: ["#2b8fd6", "#ffffff"], green: ["#3da155", "#ffffff"], arrow: ["#2b2e35", "#e5e7eb"] };
+  const COL = { fn: ["#8d939e", "#0d0f13"], dark: ["#2a2e37", "#f3f4f6"], op: [accent, "#06121f"], num: ["#f3f4f7", "#14161b"], blue: ["#3a9bea", "#ffffff"], green: ["#46b866", "#ffffff"], arrow: ["#30343d", "#e5e7eb"] };
   const atlasH = Math.ceil(all.length / PER) * CH;
   const atlas = canvasTex(CW * PER, atlasH, (c) => all.forEach((k, i) => {
     const x = (i % PER) * CW, y = Math.floor(i / PER) * CH, [bg, fg] = COL[k.kind];
@@ -189,8 +200,8 @@ function calculator(accent) {
   const mats = {}, capOf = {};
   all.forEach((k, i) => {
     const [bg] = COL[k.kind];
-    mats[k.kind] ||= std({ color: bg, roughness: k.kind === "num" ? 0.35 : 0.45, metalness: 0.05 });
-    const cap = rbox(k.w, k.h, 0.05, 0.022, mats[k.kind], 3);
+    mats[k.kind] ||= new THREE.MeshPhysicalMaterial({ color: bg, roughness: k.kind === "num" ? 0.3 : 0.4, metalness: 0.02, clearcoat: 0.8, clearcoatRoughness: 0.25 });
+    const cap = rbox(k.w, k.h, 0.05, Math.min(k.w, k.h) * 0.42, mats[k.kind], 5);
     cap.position.set(k.x, k.y, z0 + 0.025); g.add(cap);
     const geo = new THREE.PlaneGeometry(k.w * 0.82, k.h * 0.72), uv = geo.attributes.uv;
     const u0 = (i % PER) / PER, v1 = 1 - Math.floor(i / PER) * CH / atlasH, du = 1 / PER, dv = CH / atlasH;
@@ -838,39 +849,41 @@ function vinyl(accent) {
    collage: [x, y] as a fraction of the view, h = height as a fraction of the view height,
             z depth, rotation [rx, ry, rz]
    =================================================================== */
+/* The collage is a pile, not a grid: big pieces stacked front to back, each on its own depth so nothing
+   passes through anything else. The nearer a piece, the further it swings with the cursor. */
 const COLLAGE = {
-  island: { at: [-0.395, 0.25], h: 0.225, w: 0.178, z: 0, rot: [0.05, 0.25, 0] },
-  endfeather: { at: [-0.215, 0.25], h: 0.225, w: 0.178, z: 0, rot: [0.08, 0.2, 0] },
-  ghoul: { at: [-0.035, 0.25], h: 0.21, w: 0.178, z: 0, rot: [0.05, -0.45, 0] },
-  tern: { at: [0.145, 0.25], h: 0.225, w: 0.178, z: 0, rot: [0.08, -0.25, 0] },
-  chess: { at: [0.32, 0.25], h: 0.17, w: 0.178, z: 0, rot: [0.35, -0.4, 0] },
-  phone: { at: [-0.395, -0.005], h: 0.225, w: 0.178, z: 0, rot: [-0.1, 0.35, 0.12] },
-  calc: { at: [-0.215, -0.005], h: 0.235, w: 0.178, z: 0, rot: [0.08, 0.2, -0.04] },
-  city: { at: [-0.035, -0.005], h: 0.25, w: 0.205, z: 0, rot: [0, 0, 0] },
-  os: { at: [0.145, -0.005], h: 0.225, w: 0.185, z: 0, rot: [0.06, -0.15, 0] },
-  ide: { at: [0.32, -0.005], h: 0.225, w: 0.178, z: 0, rot: [0.06, -0.25, 0] },
-  sphere: { at: [-0.395, -0.265], h: 0.225, w: 0.178, z: 0, rot: [0, 0, 0] },
-  block: { at: [-0.215, -0.265], h: 0.135, w: 0.178, z: 0, rot: [0.45, -0.7, 0] },
-  desk: { at: [-0.035, -0.265], h: 0.17, w: 0.178, z: 0, rot: [0.12, -0.35, 0] },
-  skyline: { at: [0.145, -0.265], h: 0.19, w: 0.178, z: 0, rot: [0.25, -0.3, 0] },
-  upai: { at: [0.32, -0.265], h: 0.225, w: 0.178, z: 0, rot: [0.06, -0.25, 0] },
+  tern: { at: [-0.1, 0.27], h: 0.42, w: 0.6, z: -3.2, rot: [0.06, 0.12, 0] },
+  upai: { at: [0.34, 0.2], h: 0.46, w: 0.6, z: -2.6, rot: [0.04, -0.38, 0] },
+  os: { at: [-0.3, 0.08], h: 0.52, w: 0.6, z: -2.2, rot: [0.04, 0.38, 0] },
+  endfeather: { at: [0.41, -0.08], h: 0.42, w: 0.6, z: -1.9, rot: [0.04, -0.45, 0] },
+  ide: { at: [-0.37, -0.24], h: 0.42, w: 0.6, z: -1.3, rot: [0.12, 0.42, 0] },
+  island: { at: [0.09, 0.29], h: 0.36, w: 0.6, z: -1.1, rot: [0.12, 0.35, 0] },
+  skyline: { at: [0.24, 0.14], h: 0.3, w: 0.6, z: -0.6, rot: [0.3, -0.4, 0] },
+  block: { at: [0.42, 0.34], h: 0.13, w: 0.6, z: -0.3, rot: [0.45, -0.7, 0] },
+  city: { at: [-0.08, 0.01], h: 0.44, w: 0.5, z: -0.1, rot: [0.15, 0.2, 0] },
+  ghoul: { at: [-0.42, -0.02], h: 0.34, w: 0.6, z: 0.3, rot: [0.05, 0.5, 0] },
+  phone: { at: [-0.24, -0.13], h: 0.4, w: 0.6, z: 0.7, rot: [-0.05, 0.45, 0.1] },
+  calc: { at: [0.15, -0.06], h: 0.66, w: 0.6, z: 1.3, rot: [0.15, -0.35, -0.1] },
+  sphere: { at: [-0.11, -0.33], h: 0.38, w: 0.6, z: 1.6, rot: [0, 0, 0] },
+  desk: { at: [-0.37, -0.36], h: 0.2, w: 0.6, z: 2.0, rot: [0.15, 0.4, 0] },
+  chess: { at: [0.36, -0.31], h: 0.4, w: 0.6, z: 2.2, rot: [0.6, -0.55, 0] },
 };
 const COLLAGE_MOB = {
-  island: { at: [-0.31, 0.3], h: 0.11, w: 0.28, z: 0, rot: [0.05, 0.25, 0] },
-  endfeather: { at: [0, 0.3], h: 0.11, w: 0.28, z: 0, rot: [0.08, 0.2, 0] },
-  ghoul: { at: [0.31, 0.3], h: 0.11, w: 0.28, z: 0, rot: [0.05, -0.45, 0] },
-  phone: { at: [-0.31, 0.145], h: 0.12, w: 0.28, z: 0, rot: [-0.1, 0.35, 0.12] },
-  city: { at: [0, 0.145], h: 0.13, w: 0.32, z: 0, rot: [0, 0, 0] },
-  calc: { at: [0.31, 0.145], h: 0.12, w: 0.28, z: 0, rot: [0.08, 0.2, -0.04] },
-  tern: { at: [-0.31, -0.01], h: 0.11, w: 0.28, z: 0, rot: [0.08, -0.25, 0] },
-  os: { at: [0, -0.01], h: 0.12, w: 0.3, z: 0, rot: [0.06, -0.15, 0] },
-  ide: { at: [0.31, -0.01], h: 0.11, w: 0.28, z: 0, rot: [0.06, -0.25, 0] },
-  chess: { at: [-0.31, -0.165], h: 0.095, w: 0.28, z: 0, rot: [0.35, -0.4, 0] },
-  block: { at: [0, -0.165], h: 0.075, w: 0.28, z: 0, rot: [0.45, -0.7, 0] },
-  desk: { at: [0.31, -0.165], h: 0.09, w: 0.28, z: 0, rot: [0.12, -0.35, 0] },
-  sphere: { at: [-0.31, -0.315], h: 0.11, w: 0.28, z: 0, rot: [0, 0, 0] },
-  skyline: { at: [0, -0.315], h: 0.11, w: 0.28, z: 0, rot: [0.25, -0.3, 0] },
-  upai: { at: [0.31, -0.315], h: 0.11, w: 0.28, z: 0, rot: [0.06, -0.25, 0] },
+  tern: { at: [0, 0.31], h: 0.15, w: 0.7, z: -3.2, rot: [0.06, 0.1, 0] },
+  upai: { at: [0.24, 0.2], h: 0.15, w: 0.55, z: -2.6, rot: [0.04, -0.35, 0] },
+  os: { at: [-0.22, 0.22], h: 0.17, w: 0.6, z: -2.2, rot: [0.04, 0.35, 0] },
+  endfeather: { at: [0.28, -0.1], h: 0.13, w: 0.5, z: -1.9, rot: [0.04, -0.4, 0] },
+  ide: { at: [-0.3, -0.04], h: 0.14, w: 0.5, z: -1.4, rot: [0.1, 0.4, 0] },
+  island: { at: [0.2, 0.33], h: 0.12, w: 0.42, z: -1.1, rot: [0.12, 0.35, 0] },
+  skyline: { at: [0.3, 0.04], h: 0.12, w: 0.4, z: -0.6, rot: [0.3, -0.4, 0] },
+  block: { at: [0.37, 0.36], h: 0.07, w: 0.24, z: -0.3, rot: [0.45, -0.7, 0] },
+  city: { at: [-0.02, 0.06], h: 0.2, w: 0.78, z: -0.1, rot: [0.15, 0.2, 0] },
+  ghoul: { at: [-0.34, 0.1], h: 0.13, w: 0.34, z: 0.3, rot: [0.05, 0.5, 0] },
+  phone: { at: [-0.25, -0.17], h: 0.18, w: 0.3, z: 0.7, rot: [-0.05, 0.45, 0.1] },
+  calc: { at: [0.12, -0.15], h: 0.28, w: 0.45, z: 1.3, rot: [0.15, -0.35, -0.1] },
+  sphere: { at: [-0.14, -0.33], h: 0.15, w: 0.45, z: 1.6, rot: [0, 0, 0] },
+  desk: { at: [-0.37, -0.35], h: 0.09, w: 0.3, z: 2.0, rot: [0.15, 0.4, 0] },
+  chess: { at: [0.25, -0.33], h: 0.15, w: 0.5, z: 2.2, rot: [0.6, -0.55, 0] },
 };
 // focus: how big it gets on its own stop (fraction of view height / width)
 const FOCUS = { city: [0.92, 0.62], os: [0.7, 0.57], upai: [0.66, 0.54], ghoul: [0.62, 0.3], desk: [0.36, 0.22], calc: [0.7, 0.3], island: [0.78, 0.48], ide: [0.66, 0.54], tern: [0.66, 0.54], skyline: [0.9, 0.64], phone: [0.68, 0.3], block: [0.4, 0.36], endfeather: [0.66, 0.54], chess: [0.62, 0.5], sphere: [0.62, 0.42], vinyl: [0.6, 0.42] };
@@ -892,24 +905,27 @@ async function build() {
   // find each model's stop by its section name, so the models can never drift out of step with the page
   const names = [...document.querySelectorAll(".stop")].map((el) => el.dataset.stop);
   const stopOf = (name, fallback) => { const i = names.indexOf(name); return i >= 0 ? i : fallback; };
+  const esc1 = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const line = (s) => esc1((String(s || "").match(/^[^.!?]*[.!?]?/) || [""])[0].replace("{n}", (window.APP_COUNTS || {}).total || "Hundreds of"));
+  const tip = (p) => [esc1(p.name), line(p.desc)];
   S.projects.forEach((p, j) => {
     const k = stopOf(p.name, 3 + j);
     if (p.visual === "phones") {
       const [q, v] = p.parts || [], a = q?.accent || p.accent, b = v?.accent || "#34d399";
-      add(phone("ios", a), { key: "phone", k, link: q?.links[0].url || p.link, collage: true, off: [-0.1, 0.01], offM: [-0.2, 0], rotOff: [0, 0.1, 0.02] });
+      add(phone("ios", a), { key: "phone", k, link: q?.links[0].url || p.link, collage: true, tip: tip(p), off: [-0.1, 0.01], offM: [-0.2, 0], rotOff: [0, 0.1, 0.02] });
       add(phone("android", b), { key: "phone", k, link: v?.links[0].url || p.link, collage: false, off: [0.07, -0.02], offM: [0.2, 0], rotOff: [0, -0.15, -0.03] });
       return;
     }
     const mk = makers[p.visual];
-    if (mk) add(mk(p), { key: p.visual, k, link: p.link, collage: true });
+    if (mk) add(mk(p), { key: p.visual, k, link: p.link, collage: true, tip: tip(p) });
   });
   const FL = { city: () => littleCity(), os: (p) => windowSlab(osTex(p.accent)) };
-  (S.flagships || []).forEach((p, j) => add(FL[p.visual](p), { key: p.visual, k: stopOf(p.name, 2 + j), link: p.url, collage: true }));
-  add(appSphere(), { key: "sphere", k: stopOf(S.siteHub?.name || "/upwraps-site/sites", 2), link: "sites/", collage: true, offM: [0, 0.095] });
+  (S.flagships || []).forEach((p, j) => add(FL[p.visual](p), { key: p.visual, k: stopOf(p.name, 2 + j), link: p.url, collage: true, tip: tip(p) }));
+  add(appSphere(), { key: "sphere", k: stopOf(S.siteHub?.name || "/upwraps-site/sites", 2), link: "sites/", collage: true, offM: [0, 0.095], tip: tip(S.siteHub || { name: "/upwraps-site/sites", desc: "Games, tools and simulations." }) });
   if (S.games) {
     const k = stopOf(S.games.name, 3), [m, d] = S.games.list;
-    add(ghoul(), { key: "ghoul", k, link: m.url, collage: true, off: [-0.06, 0.07], offM: [-0.16, 0.01] });
-    add(intakeDesk(), { key: "desk", k, link: d.url, collage: true, off: [0.155, -0.27], offM: [0.27, -0.07], rotOff: [0, 0.1, 0] });
+    add(ghoul(), { key: "ghoul", k, link: m.url, collage: true, tip: tip(m), off: [-0.06, 0.07], offM: [-0.16, 0.01] });
+    add(intakeDesk(), { key: "desk", k, link: d.url, collage: true, tip: tip(d), off: [0.155, -0.27], offM: [0.27, -0.07], rotOff: [0, 0.1, 0] });
   }
   add(vinyl(S.musicAccent || "#f472b6"), { key: "vinyl", k: stopOf("Music", 3 + S.projects.length), collage: false });
   items.forEach((it, i) => (it.phase = i * 1.7));
@@ -945,6 +961,8 @@ function adapt(dt) {
   else if (slow <= -240 && res < RES_MAX) { res = Math.min(RES_MAX, res + 0.25); slow = 0; renderer.setPixelRatio(res); }
 }
 let pointer = null;
+const mouse = { x: -999, y: -999 }; let tipX = 0, tipY = 0, tipFor = null;
+const TIP = document.createElement("div"); TIP.className = "tip3d"; TIP.setAttribute("aria-hidden", "true"); document.body.append(TIP);
 function tick() {
   requestAnimationFrame(tick);
   if (document.hidden) return;
@@ -980,9 +998,10 @@ function tick() {
     obj.visible = true; any = true;
     const d = lerp(cl ? 0.6 + (cl.z + 2) * 0.15 : 0.5, 0.45, f);   // nearer = more parallax
     const float = Math.sin(time * 0.8 + it.phase) * 0.04 * s;
-    obj.position.set(x + sx * d * 0.6, y + float - sy * d * 0.4, z);
-    it.hz = lerp(it.hz || 0, hovered === it ? 1 : 0, 1 - Math.exp(-dt * 10));
-    obj.scale.setScalar(s * (1 + it.hz * 0.06));
+    it.hz = lerp(it.hz || 0, hovered === it ? 1 : 0, 1 - Math.exp(-dt * 9));
+    const pop = it.hz * cv * (1 - f);   // only in the pile: the one under the cursor lifts out of it
+    obj.position.set(x + sx * d * 0.6, y + float - sy * d * 0.4, z + pop * (4.6 - (cl ? cl.z : 0)));
+    obj.scale.setScalar(s * (1 + it.hz * 0.05) * (1 - pop * 0.18));
     const cr = cl ? cl.rot : [0, 0, 0], fr = FOCUS_ROT[key] || [0, -0.3, 0], ro = it.rotOff || [0, 0, 0];
     obj.rotation.set(
       lerp(cr[0], fr[0] + ro[0], f) + sy * 0.45 * d + Math.sin(time * 0.5 + it.phase) * 0.025,
@@ -999,6 +1018,11 @@ function tick() {
     if (time - L.last < 1 / fps) continue;
     L.last = time; L.g.save(); L.draw(L.g, L.w, L.h, time); L.g.restore(); L.tex.needsUpdate = true;
   }
+  const showTip = hovered && hovered.tip && cvAll > 0.6 && (hovered.f || 0) < 0.3;
+  tipX = lerp(tipX, mouse.x, 1 - Math.exp(-dt * 14)); tipY = lerp(tipY, mouse.y, 1 - Math.exp(-dt * 14));
+  if (showTip && tipFor !== hovered) { tipFor = hovered; TIP.innerHTML = `<b>${hovered.tip[0]}</b><span>${hovered.tip[1]}</span>`; }
+  TIP.classList.toggle("on", !!showTip);
+  if (showTip) { const r = TIP.getBoundingClientRect(), left = tipX + 22 + r.width > innerWidth - 12 ? tipX - r.width - 18 : tipX + 22; TIP.style.transform = `translate(${left.toFixed(1)}px, ${Math.min(innerHeight - r.height - 12, tipY + 18).toFixed(1)}px)`; }
   if (!any && wasEmpty) return;   // nothing on screen: skip drawing
   wasEmpty = !any;
   renderer.render(scene, camera);
@@ -1019,6 +1043,7 @@ const hitTest = (e) => {
 addEventListener("pointermove", (e) => {
   if (e.pointerType !== "mouse" || e.target.closest?.("a,button,input,.player,.info,#rail,#top-right")) { pointer = hovered = null; TOUR.hover = false; return; }
   pointer = { clientX: e.clientX, clientY: e.clientY };   // tested at most once per frame, in tick()
+  if (mouse.x < -900) { tipX = e.clientX; tipY = e.clientY; } mouse.x = e.clientX; mouse.y = e.clientY;
   document.documentElement.classList.toggle("cursor-hover", TOUR.hover);
 }, { passive: true });
 addEventListener("click", (e) => {

@@ -291,19 +291,50 @@
     ${p.url ? `<a class="row" href="${esc(p.url)}" ${p.url.startsWith("#") || !/^https?:/.test(p.url) ? "" : 'target="_blank" rel="noopener"'} data-i="${i}" style="--a:${p.accent}">` : `<div class="row slot" data-i="${i}">`}
       <span class="ic">${p.url ? (window.MYICON?.(p.name, p.accent) || esc(p.name[0])) : "+"}</span><span class="nm">${esc(p.name)}</span><span class="ds">${esc(p.desc)}</span>
     ${p.url ? "</a>" : "</div>"}${p.also ? `<a class="also" href="${esc(p.also.url)}" target="_blank" rel="noopener">${esc(p.also.label)}</a></div>` : ""}`).join("")}</div>${withPics ? `<div class="pics">${items.map((p, i) => `<div class="pic${i ? "" : " on"}" style="--a:${p.accent}">${p.image ? `<img src="${esc(p.image)}" alt="">` : `<b>${esc(p.name.slice(0, 2))}</b>`}</div>`).join("")}</div>` : ""}`;
-  const projItems = [
-    ...S.projects.map((p) => ({ name: p.name, desc: p.desc, accent: p.accent, image: p.image, url: p.link || p.repo || "#", also: !p.parts && p.links?.[0].url[0] === "/" ? p.links[1] : null })),
-    { name: "Music", desc: `${S.spotify?.tracks.length || 0} tracks on Spotify`, accent: S.musicAccent, url: "#music" },
+  /* the list at the end: one big card, three with pictures, then plain rows */
+  const LANGS = { JS: ["JS", "#f7df1e", "#1a1a1a"], TS: ["TS", "#3178c6"], TypeScript: ["TS", "#3178c6"], HTML: ["5", "#e34f26"], CSS: ["3", "#1572b6"], Rust: ["Rs", "#dea584", "#1a1a1a"], Python: ["Py", "#3776ab"], "C#": ["C#", "#68217a"], Swift: ["Sw", "#f05138"], Kotlin: ["Kt", "#7f52ff"], Svelte: ["Sv", "#ff3e00"], GLSL: ["GL", "#5586a4"], Luau: ["Lu", "#00a2ff"] };
+  const langChips = (p) => `<span class="langs">${(p.tags || []).map((l) => { const [s, bg, fg] = LANGS[l] || [l.slice(0, 2), "#444"]; return `<i title="${esc(l)}" style="background:${bg};color:${fg || "#fff"}">${esc(s)}</i>`; }).join("")}</span>`;
+  const ext = (u) => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : "";
+  const fill = (s) => String(s || "").replace("{n}", (window.APP_COUNTS || {}).total || "Hundreds of");
+  const endIcon = (u) => /github\.com/.test(u) ? I.github : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>`;
+  const LC = S.flagships[0];
+  $("#feat").style.setProperty("--a", LC.accent);
+  $("#feat").innerHTML = `
+    <div class="feat-text">
+      <h4>${esc(LC.name)}</h4>
+      <p>${esc(LC.desc)}</p>
+      <p>${esc(LC.more || "")}</p>
+      ${langChips(LC)}
+      <div class="feat-go"><a class="pill" href="${esc(LC.links[1].url)}">Play Little City</a><a class="ico" href="${S.socials.discord}" target="_blank" rel="noopener" aria-label="Talk about it on Discord">${I.discord}</a></div>
+      <div class="feat-more">${LC.links.filter((l, i) => i !== 1).map((l) => `<a href="${esc(l.url)}"${ext(l.url)}>${esc(l.label)}</a>`).join("")}</div>
+    </div>
+    <div class="feat-live"><iframe title="Little City, running" data-src="sites/little-city/?embed" loading="lazy" tabindex="-1"></iframe><span class="feat-cover">Little City, live</span></div>`;
+  // the live city only runs while you can see it
+  const fr = $("#feat iframe");
+  new IntersectionObserver(([e]) => { if (e.isIntersecting) { if (!fr.src) fr.src = fr.dataset.src; } else if (fr.src && e.boundingClientRect.top > innerHeight * 2) fr.removeAttribute("src"); }, { rootMargin: "300px" }).observe(fr);
+  const cards = [
+    { ...S.flagships[1], pic: "assets/shots/upwrapos.jpg", url: S.flagships[1].url },
+    { ...S.siteHub, pic: "assets/shots/sites.jpg", url: "sites/" },
+    { ...S.games, pic: "assets/shots/games.jpg", url: S.games.link.url },
   ];
-  const stack = $("#stack");
-  stack.innerHTML = rowsHTML(projItems, true);
-  $$(".row", stack).forEach((r) => r.addEventListener("mouseenter", () => {
-    $$(".pic", stack).forEach((p, i) => p.classList.toggle("on", i === +r.dataset.i));
-    $$(".row", stack).forEach((x) => x.classList.toggle("on", x === r));
-  }));
-  $("#site-stack").innerHTML = rowsHTML(S.sites, false);
-  $("#older").innerHTML = [...S.older, { name: "GitHub", desc: "Everything else", url: S.socials.github }]
-    .map((o) => `<a href="${esc(o.url)}" target="_blank" rel="noopener"><b>${esc(o.name)}</b><span>${esc(o.desc)}</span></a>`).join("");
+  $("#tri").innerHTML = cards.map((p) => `
+    <a class="card" href="${esc(p.url)}" style="--a:${p.accent}">
+      <span class="card-pic"><img src="${p.pic}" alt="" loading="lazy" decoding="async"></span>
+      <span class="card-body">
+        <span class="card-name">${window.MYICON?.(p.name, p.accent) || ""}<b>${esc(p.name)}</b></span>
+        <span class="card-desc">${esc(fill(p.desc).match(/^[^.!?]*[.!?]/)?.[0] || fill(p.desc))}</span>
+        <span class="card-foot">${langChips(p)}<span class="ico">${endIcon(p.url)}</span></span>
+      </span>
+    </a>`).join("");
+  const rowHTML = (p) => { const u = p.url || "#"; return `
+    <a class="trow" href="${esc(u)}"${ext(u)} style="--a:${p.accent}">
+      <span class="tname">${window.MYICON?.(p.name, p.accent) || ""}<b>${esc(p.name)}</b></span>
+      <span class="tdesc">${esc(fill(p.short || p.desc))}</span>
+      ${langChips(p)}
+      <span class="ico">${endIcon(u)}</span>
+    </a>`; };
+  $("#more-t").innerHTML = S.projects.flatMap((p) => p.parts ? p.parts.map((q) => ({ ...q, short: q.name === "Drift" ? "Change your iPhone's location, no jailbreak" : "Change your Android phone's location", tags: [q.name === "Drift" ? "Swift" : "Kotlin"], url: q.links?.[0]?.url || q.repo })) : [{ ...p, url: p.link || p.repo }]).map(rowHTML).join("");
+  $("#site-stack").innerHTML = S.sites.filter((s) => s.url && !S.flagships.some((f) => f.url === s.url)).map((s) => rowHTML({ ...s, short: s.desc })).join("");
   $("#contact-list").innerHTML = `
     <a class="contact-row" href="${S.socials.discord}" target="_blank" rel="noopener"><span>${I.discord}Discord</span><small>join my server</small></a>
     <a class="contact-row" href="${S.socials.github}" target="_blank" rel="noopener"><span>${I.github}GitHub</span><small>upwraps</small></a>

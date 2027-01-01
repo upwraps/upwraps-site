@@ -126,3 +126,18 @@ body:not(.col) :is(.wb, .pl, .dk, .fold, .tk) .tile:not(:has(img)) { background:
 /* app icons from the site: the tile is the icon */
 .tile.ai-t { background: none; box-shadow: none; padding: 0; }
 .tile.ai-t > svg.ai { width: 100%; height: 100%; stroke-width: inherit; }
+
+/* City Hack, sitting in the black hole's shadow at the middle of the screen */
+#core { position: fixed; left: 50%; top: 50%; z-index: 1; width: 112px; height: 112px; margin: -56px 0 0 -56px; padding: 0; border: 0; border-radius: 50%; background: radial-gradient(circle, rgba(0,0,0,.9) 55%, transparent 72%); color: #ffd7a3; cursor: pointer; display: grid; place-items: center; -webkit-tap-highlight-color: transparent; }
+#core[hidden] { display: none; }
+#core svg { width: 34px; height: 34px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .55; filter: drop-shadow(0 0 6px rgba(255,170,80,.7)); transition: opacity .25s, transform .25s; }
+#core .cr-ring { position: absolute; inset: 14px; border-radius: 50%; border: 1px solid rgba(255,190,120,.35); box-shadow: 0 0 18px rgba(255,150,60,.25), inset 0 0 14px rgba(255,150,60,.18); animation: cr-pulse 3.6s ease-in-out infinite; pointer-events: none; }
+#core .cr-ring.two { inset: 4px; border-color: rgba(255,190,120,.14); animation-delay: -1.8s; }
+#core span { position: absolute; top: calc(100% + 4px); left: 50%; transform: translate(-50%, -4px); white-space: nowrap; text-align: center; font: 700 14px/1.2 Inter, system-ui, sans-serif; color: #fff; opacity: 0; transition: opacity .25s, transform .25s; text-shadow: 0 1px 8px #000; pointer-events: none; }
+#core span small { display: block; font-weight: 500; font-size: 12px; color: #d9c2a5; }
+#core:hover svg, #core:focus-visible svg { opacity: 1; transform: scale(1.12); }
+#core:hover span, #core:focus-visible span { opacity: 1; transform: translate(-50%, 0); }
+#core:focus-visible { outline: 2px solid #ffd7a3; outline-offset: 4px; }
+@keyframes cr-pulse { 0%, 100% { transform: scale(1); opacity: .6; } 50% { transform: scale(1.08); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { #core .cr-ring { animation: none; } }
+@media (max-width: 700px) { #core { width: 88px; height: 88px; margin: -44px 0 0 -44px; } #core svg { width: 28px; height: 28px; } #core span { opacity: .9; transform: translate(-50%, 0); } }

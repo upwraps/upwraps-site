@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Linux in upwrapOS</title>
+  <meta name="description" content="A real Linux that boots in your browser. Nothing to install.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/upwraps-site/assets/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="linux.css">
+</head>
+<body>
+  <header><p id="say" role="status">Loading Linux</p><button id="files">Shared folder</button><button id="fresh">Start fresh</button><button id="info">About</button></header>
+  <main id="view"><div id="screen" tabindex="0" aria-label="Linux screen. Type to use it."><div></div><canvas></canvas></div><textarea id="kb" aria-label="Type into Linux" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" rows="1"></textarea>
+    <section id="load"><b>Loading Linux</b><progress max="1" value="0"></progress><p>About 8 MB the first time.</p></section></main>
+  <nav id="keys" aria-label="Extra keys"><button data-k="1">esc</button><button data-k="15">tab</button><button data-ctrl aria-pressed="false">ctrl</button><button data-k="224,75" aria-label="Left">&#8592;</button><button data-k="224,72" aria-label="Up">&#8593;</button><button data-k="224,80" aria-label="Down">&#8595;</button><button data-k="224,77" aria-label="Right">&#8594;</button></nav>
+  <dialog id="dlg"></dialog>
+  <script src="libv86.js"></script>
+  <script src="linux.js"></script>
+</body>
+</html>

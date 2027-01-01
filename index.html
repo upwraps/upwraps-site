@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>upwraps</title>
+  <meta name="description" content="upwraps — projects, mods, music and more.">
+  <meta name="theme-color" content="#000000">
+  <link rel="manifest" href="/upwraps-site/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/upwraps-site/assets/icon-180.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="upwraps">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
+</head>
+<body>
+  <!-- click to enter (lets the music autoplay) -->
+  <div class="splash" role="button" tabindex="0" aria-label="Click to enter">
+    <div class="splash-text">click to enter</div>
+  </div>
+
+  <!-- fixed 3D scene (WebGL): the models that move between stops -->
+  <canvas id="gl" aria-hidden="true"></canvas>
+
+  <!-- name: starts huge in the middle, shrinks into the top-left -->
+  <h1 id="name">upwraps</h1>
+  <p id="line"></p>
+  <div id="cue" aria-hidden="true">Scroll<svg viewBox="0 0 22 12"><path d="M2 2l9 8 9-8"/></svg></div>
+
+  <!-- top right: socials + quick access -->
+  <header id="top-right">
+    <div class="socials"></div>
+    <nav class="quick" aria-label="Jump to"></nav>
+  </header>
+
+  <!-- right-side ruler -->
+  <div id="rail"></div>
+
+  <main id="tour">
+    <div class="stop" data-stop="upwraps" id="home" style="height:100vh"></div>
+    <div class="stop" data-stop="Everything" style="height:100vh"></div>
+    <!-- project stops, mods, music get rendered here -->
+  </main>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="stack" id="stack"></div>
+
+      <h3 id="sites">Sites</h3>
+      <div class="stack small" id="site-stack"></div>
+
+      <h3>Older</h3>
+      <div class="older" id="older"></div>
+
+      <h3 id="contact">Find me</h3>
+      <div class="contact" id="contact-list"></div>
+
+      <h3 id="playlist">Playlist</h3>
+      <div class="playlist-embed" id="playlist-embed"></div>
+    </div>
+    <footer><span class="pill">upwraps · no frameworks</span></footer>
+  </section>
+
+  <script src="assets/counts.js"></script>
+  <script src="assets/myicons.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/main.js"></script>
+  <script type="module" src="assets/scene3d.js"></script>
+</body>
+</html>

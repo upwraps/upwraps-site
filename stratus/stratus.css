@@ -1,0 +1,320 @@
+/* Stratus theme: blocky, but smooth.
+   Loaded after tokens.css and style.css. It keeps every layout rule of the original
+   launcher and changes only colour, shape and motion: a noon sky over grass and dirt,
+   panels with soft rounded corners, and buttons that are small grass blocks which
+   ease down when pressed. Dark is the same world under the moon. */
+
+:root {
+  --st-sky-top: #6db8f5;
+  --st-sky-low: #cfe9ff;
+  --st-grass: #4f9d3a;
+  --st-grass-hi: #7cc95a;
+  --st-grass-lip: #2f6b22;
+  --st-dirt: #7a5136;
+  --st-dirt-lip: #553522;
+  --st-moss: #22301e;
+  --st-radius: 12px;
+  --st-radius-sm: 8px;
+  --st-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --page: #dcefff;
+  --plate-soft: #e8f3e2;
+  --plate: #d6e9cc;
+  --surface: #fbfdf9;
+  --rule: #d9e6d2;
+  --ink: #1d2a19;
+  --ink-soft: #334430;
+  --muted: #566a51;
+  --accent: #3f8a2c;
+  --on-accent: #ffffff;
+  --side: rgb(244 250 240 / 0.82);
+  --panel: rgb(251 253 249 / 0.9);
+  --raised: #eef6e8;
+  --button: #eef4ea;
+  --button-bevel: #ffffff;
+  --well: #f1f6ee;
+  --bevel: rgb(255 255 255 / 0.9);
+  --lip: #c4d6bb;
+  --outline: #2c3d27;
+  --face: var(--st-grass);
+  --face-bevel: var(--st-grass-hi);
+  --face-lip: var(--st-grass-lip);
+  --on-face: #ffffff;
+  --block-outline: 2px;
+}
+
+:root[data-theme="dark"] {
+  --st-sky-top: #0d1838;
+  --st-sky-low: #24345e;
+  --page: #121c36;
+  --plate-soft: #1d2a47;
+  --plate: #24345a;
+  --surface: #17223f;
+  --rule: #2a3a60;
+  --ink: #eef3ff;
+  --ink-soft: #c9d4ee;
+  --muted: #94a3c6;
+  --accent: #8fdc6c;
+  --on-accent: #10200b;
+  --side: rgb(16 25 50 / 0.82);
+  --panel: rgb(22 33 62 / 0.88);
+  --raised: #1f2d50;
+  --button: #23335a;
+  --button-bevel: #34487a;
+  --well: #131d38;
+  --bevel: rgb(255 255 255 / 0.08);
+  --lip: #0c142b;
+  --outline: #060b1a;
+  --face: #4f9d3a;
+  --face-bevel: #7cc95a;
+  --face-lip: #24521a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --st-sky-top: #0d1838;
+    --st-sky-low: #24345e;
+    --page: #121c36;
+    --plate-soft: #1d2a47;
+    --plate: #24345a;
+    --surface: #17223f;
+    --rule: #2a3a60;
+    --ink: #eef3ff;
+    --ink-soft: #c9d4ee;
+    --muted: #94a3c6;
+    --accent: #8fdc6c;
+    --on-accent: #10200b;
+    --side: rgb(16 25 50 / 0.82);
+    --panel: rgb(22 33 62 / 0.88);
+    --raised: #1f2d50;
+    --button: #23335a;
+    --button-bevel: #34487a;
+    --well: #131d38;
+    --bevel: rgb(255 255 255 / 0.08);
+    --lip: #0c142b;
+    --outline: #060b1a;
+    --face: #4f9d3a;
+    --face-bevel: #7cc95a;
+    --face-lip: #24521a;
+  }
+}
+
+/* ---- The world behind the launcher: sky, a far line of hills, a strip of grass ---- */
+#launcher {
+  background:
+    linear-gradient(180deg, transparent 0 calc(100% - 22px), var(--st-grass) calc(100% - 22px) calc(100% - 14px), var(--st-dirt) calc(100% - 14px)),
+    radial-gradient(120% 60% at 50% 100%, color-mix(in srgb, var(--st-grass) 30%, transparent), transparent 70%),
+    linear-gradient(180deg, var(--st-sky-top), var(--st-sky-low));
+  background-attachment: fixed;
+}
+#nav {
+  background: var(--side);
+  border-right: 0;
+  box-shadow: 1px 0 0 color-mix(in srgb, var(--outline) 18%, transparent);
+  backdrop-filter: blur(18px) saturate(1.2);
+  -webkit-backdrop-filter: blur(18px) saturate(1.2);
+}
+.mark .line {
+  fill: var(--st-grass);
+}
+.wordmark {
+  letter-spacing: 0.02em;
+}
+.nav-list a {
+  border-radius: var(--st-radius-sm);
+  transition: background-color 220ms var(--st-ease), color 220ms var(--st-ease), transform 220ms var(--st-ease);
+}
+.nav-list a:hover {
+  transform: translateX(2px);
+}
+
+/* ---- Panels: rounded blocks with a soft drop, still outlined ---- */
+.panel,
+.banner {
+  border-radius: var(--st-radius);
+  border-color: color-mix(in srgb, var(--outline) 55%, transparent);
+  backdrop-filter: blur(14px) saturate(1.15);
+  -webkit-backdrop-filter: blur(14px) saturate(1.15);
+}
+.panel {
+  box-shadow:
+    inset 0 2px 0 var(--bevel),
+    inset 0 -4px 0 color-mix(in srgb, var(--lip) 70%, transparent),
+    0 10px 24px -14px rgb(20 40 20 / 0.45);
+}
+
+/* ---- Buttons: little blocks with a lip that sink smoothly ---- */
+.button {
+  border-radius: var(--st-radius-sm);
+  transition:
+    transform 160ms var(--st-ease),
+    box-shadow 160ms var(--st-ease),
+    filter 200ms var(--st-ease),
+    background-color 200ms var(--st-ease);
+}
+.button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+.button:active:not(:disabled) {
+  transform: translateY(2px);
+}
+.button.ghost {
+  border-radius: var(--st-radius-sm);
+}
+/* Play is a grass block: green top, dirt sides. */
+.button.play {
+  min-height: 68px;
+  border-radius: var(--st-radius);
+  background:
+    linear-gradient(180deg, var(--st-grass-hi) 0 10px, var(--st-grass) 10px 45%, var(--st-dirt) 45%);
+  box-shadow:
+    inset 0 2px 0 rgb(255 255 255 / 0.35),
+    inset 0 -6px 0 var(--st-dirt-lip),
+    0 12px 22px -12px rgb(30 50 20 / 0.6);
+  text-shadow: 0 2px 0 rgb(0 0 0 / 0.35);
+}
+.button.play:active:not(:disabled) {
+  box-shadow:
+    inset 0 2px 0 rgb(255 255 255 / 0.3),
+    inset 0 -2px 0 var(--st-dirt-lip),
+    0 4px 10px -6px rgb(30 50 20 / 0.6);
+}
+
+/* ---- Fields and segmented controls follow the same corners ---- */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+select,
+textarea,
+.field,
+.segmented,
+.segmented .button {
+  border-radius: var(--st-radius-sm);
+}
+
+/* ---- Play hero: daylight over the original scene, title in grass and dirt ---- */
+.hero {
+  border-radius: var(--st-radius);
+  overflow: hidden;
+}
+.hero::before {
+  background:
+    linear-gradient(90deg, rgb(14 36 12 / 0.5), rgb(14 36 12 / 0) 62%),
+    linear-gradient(0deg, rgb(14 36 12 / 0.25), rgb(14 36 12 / 0) 40%);
+}
+.hero-text h1 {
+  text-shadow: 0 4px 0 var(--st-grass-lip), 4px 4px 0 var(--st-grass-lip), 4px 9px 0 var(--st-dirt-lip), 4px 14px 18px rgb(0 0 0 / 0.3);
+}
+.chips li {
+  border-radius: 999px;
+  background: rgb(18 40 14 / 0.5);
+  backdrop-filter: blur(6px);
+}
+
+/* ---- Rows and cards ---- */
+.row,
+.server-card,
+.card {
+  border-radius: var(--st-radius-sm);
+}
+
+/* ---- Smooth scrolling and keyboard focus ---- */
+html {
+  scroll-behavior: smooth;
+}
+:focus-visible {
+  outline: 3px solid var(--st-grass-hi);
+  outline-offset: 3px;
+  border-radius: var(--st-radius-sm);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .button,
+  .nav-list a {
+    transition: none;
+  }
+  .button:hover:not(:disabled),
+  .nav-list a:hover {
+    transform: none;
+  }
+}
+
+/* ---- Hero title: white letters with a grass edge and a dirt shadow, in both themes ---- */
+.hero-text h1,
+.hero.dawn .hero-text h1 {
+  color: #ffffff;
+}
+.hero-sub,
+.hero.dawn .hero-sub {
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgb(10 30 8 / 0.55);
+}
+.hero.dawn::before {
+  background:
+    linear-gradient(90deg, rgb(14 36 12 / 0.42), rgb(14 36 12 / 0) 62%),
+    linear-gradient(0deg, rgb(14 36 12 / 0.2), rgb(14 36 12 / 0) 40%);
+}
+.hero.dawn .chips li {
+  color: #ffffff;
+  background: rgb(18 40 14 / 0.45);
+  border-color: rgb(255 255 255 / 0.35);
+}
+
+/* ---- Quick play: a strip of dirt under the hero's grass ---- */
+.quickplay {
+  background: linear-gradient(180deg, #5d3d28, #4a2f1e);
+  border-color: color-mix(in srgb, var(--outline) 55%, transparent);
+  border-radius: 0 0 var(--st-radius) var(--st-radius);
+  box-shadow: inset 0 3px 0 rgb(255 255 255 / 0.1), 0 10px 20px -14px rgb(30 20 10 / 0.7);
+}
+.qp-label {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+/* ---- Dialogs and the sign-in screen ---- */
+.dialog {
+  border-radius: var(--st-radius);
+  border-color: color-mix(in srgb, var(--outline) 60%, transparent);
+  box-shadow:
+    inset 0 2px 0 var(--bevel),
+    inset 0 -4px 0 color-mix(in srgb, var(--lip) 70%, transparent),
+    0 24px 48px -16px rgb(10 30 8 / 0.55);
+  animation: st-rise 260ms var(--st-ease);
+}
+.dialog::backdrop {
+  background: rgb(12 30 18 / 0.35);
+  backdrop-filter: blur(4px);
+}
+.gate-overlay {
+  background: linear-gradient(180deg, rgb(20 52 96 / 0.94), rgb(28 74 36 / 0.95));
+}
+.gate-overlay h2 {
+  text-shadow: 0 3px 0 var(--st-grass-lip), 3px 3px 0 rgb(0 0 0 / 0.3);
+}
+@keyframes st-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dialog {
+    animation: none;
+  }
+}
+
+/* ---- The dock under the hero: your account and Play ---- */
+.dock {
+  border-radius: var(--st-radius);
+  border-color: color-mix(in srgb, var(--outline) 55%, transparent);
+  background: var(--panel);
+  backdrop-filter: blur(14px) saturate(1.15);
+  -webkit-backdrop-filter: blur(14px) saturate(1.15);
+  box-shadow: 0 10px 24px -14px rgb(20 40 20 / 0.45);
+  overflow: hidden;
+}
+.dock .button.play {
+  border-radius: 0;
+}

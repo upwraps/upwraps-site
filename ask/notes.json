@@ -1,0 +1,93 @@
+{
+ "updated": "2027-01-01",
+ "todo": [
+  {
+   "id": "T4",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "Windows theme: macOS-style, glassy effects"
+  },
+  {
+   "id": "T5",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "VS Code web clone, and make it work in the browser"
+  },
+  {
+   "id": "T6",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "Move stuff from netmask to my website"
+  },
+  {
+   "id": "T7",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "Level roles: when a person reaches a new level they lose their old one but keep all its perms"
+  },
+  {
+   "id": "T8",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "netmask"
+  },
+  {
+   "id": "T9",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "GH website"
+  },
+  {
+   "id": "T10",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "MC browser repo"
+  },
+  {
+   "id": "T11",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "End Feather"
+  },
+  {
+   "id": "T12",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "Tern browser"
+  },
+  {
+   "id": "T13",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "Keep in mind: Roblox AI slop game"
+  }
+ ],
+ "bugs": [
+  {
+   "id": "B1",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "Fix the browser"
+  },
+  {
+   "id": "B2",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "Fix VS Code webclone"
+  },
+  {
+   "id": "B3",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "Fix old GitHub website"
+  },
+  {
+   "id": "B4",
+   "done": false,
+   "date": "2026-12-30",
+   "text": "Fix tern browser"
+  }
+ ],
+ "fixes": [],
+ "ideas": []
+}

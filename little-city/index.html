@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Little City · upwraps</title>
+  <meta name="description" content="A whole seaside city in one browser tab, different every time. Fly over it, walk its top floors, watch it get built, or hack it.">
+  <meta property="og:title" content="Little City">
+  <meta property="og:description" content="A whole seaside city in one browser tab, different every time.">
+  <meta property="og:image" content="https://upwraps.pages.dev/little-city/img/sea.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#000000">
+  <link rel="manifest" href="/upwraps-site/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/upwraps-site/assets/icon-180.png">
+  <link rel="icon" href="../assets/icons/little-city.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/sea.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../sites/site.css">
+  <link rel="stylesheet" href="city.css">
+</head>
+<body class="lc">
+  <nav class="topnav">
+    <a class="brand" href="../">upwraps</a>
+    <a aria-current="page" href="./">Little City</a>
+    <a href="guide/">Guide</a>
+    <a class="hide-sm" href="../upwrapos/">upwrapOS</a>
+    <a class="hide-sm" href="../sites/">Sites</a>
+  </nav>
+
+  <div class="view" aria-hidden="true"><img src="img/sea.jpg" alt=""><iframe title="Little City" tabindex="-1" src="../sites/little-city/?embed&size=city"></iframe></div>
+  <div class="hour" aria-hidden="true"><b>06:30</b><span>Waking the city up</span></div>
+  <button class="btn back-t" type="button" hidden>Back to the tour</button>
+
+  <main class="day">
+    <section data-t="6.5" data-go="From the sea"><div>
+      <h1>Little City</h1>
+      <p>A whole seaside city in one browser tab. It's a different one every time you open it. Scroll through a day here, or go straight in.</p>
+      <p class="row"><button class="btn main" type="button" data-play>Play</button><a class="btn" href="guide/">Read the guide</a></p>
+    </div></section>
+    <section data-t="8.5" data-go="Building site"><div>
+      <h2>It gets built in front of you</h2>
+      <p>Fences go up, diggers arrive, cranes swing and floors stack one by one. Switch on real time and a tower takes as long as a real one, at ten seconds a day.</p>
+    </div></section>
+    <section data-t="12" data-go="Street level"><div>
+      <h2>Everyone has somewhere to be</h2>
+      <p>Thousands of people walk the pavements. Cars queue at lights, turn off, give way and get stuck behind buses. Trams and a raised metro stop at their stations.</p>
+    </div></section>
+    <section data-t="14.5" data-in><div>
+      <h2>Every top floor is open</h2>
+      <p>Click a finished building and step out of the lift. There are offices, homes, hotel bars and museums, with people in them and the real city outside the glass. The roof is open too.</p>
+    </div></section>
+    <section data-t="16.5" data-go="Grand circle"><div>
+      <h2>No two are laid out alike</h2>
+      <p>Star avenues, tangled old lanes, curved crescents, loose grids. The land changes too, so streets bend round lakes and climb hills. It can be a village of 280 buildings or a metropolis of over 1,100.</p>
+    </div></section>
+    <section data-t="18.6" data-go="Harbour"><div>
+      <h2>It faces the sea</h2>
+      <p>There's a marina, a beach, a pier with a big wheel and a lighthouse. Big cities can get a container port and an airfield as well.</p>
+    </div></section>
+    <section data-t="21.5" data-go="From the sea" data-show><div>
+      <h2>Fireworks when it gets dark</h2>
+      <p>Twelve kinds of shell go up from barges in the harbour. At midnight the sky spells out the year.</p>
+    </div></section>
+    <section data-t="23" data-go="Downtown" data-hack><div>
+      <h2>Then take it over</h2>
+      <p>City Hack is a control panel in upwrapOS. Cut the power, turn every light red, raise the bridges, follow a stranger, or put your own words on the billboards.</p>
+      <p class="row"><a class="btn main" href="../upwrapos/?app=city-hack">Open City Hack</a></p>
+    </div></section>
+    <section data-t="31" data-go="Whole city"><div>
+      <h2>Now build your own</h2>
+      <p>Pick a size and some land. Everything else is up to chance.</p>
+      <form>
+        <fieldset><legend>Size</legend><label><input type="radio" name="s" value="Village"><span>Village</span></label><label><input type="radio" name="s" value="Town"><span>Town</span></label><label><input type="radio" name="s" value="City" checked><span>City</span></label><label><input type="radio" name="s" value="Metropolis"><span>Metropolis</span></label></fieldset>
+        <fieldset><legend>Land</legend><label><input type="radio" name="l" value="Any" checked><span>Any</span></label><label><input type="radio" name="l" value="Flat"><span>Flat</span></label><label><input type="radio" name="l" value="Hills"><span>Hills</span></label><label><input type="radio" name="l" value="Lakes"><span>Lakes</span></label></fieldset>
+        <p class="row"><button class="btn main">Build this city</button><button class="btn" type="button" data-play>Play this one</button></p>
+      </form>
+    </div></section>
+  </main>
+  <script src="tour.js"></script>
+</body>
+</html>

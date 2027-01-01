@@ -1,0 +1,2 @@
+qfmXX	3r3k/3rQ1pp/1p1P4/p1p5/q1P1P3/5P2/3R2PP/3R2K1 w - - 7 36	e4e5 d7e7 d6e7 d8d4 d2d4 c5d4	3020	98	4,33,61,1,5	349
+m3NzG	8/8/r1q3pk/3pPpNp/2pP1P1P/1p4P1/rP1K4/1RR1Q3 w - - 5 40	d2c3 c6b6 c3d2 b6d4 d2e2 a2b2 b1b2 d4b2 e1d2 b2a2 d2a2 a6a2 e2e3 b3b2 c1b1 c4c3 e3d3 a2a1 d3c2 d5d4 b1b2 c3b2	3000	99	16,61,3,2,15,25,14	643

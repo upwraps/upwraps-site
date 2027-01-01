@@ -1,0 +1,18 @@
+{
+  "name": "upwraps",
+  "short_name": "upwraps",
+  "description": "Projects, music, and hundreds of free games and tools.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "/upwraps-site/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/upwraps-site/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Every app", "url": "/upwraps-site/apps/" },
+    { "name": "upwrapOS", "url": "/upwraps-site/upwrapos/" }
+  ]
+}

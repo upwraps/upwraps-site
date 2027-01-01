@@ -1,0 +1,14 @@
+{
+  "name": "Nimbus Studio",
+  "short_name": "Nimbus",
+  "description": "A full IDE that runs entirely in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#1b1b22",
+  "theme_color": "#1b1b22",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

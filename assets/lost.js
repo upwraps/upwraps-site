@@ -1,0 +1,20 @@
+/* the 404 page: works out what was probably meant, and lets the black hole have the wrong address */
+(() => {
+  const { CAT, load, link } = window.UP, $ = (s) => document.querySelector(s), calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let path = location.pathname; try { path = decodeURIComponent(path); } catch {} path = path.replace(/index\.html$/, "");
+  const word = (path.split("/").filter(Boolean).pop() || "").toLowerCase().replace(/\.\w+$/, "").replace(/[\s_]+/g, "-").slice(0, 40);
+  $(".lost-t h1").textContent = `There's no page at ${path.length > 34 ? path.slice(0, 33) + "…" : path}`;
+
+  /* how many letters would have to change */
+  const gap = (a, b) => { let o = [], p = [...Array(b.length + 1).keys()]; for (let i = 1; i <= a.length; i++) { const q = [i]; for (let j = 1; j <= b.length; j++) { q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] !== b[j - 1])); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) q[j] = Math.min(q[j], o[j - 2] + 1); } o = p; p = q; } return p[b.length]; };
+  const W = [["apps", "Apps", "/upwraps-site/apps/"], ["site", "Site", "/upwraps-site/sites/"], ["sites", "Site", "/upwraps-site/sites/"], ["home", "Home", "/"], ["upwrapos", "upwrapOS", "/upwraps-site/upwrapos/"], ["os", "upwrapOS", "/upwraps-site/upwrapos/"], ["littlecity", "Little City", "/upwraps-site/little-city/"], ["city", "Little City", "/upwraps-site/little-city/"], ["desktop", "upwrapOS", "/upwraps-site/upwrapos/"], ["roblox", "Roblox games", "/upwraps-site/games/"], ["monsters", "Roblox games", "/upwraps-site/games/"], ["tva", "Roblox games", "/upwraps-site/games/"], ["jukebox", "Jukebox", "/upwraps-site/jukebox/"], ["music", "Jukebox", "/upwraps-site/jukebox/"], ["about", "About", "/upwraps-site/about/"], ["credits", "About", "/upwraps-site/about/"], ...["games", "chaos", "maths", "tools", "sound"].map((c) => [c, c[0].toUpperCase() + c.slice(1), `/upwraps-site/apps/${c}/`]), ...Object.keys(CAT).flatMap((s) => [[s, CAT[s].name, link(s)], [CAT[s].name.toLowerCase().replace(/\W+/g, "-"), CAT[s].name, link(s)]])];
+  const near = word.length > 1 ? W.map(([k, n, u]) => { const d = gap(word, k), m = Math.max(word.length, k.length); return [k === word ? 0 : word.length > 2 && (k.startsWith(word) || word.startsWith(k + "-") || k.split("-").includes(word)) ? 0.2 + d / 100 : d / m, n, u]; }).filter((x) => x[0] < 0.4).sort((a, b) => a[0] - b[0]).filter((x, i, A) => A.findIndex((y) => y[2] === x[2]) === i).slice(0, 3) : [];
+  if (near.length) { $(".lost-t p").textContent = near.length > 1 ? "Did you mean one of these?" : "Did you mean this?"; const B = $(".btns"); B.replaceChildren(...near.map(([, n, u], i) => { const a = document.createElement("a"); a.className = i ? "btn" : "btn main"; a.href = u; a.textContent = n; return a; }), Object.assign(document.createElement("a"), { className: "btn", href: "/", textContent: "Home" })); }
+
+  const hole = $(".lost-hole"); load("black-hole").then((a) => { a.run(hole, "wall"); const c = hole.querySelector("canvas"); if (c) setTimeout(() => document.body.classList.add("on"), 350); }).catch(() => {});
+  if (calm) return;
+  /* the letters of the address spiral in */
+  const box = $(".lost-in"), L = [...path.slice(0, 40)].map((ch, i, A) => { const s = document.createElement("span"); s.textContent = ch; box.append(s); return { s, i, k: i / Math.max(1, A.length - 1) - 0.5 }; }); let t0 = 0;
+  const f = (t) => { t0 ||= t; const T = (t - t0) / 1000, r = box.getBoundingClientRect(), R = Math.min(r.width * 0.42, r.height * 0.43); let left = 0; for (const o of L) { const u = Math.max(0, Math.min(1, (T - 0.9 - o.i * 0.09) / 2.6)), e = u * u * (3 - 2 * u); if (u < 1) left++; const a = o.k * Math.min(2.4, L.length * 0.11) - Math.PI / 2 + e * e * 9, d = R * (1 - e) ** 0.75; o.s.style.transform = `translate(-50%, -50%) translate(${Math.cos(a) * d}px, ${Math.sin(a) * d * (1 - 0.45 * e)}px) rotate(${a + Math.PI / 2}rad) scale(${1 - e * 0.85}, ${1 + e * 0.9})`; o.s.style.opacity = Math.min(1, T * 2) * (1 - e ** 6); } if (left) requestAnimationFrame(f); else box.remove(); };
+  requestAnimationFrame(f);
+})();

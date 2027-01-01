@@ -1,0 +1,2 @@
+RBuSm	6k1/5p2/Q3p1Np/2r5/3b4/5RP1/1q3PKP/8 b - - 1 34	c5c2 a6a8 g8h7 f3f7 h7g6 a8e8 d4g7 f7b7 g6h7 b7b2	3011	98	4,21,17,30,1,12,14	999
+FfRiu	r2q2k1/ppp3rp/1n1p3Q/6NP/3P1Pb1/6R1/PPP5/2K4R b - - 1 23	g4f5 h1g1 d8e7 g5e6 g7g3 g1g3 g8h8 g3g7 e7e6 g7h7 f5h7 h6e6	3050	97	4,21,13,2,25,12,14	874

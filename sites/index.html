@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>upwraps/sites: games, tools and simulations</title>
+  <meta name="theme-color" content="#000000">
+  <link rel="manifest" href="/upwraps-site/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/upwraps-site/assets/icon-180.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="upwraps">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }</script>
+</head>
+<body>
+  <nav class="topnav">
+    <a class="brand" href="../">upwraps</a>
+    <a href="./" aria-current="page">Sites</a>
+    <a href="../apps/">Apps</a>
+    <a class="hide-sm" href="../little-city/">Little City</a>
+    <a class="hide-sm" href="../upwrapos/">upwrapOS</a>
+    <button type="button" data-search aria-label="Search apps"><kbd>ctrl K</kbd></button>
+  </nav>
+  <section class="gx">
+    <canvas aria-hidden="true"></canvas>
+    <div class="gx-text">
+      <h1><span data-count></span> things to play with.</h1>
+      <p>Every planet is an app and every sun is a group. The black hole is upwrapOS. Drag to look around, then land on something.</p>
+      <input class="gx-find" type="search" placeholder="Search them all" aria-label="Search every app" autocomplete="off" spellcheck="false" enterkeyhint="go">
+      <p class="gx-none" role="status" hidden>Nothing matches that. Try a shorter word.</p>
+    </div>
+    <nav class="gx-cats" aria-label="Pick a group"></nav>
+    <a class="gx-tag" hidden></a>
+  </section>
+  <main class="hub">
+    <section class="bento" aria-label="Running now" data-apps="black-hole little-city murmuration road-racer fireworks terrain"></section>
+    <section class="osb cty"></section>
+    <section class="osb"></section>
+    <nav class="chips" aria-label="Sections"></nav>
+    <div class="count"></div>
+    <section class="all"></section>
+  </main>
+  <footer><a class="pill" href="../games/">Roblox games</a><a class="pill" href="../jukebox/">Jukebox</a><a class="pill" href="../about/">About and credits</a></footer>
+  <script src="catalog.js"></script>
+  <script src="apps.js"></script>
+  <script src="kit.js"></script>
+  <script src="hub.js"></script>
+  <script type="module" src="galaxy.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Roblox games by upwraps</title>
+  <meta name="description" content="Two Roblox games in the making: Shoot For Monsters, a haunted canyon you snipe your way through, and TVA, a desk job that goes wrong after hours.">
+  <meta property="og:title" content="Roblox games by upwraps">
+  <meta property="og:description" content="Shoot For Monsters and TVA, both still being built.">
+  <meta property="og:image" content="https://upwraps.pages.dev/games/img/silent-carnival.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#000000">
+  <link rel="manifest" href="/upwraps-site/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/upwraps-site/assets/icon-180.png">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/dead-acres.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Geist+Mono:wght@400..600&family=Michroma&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../sites/site.css">
+  <link rel="stylesheet" href="games.css">
+</head>
+<body class="rbx">
+  <nav class="topnav">
+    <a class="brand" href="../">upwraps</a>
+    <a aria-current="page" href="./">Games</a>
+    <a href="../sites/">Sites</a>
+    <a class="hide-sm" href="../apps/">Apps</a>
+    <a class="hide-sm" href="../about/">About</a>
+  </nav>
+
+  <section class="walk" aria-label="A walk through the worlds of Shoot For Monsters">
+    <div class="walk-v">
+      <div class="walk-l" aria-hidden="true"></div>
+      <div class="walk-r" aria-hidden="true"></div>
+      <div class="walk-s" aria-hidden="true"></div>
+      <div class="walk-t walk-h">
+        <h1>We're making two Roblox games.</h1>
+        <p>Neither is out yet. Scroll to walk through the first one, or skip ahead.</p>
+        <div class="gm-links"><a class="gm-go" href="#monsters">Shoot For Monsters</a><a class="gm-go o" href="#tva">TVA</a></div>
+      </div>
+      <div class="walk-t walk-w" aria-hidden="true"><b></b><span></span></div>
+    </div>
+  </section>
+
+  <main>
+    <section id="monsters" class="sec">
+      <div class="lead">
+        <h2>Shoot For Monsters</h2>
+        <p>You stand on a ledge at the end of a haunted canyon and snipe whatever walks out of the dark. Nothing dies. Every hit seals the monster in an egg, and what hatches is yours to keep.</p>
+      </div>
+      <ol class="loop">
+        <li class="l-scope"><img loading="lazy" src="img/scope.webp" width="579" height="579" alt="Looking down a green scope at a tall monster outlined in blue"><div><h3>Find it in the scope</h3><p>You can look into worlds you haven't reached yet. The outline shows how rare something is.</p></div></li>
+        <li><img loading="lazy" src="img/dice.webp" width="1096" height="623" alt="A die spinning in the air with the words Luck x1 above it"><div><h3>Roll for luck</h3><p>Your gun rolls dice when you hit. Better guns roll more of them.</p></div></li>
+        <li><img loading="lazy" src="img/egg.webp" width="1096" height="623" alt="A pale studded egg shaking and smoking"><div><h3>Crack the egg</h3><p>It shows how big the monster is and whether it mutated.</p></div></li>
+        <li><img loading="lazy" src="img/ghoul.webp" width="1096" height="623" alt="A huge pale Ghoul with long arms and a wide jaw, earning 548 dollars a second"><div><h3>Put it in your pen</h3><p>It pays you every second. Buy guns, or training dummies that raise your range and open the next world.</p></div></li>
+      </ol>
+      <div class="lead low">
+        <h3>330 monsters so far</h3>
+        <p>Ten of fifteen worlds are finished, and every world has its own monsters. The plan is 500. A night market comes next, then boss fights and weather.</p>
+      </div>
+      <div class="pack">
+        <img loading="lazy" src="img/moth.webp" width="1096" height="623" alt="Frost Moth, a pale blue moth from Frozen Reach">
+        <img loading="lazy" src="img/hag.webp" width="1096" height="623" alt="Marsh Lantern Hag holding up a glowing lantern in Rotwater Swamp">
+        <img loading="lazy" src="img/coyote.webp" width="1096" height="623" alt="Moon Coyote standing on two legs in Night Plains">
+      </div>
+    </section>
+
+    <section id="tva" class="sec tva">
+      <div class="lead">
+        <h2>TVA</h2>
+        <p>You work an intake desk at the Time Variance Authority, alone or with up to three friends. Five people step up every shift. Check them against today's rules and decide who gets through. The tools show you clues and never the answer.</p>
+      </div>
+      <div class="tdesk" id="desk">
+        <div class="desk-top"><span class="d-shift" role="status"></span><button type="button" class="d-rules" aria-expanded="false" aria-controls="rules">Rulebook</button></div>
+        <div class="desk-mid">
+          <div class="file">
+            <h3>Case file</h3>
+            <p class="f-say"></p>
+            <div class="f-row"><button type="button" data-t="file">Check papers</button><div class="f-out" data-o="file"></div></div>
+            <div class="f-row"><button type="button" data-t="aura">Scan aura</button><div class="f-out" data-o="aura"></div></div>
+            <div class="f-row"><button type="button" data-t="bag">Search pockets</button><div class="f-out" data-o="bag"></div></div>
+          </div>
+          <div class="rules" id="rules">
+            <h3>Today's rules</h3>
+            <ul>
+              <li>Timeline IDs end in A, B or C. Anything else is a rogue branch: <b>prune</b>.</li>
+              <li>A living aura moves. A flat line is a synth: <b>prune</b>.</li>
+              <li>Good papers but carrying contraband: <b>confiscate and approve</b>.</li>
+              <li>Everything in order: <b>approve</b>.</li>
+            </ul>
+            <p>Contraband: Reset Charge, stolen time pad, time stick.</p>
+          </div>
+        </div>
+        <div class="tick"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path class="h" d="M20 20V9M20 20l7 4"/><path class="e" d="M13 15v3M27 15v3"/><path class="m" d="M13 27q7 5 14 0"/></svg><p role="status"><b>Miss Tick</b><span></span></p></div>
+        <div class="desk-b">
+          <button type="button" class="yes" data-v="ok">Approve</button><button type="button" class="take" data-v="con">Confiscate &amp; approve</button><button type="button" class="no" data-v="pr">Prune</button>
+        </div>
+        <div class="over" hidden><h3 tabindex="-1"></h3><ul></ul><button type="button" class="again">Work another shift</button></div>
+      </div>
+      <div class="lead low">
+        <h3>After hours</h3>
+        <p>When the shift ends you walk to the elevator, and every mistake you made comes back on the way.</p>
+      </div>
+      <div class="hours">
+        <figure><img loading="lazy" src="img/synth.webp" width="1096" height="623" alt="A dark figure with a glowing red head waiting in an orange hallway"><figcaption>You let a synth through, so now it hunts you.</figcaption></figure>
+        <figure><img loading="lazy" src="img/floor.webp" width="1096" height="623" alt="Floor tiles disappearing into bright purple light"><figcaption>You missed a Reset Charge. The floor is gone in 45 seconds.</figcaption></figure>
+        <figure><img loading="lazy" src="img/lockdown.webp" width="1096" height="623" alt="A hallway lit completely red with a countdown at the top"><figcaption>You pruned someone innocent. Override two terminals to get out.</figcaption></figure>
+      </div>
+      <p class="fine">You can play it start to finish already, with placeholder art and no sound yet. It's a fan game and has nothing to do with Marvel or Disney.</p>
+    </section>
+
+    <section class="sec end">
+      <h2>Want to know when they're out?</h2>
+      <a class="gm-go" data-discord target="_blank" rel="noopener">Join the Discord</a>
+    </section>
+  </main>
+  <script src="../assets/data.js"></script>
+  <script src="games.js"></script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endfeather: a light Discord client for Windows, with Endcord built in</title>
+<meta name="description" content="Endfeather is a tiny Windows Discord client on the WebView2 runtime that ships with Windows, with the Endcord mod's plugins and themes loaded in. Free and open source.">
+<link rel="canonical" href="https://upwraps.pages.dev/endfeather/">
+<meta property="og:title" content="Endfeather">
+<meta property="og:description" content="A light Discord client for Windows with Endcord built in.">
+<meta property="og:url" content="https://upwraps.pages.dev/endfeather/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="app.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #ECEAF4;
+    --white: #FFFFFF;
+    --ink: #1D1A33;
+    --muted: #5E5A78;
+    --plum: #5B3A8E;
+    --haze: #A9B8E0;
+    --display: "Bricolage Grotesque", system-ui, sans-serif;
+    --body: "Atkinson Hyperlegible", system-ui, sans-serif;
+    --measure: 38rem;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0;
+    font: 400 1.0625rem/1.6 var(--body);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--plum); text-underline-offset: 0.18em; }
+  a:hover { color: var(--ink); }
+  :focus-visible { outline: 3px solid var(--plum); outline-offset: 3px; border-radius: 4px; }
+
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* ---- hero ---- */
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 2rem;
+    min-height: min(46rem, 92vh);
+    padding: 3rem 0 2rem;
+  }
+  .brand {
+    font: 700 1.125rem/1 var(--display);
+    letter-spacing: -0.01em;
+    display: flex; align-items: center; gap: 0.5rem;
+    margin: 0 0 3.5rem;
+  }
+  .brand img { width: 28px; height: 28px; }
+  .brand .by { margin-left: 0.35rem; font: 400 0.9375rem/1 var(--body); color: var(--muted); text-decoration: none; }
+  .brand .by:hover { color: var(--plum); text-decoration: underline; }
+  h1 {
+    font-family: var(--display);
+    font-weight: 300;
+    font-variation-settings: "opsz" 96;
+    font-size: clamp(2.75rem, 6.4vw, 5.25rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    margin: 0 0 1.5rem;
+    max-width: 12ch;
+  }
+  .lede { font-size: 1.25rem; line-height: 1.5; color: var(--muted); max-width: 30rem; margin: 0 0 2.25rem; }
+
+  .download { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.65rem;
+    background: var(--ink); color: var(--white);
+    font: 700 1.0625rem/1 var(--body);
+    text-decoration: none;
+    padding: 1.05rem 1.5rem 1.05rem 1.25rem;
+    border-radius: 999px;
+    transition: background-color 0.15s;
+  }
+  .btn:hover { background: var(--plum); color: var(--white); }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .meta { font-size: 0.9375rem; color: var(--muted); line-height: 1.45; }
+  .meta a { color: inherit; }
+
+  /* the feather: the one bold thing on the page */
+  .feather-stage { position: relative; aspect-ratio: 3 / 4; max-height: 40rem; justify-self: center; width: 100%; }
+  .feather { width: 100%; height: 100%; overflow: visible; }
+  .feather .vane { fill: var(--white); stroke: var(--ink); stroke-width: 1.4; }
+  .feather .barb { stroke: var(--haze); stroke-width: 1.1; fill: none; stroke-linecap: round; }
+  .feather .rachis { stroke: var(--ink); stroke-width: 2.4; fill: none; stroke-linecap: round; }
+  .feather .tip { fill: var(--plum); }
+  .feather .down { stroke: var(--muted); opacity: 0.55; }
+  .drift { transform-origin: 50% 20%; animation: drift 9s ease-in-out infinite alternate; }
+  @keyframes drift {
+    from { transform: translate(-2%, -2%) rotate(-7deg); }
+    to   { transform: translate(3%, 3%) rotate(5deg); }
+  }
+  @media (prefers-reduced-motion: reduce) { .drift { animation: none; transform: rotate(-4deg); } }
+
+  /* ---- sections ---- */
+  section { padding: 4.5rem 0; border-top: 1px solid rgba(29, 26, 51, 0.14); }
+  .cols { display: grid; grid-template-columns: 16rem minmax(0, var(--measure)); gap: 1.5rem 4rem; }
+  h2 {
+    font: 600 1.75rem/1.15 var(--display);
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+  .cols p { margin: 0 0 1rem; }
+  .cols p:last-child { margin-bottom: 0; }
+
+  .news { margin: 0 0 1.25rem; padding-left: 1.1rem; }
+  .news li { padding-left: 0.25rem; margin-bottom: 0.75rem; }
+  .news li::marker { color: var(--plum); }
+  .news code { font-size: 0.9em; background: var(--white); padding: 0.05em 0.3em; border-radius: 4px; }
+  .features { list-style: none; margin: 0; padding: 0; }
+  .features li { padding: 0 0 1.25rem; }
+  .features li:last-child { padding-bottom: 0; }
+  .features strong { display: block; font-family: var(--display); font-weight: 600; font-size: 1.125rem; letter-spacing: -0.01em; }
+  .features span { color: var(--muted); }
+
+  .steps { margin: 0; padding: 0; list-style: none; counter-reset: step; }
+  .steps li { counter-increment: step; display: grid; grid-template-columns: 2.25rem 1fr; padding-bottom: 1.1rem; }
+  .steps li::before {
+    content: counter(step);
+    font: 600 1rem/1.6 var(--display);
+    color: var(--plum);
+  }
+
+  code {
+    font: 0.9em/1 ui-monospace, "Cascadia Code", Consolas, monospace;
+    background: var(--white); padding: 0.15em 0.4em; border-radius: 4px;
+    overflow-wrap: anywhere;
+  }
+
+  footer { padding: 3rem 0 4rem; border-top: 1px solid rgba(29, 26, 51, 0.14); color: var(--muted); font-size: 0.9375rem; }
+  footer p { max-width: 46rem; margin: 0 0 0.75rem; }
+
+  @media (max-width: 52rem) {
+    .hero { grid-template-columns: 1fr; min-height: 0; padding-top: 2rem; }
+    .brand { margin-bottom: 2.5rem; }
+    .feather-stage { grid-row: 1; max-height: 15rem; aspect-ratio: auto; height: 15rem; margin-top: -1rem; }
+    .hero-copy { grid-row: 2; }
+    .cols { grid-template-columns: 1fr; }
+    section { padding: 3.25rem 0; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <div class="hero-copy">
+      <p class="brand"><img src="icon.svg" alt="">Endfeather<a class="by" href="https://upwraps.pages.dev/">by upwraps</a></p>
+      <h1>Discord with Endcord, at a fraction of the weight.</h1>
+      <p class="lede">A tiny Windows app for Discord that uses the browser engine already built into Windows, with Endcord's plugins and themes loaded in.</p>
+      <div class="download">
+        <a class="btn" id="dl" href="https://github.com/upwraps/Endfeather/releases/latest/download/Endfeather.exe">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11m0 0-4.5-4.5M10 13l4.5-4.5M3 17h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Windows
+        </a>
+        <p class="meta" id="dl-meta">Windows 10 or 11, 64-bit<br><a href="https://github.com/upwraps/Endfeather">Source on GitHub</a></p>
+      </div>
+    </div>
+
+    <div class="feather-stage" aria-hidden="true">
+      <svg class="feather" viewBox="0 0 300 400">
+        <g class="drift">
+          <path class="vane" d="M151 26 C 196 66, 222 128, 220 178 L 190 194 L 214 206 C 206 252, 184 296, 152 324 C 128 306, 104 272, 98 228 C 90 166, 108 82, 151 26 Z"/>
+          <g class="barb">
+            <path d="M151 62 C 168 72, 184 88, 194 106"/>
+            <path d="M151 92 C 172 102, 194 122, 206 146"/>
+            <path d="M151 124 C 174 134, 198 156, 212 176"/>
+            <path d="M151 156 C 166 164, 178 176, 186 192"/>
+            <path d="M151 206 C 172 214, 192 226, 206 240"/>
+            <path d="M151 240 C 168 250, 182 264, 190 282"/>
+            <path d="M151 272 C 162 282, 170 296, 172 306"/>
+            <path d="M151 76 C 136 88, 124 104, 116 124"/>
+            <path d="M151 108 C 132 120, 116 140, 106 164"/>
+            <path d="M150 142 C 130 156, 112 178, 102 204"/>
+            <path d="M150 178 C 130 192, 114 214, 104 240"/>
+            <path d="M150 214 C 132 228, 118 250, 112 274"/>
+            <path d="M150 250 C 136 264, 128 282, 126 300"/>
+          </g>
+          <g class="barb down">
+            <path d="M150 330 C 138 322, 124 322, 116 332"/>
+            <path d="M150 336 C 140 334, 128 340, 124 352"/>
+            <path d="M151 330 C 164 320, 178 320, 186 330"/>
+            <path d="M151 338 C 162 336, 174 342, 178 354"/>
+            <path d="M150 346 C 144 348, 138 356, 138 366"/>
+          </g>
+          <path class="tip" d="M151 26 C 162 38, 170 50, 174 62 C 164 58, 157 55, 151 53 C 145 55, 138 58, 128 62 C 132 50, 140 38, 151 26 Z"/>
+          <path class="rachis" d="M151 36 C 153 140, 152 250, 150 352 C 149 366, 146 378, 140 390"/>
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <section id="news" hidden>
+    <div class="cols">
+      <h2 id="news-title">What's new</h2>
+      <div>
+        <ul class="news" id="news-list"></ul>
+        <p class="meta"><a id="news-all" href="https://github.com/upwraps/Endfeather/blob/main/CHANGELOG.md">Every version's changes</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cols">
+      <h2>What you get</h2>
+      <ul class="features">
+        <li><strong>Endcord, ready to go</strong><span>Plugins, themes and the Endcord settings panel appear inside Discord. There's nothing extra to install.</span></li>
+        <li><strong>Small and quiet</strong><span>No bundled Chromium. Close the window and Endfeather waits in the tray using little memory, and pings still arrive.</span></li>
+        <li><strong>Less tracking</strong><span>Discord's analytics, crash reporting and Nitro promo calls are answered on your machine and never sent.</span></li>
+        <li><strong>Voice, video and screen share</strong><span>It runs Discord's own web app, so calls work the same as in a browser.</span></li>
+        <li><strong>Push to talk, even in a game</strong><span>Pick a key and Endfeather passes it to Discord while another app is focused. The browser version of Discord can't do this on its own.</span></li>
+        <li><strong>Shows what you're playing</strong><span>Games appear as your Discord status, both the ones that report to Discord and the ones Endfeather recognises by their exe.</span></li>
+        <li><strong>Keys that work from anywhere</strong><span>Ctrl+Alt+Shift+D shows or hides Discord. You can also set keys to mute and deafen without leaving your game.</span></li>
+        <li><strong>Unread counts where you look</strong><span>Pings show on the tray icon and the taskbar button, and the button flashes when a new one arrives.</span></li>
+        <li><strong>Keeps itself up to date</strong><span>Endfeather and Endcord both check for new versions daily and verify every download.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="cols">
+      <h2>How Endcord gets in</h2>
+      <div>
+        <ol class="steps">
+          <li><span>On first launch, Endfeather downloads the latest Endcord browser build from <a href="https://github.com/Endcord/Endcord/releases">Endcord's GitHub releases</a>.</span></li>
+          <li><span>It checks the download against Endcord's published checksums and throws away anything that doesn't match.</span></li>
+          <li><span>It loads Endcord into Discord as a browser extension.</span></li>
+          <li><span>Once a day it looks for a newer Endcord, and an update takes effect on the next launch. You can also choose <em>Update Endcord now</em> from the tray.</span></li>
+        </ol>
+        <p>To use plain Discord, untick <em>Load Endcord</em> in the tray menu.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cols">
+      <h2>Before you run it</h2>
+      <div>
+        <p>You need Windows 10 or 11. There's nothing else to install: Endfeather uses the WebView2 runtime that comes with Windows.</p>
+        <p>The app isn't code-signed yet, so SmartScreen may warn you. Choose <em>More info</em>, then <em>Run anyway</em>. Each release lists its SHA-256 checksum so you can check the file<span id="sha-line">.</span></p>
+        <p>Endfeather runs from wherever you save it. To install it properly, right-click the tray icon and choose <em>Install to Start menu</em>. That needs no admin, and you can then remove it from <em>Settings &gt; Apps</em> like any other app.</p>
+        <p>If you use <a href="https://scoop.sh">Scoop</a>, run <code>scoop bucket add endfeather https://github.com/upwraps/Endfeather</code> and then <code>scoop install endfeather</code>.</p>
+        <p>Your login and settings are kept in <code>%LocalAppData%\Endfeather</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cols">
+      <h2>Worth knowing</h2>
+      <div>
+        <p>Client mods like Endcord are against Discord's Terms of Service. Accounts are rarely actioned for them, but you use Endfeather at your own risk.</p>
+        <p>Endfeather has no Krisp noise suppression. That needs the official app.</p>
+        <p>Every version's changes are listed in the <a href="https://github.com/upwraps/Endfeather/blob/main/CHANGELOG.md">changelog</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Endfeather is free and open source under the MIT licence, and is a fork of <a href="https://github.com/PointOfPressure/Feathercord">Feathercord</a>. <a href="https://endcord.com">Endcord</a> is a separate GPL-3.0 project, downloaded from its own releases.</p>
+    <p>Not affiliated with or endorsed by Discord Inc. or the Endcord project.</p>
+  </div>
+</footer>
+
+<script>
+  // Fill in the version, size and checksum of the latest release. The button works without this.
+  fetch("https://api.github.com/repos/upwraps/Endfeather/releases/latest")
+    .then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(async rel => {
+      const exe = rel.assets.find(a => a.name === "Endfeather.exe");
+      if (!exe) return;
+      const mb = (exe.size / 1048576).toFixed(1);
+      document.getElementById("dl-meta").innerHTML =
+        `Version ${rel.tag_name.replace(/^v/, "")}, ${mb} MB, for Windows 10 or 11 (64-bit)<br>` +
+        `<a href="${rel.html_url}">Release notes</a> and <a href="https://github.com/upwraps/Endfeather">source on GitHub</a>`;
+      showNews(rel);
+      const sums = rel.assets.find(a => a.name === "SHA256SUMS");
+      if (sums) {
+        const line = document.getElementById("sha-line");
+        line.innerHTML = `, listed in <a href="${sums.browser_download_url}">SHA256SUMS</a>.`;
+      }
+    })
+    .catch(() => {});
+
+  // The release notes are the CHANGELOG.md section: "- " bullets, wrapped lines
+  // indented under them, and **bold**, *italic*, `code`. Escape first, then format.
+  function showNews(rel) {
+    const esc = t => t.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const inline = t => esc(t)
+      .replace(/``\s?(.+?)\s?``|`([^`]+)`/g, (_, a, b) => `<code>${a ?? b}</code>`)
+      .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2">$1</a>')
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*(.+?)\*/g, "<em>$1</em>");
+    const items = [];
+    for (const line of (rel.body || "").split(/\r?\n/)) {
+      if (/^- /.test(line)) items.push(line.slice(2));
+      else if (/^\s+\S/.test(line) && items.length) items[items.length - 1] += " " + line.trim();
+      else if (line.trim()) break; // the "All changes" link and anything after
+    }
+    if (!items.length) return;
+    document.getElementById("news-title").textContent = `What's new in ${rel.tag_name.replace(/^v/, "")}`;
+    document.getElementById("news-list").innerHTML = items.map(i => `<li>${inline(i)}</li>`).join("");
+    document.getElementById("news").hidden = false;
+  }
+</script>
+</body>
+</html>

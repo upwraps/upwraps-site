@@ -1,0 +1,14 @@
+Maia-3 (Maia3-5M) in Rooq
+=========================
+
+Model:    Maia3-5M by the Computational Social Science Lab (CSSLab), University of Toronto.
+Paper:    Daniel Monroe, George Eilender, Philip Chalmers, Zhenwei Tang, Ashton Anderson.
+          "Chessformer: A Unified Architecture for Chess Modeling". ICLR 2026.
+          https://openreview.net/forum?id=2ltBRzEHyd  (paper licence CC BY 4.0)
+Card:     https://huggingface.co/UofTCSSLab/Maia3-5M
+Weights:  the model card states no licence for the weights ("see repo").
+          Rooq uses them by the owner's decision of 17 Nov 2026 and will switch to Maia-2 (MIT)
+          if CSSLab objects (one switch: packages/bots/src/config.ts).
+File:     maia3-5m.onnx = maia3_5m.onnx from the npm package maia3-js@0.2.0 (MIT, cemoss17),
+          sha256 f7bd01b3e41dceb5e93eb9f4c61e9c4db8b35411effd1d8c984b006cd74bb804, unmodified.
+Runtime:  maia3-js (MIT) and ONNX Runtime Web (MIT), in a Web Worker in your browser.

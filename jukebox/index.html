@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jukebox, by upwraps</title>
+  <meta name="description" content="Flick through a crate of records and put one on.">
+  <meta property="og:title" content="Jukebox">
+  <meta property="og:description" content="Flick through a crate of records and put one on.">
+  <meta name="theme-color" content="#000000">
+  <link rel="manifest" href="/upwraps-site/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/upwraps-site/assets/icon-180.png">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../sites/site.css">
+  <link rel="stylesheet" href="jukebox.css">
+</head>
+<body>
+  <nav class="topnav">
+    <a class="brand" href="../">upwraps</a>
+    <a href="../sites/">Sites</a>
+    <a class="hide-sm" href="../apps/">Apps</a>
+    <a aria-current="page" href="../jukebox/">Jukebox</a>
+    <a href="../about/">About</a>
+  </nav>
+  <main class="jb">
+    <div class="jb-deck" aria-hidden="true"><div class="jb-disc"><i></i></div><div class="jb-arm"></div></div>
+    <div class="jb-crate" tabindex="0" role="listbox" aria-label="Records. Use the left and right arrow keys"></div>
+    <div class="jb-now"><h1></h1><p></p></div>
+    <div class="jb-ctl"><button class="btn" data-a="prev">Back</button><button class="btn main" data-a="play">Play</button><button class="btn" data-a="next">Next</button><button class="btn" data-a="mix">Shuffle</button></div>
+    <div class="jb-em"></div>
+  </main>
+  <section class="hub all-t"><h2>Every record</h2><input class="find" type="search" placeholder="Find a song or artist" aria-label="Find a song or artist"><div class="jb-trs"></div></section>
+  <script src="../assets/data.js"></script>
+  <script src="jukebox.js"></script>
+</body>
+</html>

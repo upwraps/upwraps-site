@@ -1,0 +1,2 @@
+G9hB4	k7/P6R/1KP5/8/2P3rp/8/5p2/8 b - - 1 50	f2f1q h7h8 g4g8 h8g8 f1f8 g8f8	458	99	1,27,5,6,23,47	547
+F5cUd	r4qrk/p4p2/1p3Pp1/2p1Pp1p/2Pp1P1Q/3P3R/PP3K1P/n1B5 b - - 1 26	a1c2 h4h5 g6h5 h3h5 f8h6 h5h6	479	98	27,13,5,6,23,2,12	341

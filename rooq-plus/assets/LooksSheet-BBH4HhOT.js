@@ -1,0 +1,1 @@
+import"./index-BKTifqnx.js";import{S as r}from"./Sheet-CehlAO3j.js";import{L as s}from"./Looks-DODnOX34.js";function n(e,o){r(e,{title:"Board and pieces",get onclose(){return o.onclose},flush:!0,xl:!0,children:(t,l)=>{s(t,{wide:!0})},$$slots:{default:!0}})}export{n as default};

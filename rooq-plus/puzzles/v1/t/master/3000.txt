@@ -1,0 +1,4 @@
+GfZnu	4r2k/6R1/5Ppp/p1p5/1p3K2/P7/2P5/8 b - - 1 41	g6g5 f4f5 b4a3 g7e7	3021	94	3,18,1,7,20,0	497
+XkCQd	8/Q4ppp/4qk2/2pb4/5B2/3P2P1/PPP2PKP/R3nR2 w - - 5 23	g2g1 e1f3 g1h1 f6g6	3008	97	3,18,7,2,0	337
+giVL1	8/8/6pk/6rp/8/7P/6RK/8 w - - 16 59	g2g5 h6g5 h2g3 g5f6 g3f2 g6g5 f2e2 f6e6	3043	96	3,18,1,7,25,14,39	610
+oalxi	8/8/2pkN3/5K2/1p6/8/8/8 w - - 1 52	e6d4 d6d5 d4b3 c6c5 b3d2 d5d4	3006	92	3,18,1,43,5,7,25	775

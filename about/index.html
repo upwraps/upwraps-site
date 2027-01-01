@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About upwraps</title>
+  <meta name="description" content="What this site is, what it uses, and what happens to your data.">
+  <meta property="og:title" content="About upwraps">
+  <meta property="og:description" content="What this site is, what it uses, and what happens to your data.">
+  <meta name="theme-color" content="#000000">
+  <link rel="manifest" href="/upwraps-site/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/upwraps-site/assets/icon-180.png">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../sites/site.css">
+</head>
+<body>
+  <nav class="topnav">
+    <a class="brand" href="../">upwraps</a>
+    <a href="../sites/">Sites</a>
+    <a class="hide-sm" href="../apps/">Apps</a>
+    <a class="hide-sm" href="../games/">Games</a>
+    <a href="../jukebox/">Jukebox</a>
+    <a aria-current="page" href="../about/">About</a>
+  </nav>
+  <main class="hub abt-p">
+    <h1>I make things for fun and put them all in one place.</h1>
+    <p>This site has <a href="../apps/"><span data-n>hundreds of</span> small apps</a>, <a href="../upwrapos/">a desktop that runs them</a>, <a href="../little-city/">a whole city you can walk round</a>, <a href="../jukebox/">a jukebox</a>, <a href="../games/">two Roblox games in the making</a> and <a href="../#projects">my bigger projects</a>. It's plain HTML, CSS and JavaScript with no accounts, no ads and no tracking of my own.</p>
+    <p class="ab-l"></p>
+    <h2>Your data</h2>
+    <p>Files you open in an app stay on your device. Notes, high scores, stars and upwrapOS files are saved in this browser only, so clearing your browser data removes them. Leaving upwrapOS switches it off, and closing its Tern browser forgets everything you did in it. A few apps need live information, so they ask these services for it:</p>
+    <dl><dt>Open-Meteo</dt><dd>the weather, for the town you type</dd><dt>Radio Browser</dt><dd>the station list in World Radio. The station you pick streams straight to you</dd><dt>Where the ISS at?</dt><dd>the space station's position</dd><dt>US Geological Survey</dt><dd>earthquakes</dd><dt>Nager.Date</dt><dd>public holidays, for the country you pick</dd><dt>Bing</dt><dd>web searches in Tern, the upwrapOS browser, which also opens the sites you visit there</dd><dt>Spotify</dt><dd>the music player, which sets its own cookies</dd><dt>jsDelivr and Google Fonts</dt><dd>library files and the typeface</dd></dl>
+    <p>Before Tern opens a site, my server may check whether that site can be shown in a tab. The check sends the address without anything after the question mark, and nothing is saved. Tern keeps no history or tabs after you close it. Bing can still set its own cookies when you search, and sites that can't be shown in a tab open in a window of your own browser, which keeps its own history.</p>
+    <p>Speech to text uses your browser's own speech service, and some browsers send the sound to their maker to do it.</p>
+    <h2>Built with</h2>
+    <p>Thank you to the people behind these open-source projects.</p>
+    <dl><dt>three.js</dt><dd>every 3D scene <small>MIT</small></dd><dt>Lucide</dt><dd>the app icons <small>ISC</small></dd><dt>Pyodide</dt><dd>Python in the code runner <small>MPL-2.0</small></dd><dt>fengari-web</dt><dd>Lua in the code runner <small>MIT</small></dd><dt>sql.js</dt><dd>SQL playground <small>MIT</small></dd><dt>PGlite</dt><dd>Postgres in the browser <small>Apache-2.0</small></dd><dt>TypeScript</dt><dd>code runner <small>Apache-2.0</small></dd><dt>Prettier</dt><dd>code formatter <small>MIT</small></dd><dt>SVGO</dt><dd>SVG optimiser <small>MIT</small></dd><dt>marked</dt><dd>Markdown <small>MIT</small></dd><dt>Viz.js</dt><dd>Graphviz diagrams <small>MIT</small></dd><dt>PDF.js</dt><dd>reading PDFs <small>Apache-2.0</small></dd><dt>pdf-lib</dt><dd>editing PDFs <small>MIT</small></dd><dt>Tesseract.js</dt><dd>reading text in pictures <small>Apache-2.0</small></dd><dt>MediaPipe Tasks</dt><dd>background remover <small>Apache-2.0</small></dd><dt>WebLLM</dt><dd>local AI chat <small>Apache-2.0</small></dd><dt>OpenPGP.js</dt><dd>PGP messages <small>LGPL-3.0</small></dd><dt>fflate</dt><dd>zip files <small>MIT</small></dd><dt>gifenc</dt><dd>making GIFs <small>MIT</small></dd><dt>lamejs</dt><dd>making MP3s <small>LGPL-3.0</small></dd><dt>jsQR</dt><dd>reading QR codes <small>Apache-2.0</small></dd><dt>qrcode-generator</dt><dd>making QR codes <small>MIT</small></dd><dt>JsBarcode</dt><dd>barcodes <small>MIT</small></dd><dt>SmilesDrawer</dt><dd>molecules <small>MIT</small></dd><dt>Delaunator</dt><dd>low-poly pictures <small>ISC</small></dd><dt>TopoJSON client and World Atlas</dt><dd>maps <small>ISC</small></dd><dt>unicode-emoji-json</dt><dd>emoji search <small>MIT</small></dd><dt>d3-celestial star data</dt><dd>Tonight's Sky <small>BSD-3-Clause</small></dd></dl>
+    <p>The land outlines come from Natural Earth, which is in the public domain. Classic games like chess and solitaire belong to everyone. The rest of the games, art and sound here are my own versions.</p>
+  </main>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/counts.js"></script>
+  <script>
+    (() => { const n = document.querySelector("[data-n]"), c = window.APP_COUNTS || {}; const v = c.total || c.apps || c.n || Object.values(c).find((x) => typeof x === "number"); if (v) n.textContent = v; const s = SITE.socials, L = [["GitHub", s.github], ["Discord server", s.discord], ["TikTok", s.tiktok]]; document.querySelector(".ab-l").innerHTML = L.map(([a, u]) => `<a class="btn" href="${u}" target="_blank" rel="noopener">${a}</a>`).join(" "); })();
+  </script>
+</body>
+</html>

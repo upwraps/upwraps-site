@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ask · upwraps</title>
+<meta name="description" content="Ask about upwraps's projects and what's on the todo list, what's broken and what got fixed. Every answer is drawn in dots.">
+<link rel="icon" href="/favicon.ico">
+<style>
+:root { --font: -apple-system, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", Inter, system-ui, sans-serif; --ink: #121214; --soft: #8b8b92; --go: #ff4a1c; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: #000; font-family: var(--font); -webkit-font-smoothing: antialiased; }
+body { display: flex; flex-direction: column; align-items: center; }
+header { width: 100%; max-width: 980px; display: flex; justify-content: space-between; align-items: center; padding: 22px 24px 0; color: #fff; }
+header a { color: #fff; text-decoration: none; font-weight: 800; font-size: 24px; letter-spacing: -.03em; }
+header span { color: #77777e; font-size: 14px; }
+h1 { color: #fff; font-size: clamp(22px, 4vw, 30px); font-weight: 650; letter-spacing: -.02em; text-align: center; margin: 26px 20px 18px; line-height: 1.2; }
+#app { position: relative; width: min(460px, calc(100% - 24px)); flex: 1; min-height: 0; max-height: 860px; margin-bottom: 18px; background: #f6f6f4; border-radius: 34px; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 30px 90px rgba(255,255,255,.06); }
+#feed { flex: 1; overflow-y: auto; padding: 16px 14px 8px; display: flex; flex-direction: column; gap: 14px; scrollbar-width: none; }
+#feed::-webkit-scrollbar { display: none; }
+#idle { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-height: 330px; }
+#idle canvas { width: 230px; height: 230px; margin-top: 18px; }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 0 6px 6px; }
+.chip { border: 0; background: #fff; color: #2a2a2e; font: 500 13px var(--font); padding: 9px 14px; border-radius: 999px; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.chip:hover { background: #ececea; }
+.chip:focus-visible, #go:focus-visible { outline: 2px solid var(--go); outline-offset: 2px; }
+.card { position: relative; border-radius: 26px; padding: 16px 20px 20px; flex-shrink: 0; overflow: hidden; animation: grow .55s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes grow { from { opacity: 0; transform: translateY(18px) scale(.97); } }
+.card canvas { display: block; width: 100%; height: 210px; }
+.big { font-size: 40px; font-weight: 700; letter-spacing: -.035em; line-height: 1.05; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.sub { font-size: 13px; color: var(--soft); margin-top: 5px; }
+.q { font-size: 12px; opacity: .55; margin-bottom: 2px; }
+.dist { background: #ecf1fd; color: var(--ink); }
+.day { background: #ffeadb; color: var(--ink); }
+.night { background: #0a0e24; color: #f3f4ff; } .night .sub { color: #9aa0c6; }
+.money { background: #def5e8; color: var(--ink); }
+.plot { background: #000; color: #fff; } .plot .sub { color: #8d8d96; }
+.draw { background: #fff; color: var(--ink); }
+.help { background: #fff; color: var(--ink); } .help .big { font-size: 22px; letter-spacing: -.01em; }
+.help .chips, .all .chips { justify-content: flex-start; padding: 12px 0 0; } .help .chip, .all .chip { background: #f1f1ef; }
+.proj { background: #0d0d10; color: #fff; } .proj .sub { color: #9a9aa3; }
+.desc { font-size: 14px; line-height: 1.5; color: #d6d6dc; margin-top: 10px; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.links a { font: 600 13px var(--font); color: #121214; background: var(--a, #fff); padding: 9px 14px; border-radius: 999px; text-decoration: none; }
+.links a + a { background: #26262c; color: #e6e6ea; }
+.links a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.notes { background: #fff; color: var(--ink); } .notes .big { font-size: 30px; }
+.all { background: #fff; color: var(--ink); }
+.items { list-style: none; padding: 0; margin-top: 12px; display: grid; gap: 7px; }
+.items li { font-size: 14px; line-height: 1.4; display: flex; gap: 10px; }
+.items li b { min-width: 30px; font-weight: 700; color: var(--soft); font-variant-numeric: tabular-nums; }
+.proj .items li { color: #d6d6dc; }
+.items li.done { color: var(--soft); text-decoration: line-through; }
+form { position: relative; margin: 8px 12px 12px; }
+.box { position: relative; background: #fff; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.07); display: flex; align-items: center; }
+.box input, .ghost { font: 400 15px var(--font); padding: 15px 56px 15px 20px; width: 100%; border: 0; background: transparent; color: var(--ink); outline: none; }
+.ghost { position: absolute; inset: 0; color: #b4b4ba; pointer-events: none; white-space: pre; overflow: hidden; }
+.ghost b { color: transparent; font-weight: 400; }
+#go { position: absolute; right: 7px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--go); color: #fff; cursor: pointer; display: grid; place-items: center; transition: opacity .2s; }
+#go:disabled { opacity: .35; cursor: default; }
+footer { color: #5e5e66; font-size: 12px; margin-bottom: 14px; text-align: center; padding: 0 20px; }
+@media (max-height: 720px) { h1 { margin: 14px 20px 10px; } #idle canvas { width: 170px; height: 170px; } }
+@media (prefers-reduced-motion: reduce) { .card { animation: none; } }
+</style>
+</head>
+<body>
+<header><a href="/">upwraps</a><span>Ask</span></header>
+<h1>Ask about my projects, todos, bugs and fixes.</h1>
+<main id="app">
+  <div id="feed">
+    <div id="idle">
+      <canvas id="blob" aria-hidden="true"></canvas>
+      <div class="chips" id="starter"></div>
+    </div>
+  </div>
+  <form id="f" autocomplete="off">
+    <div class="box">
+      <div class="ghost" id="ghost"></div>
+      <input id="in" aria-label="Ask a question" placeholder="what are you working on" enterkeyhint="send">
+      <button id="go" type="submit" aria-label="Send" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </form>
+</main>
+<footer>Answers come from my projects and my public notes. Nothing you type leaves this page. Press Tab to take the grey suggestion.</footer>
+<script src="/upwraps-site/assets/data.js"></script>
+<script>
+"use strict";
+const $ = (s) => document.querySelector(s);
+const feed = $("#feed"), input = $("#in"), ghost = $("#ghost"), go = $("#go");
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const TAU = Math.PI * 2, rad = (d) => d * Math.PI / 180;
+
+/* ---------- dot canvases ---------- */
+const scenes = new Set();
+function scene(canvas, draw) {
+  const sc = { canvas, draw, born: performance.now(), start: [], on: true };
+  const io = new IntersectionObserver(([e]) => { sc.on = e.isIntersecting; }); io.observe(canvas);
+  scenes.add(sc); return sc;
+}
+function size(sc) { const c = sc.canvas, d = Math.min(2, devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight;
+  if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); }
+  const x = c.getContext("2d"); x.setTransform(d, 0, 0, d, 0, 0); x.clearRect(0, 0, w, h); return [x, w, h]; }
+/* draws points [x, y, r, colour]; on first show each dot flies in from a scatter */
+function dots(x, sc, pts, p, w, h) {
+  for (let i = sc.start.length; i < pts.length; i++) { const a = Math.random() * TAU, d = (.5 + Math.random()) * Math.max(w, h) * .55; sc.start.push([w / 2 + Math.cos(a) * d, h / 2 + Math.sin(a) * d]); }
+  for (let i = 0; i < pts.length; i++) {
+    const [px, py, r, c] = pts[i]; let q = calm ? 1 : Math.max(0, Math.min(1, p * 1.7 - (i % 89) / 89 * .7)); q = 1 - Math.pow(1 - q, 3);
+    const s = sc.start[i]; x.fillStyle = c; x.fillRect(s[0] + (px - s[0]) * q - r / 2, s[1] + (py - s[1]) * q - r / 2, r, r);
+  }
+}
+const fib = (n) => { const out = [], g = Math.PI * (3 - Math.sqrt(5)); for (let i = 0; i < n; i++) { const y = 1 - (i + .5) / n * 2, r = Math.sqrt(1 - y * y), a = g * i; out.push([Math.cos(a) * r, y, Math.sin(a) * r]); } return out; };
+const BLOBPTS = fib(1100);
+function loop(now) {
+  for (const sc of scenes) { if (!sc.on || !sc.canvas.isConnected) { if (!sc.canvas.isConnected) scenes.delete(sc); continue; }
+    const t = (now - sc.born) / 1000, p = Math.min(1, t / 1.1); const [x, w, h] = size(sc); sc.draw(x, w, h, calm ? 0 : t, p, sc); }
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+
+/* idle blob */
+scene($("#blob"), (x, w, h, t, p, sc) => {
+  const R = Math.min(w, h) * .36, cy = Math.cos(t * .35), sy = Math.sin(t * .35), pts = [];
+  for (const [a, b, c] of BLOBPTS) {
+    const k = 1 + .13 * Math.sin(3 * a + t * 1.1) + .1 * Math.sin(4 * b + t * 1.4) + .08 * Math.sin(5 * c + t * .8);
+    const X = a * cy - c * sy, Z = a * sy + c * cy, Y = b * .92 + Z * .08;
+    const z = (Z + 1) / 2; pts.push([w / 2 + X * R * k, h / 2 - Y * R * k, 1.1 + z * 1.2, `rgba(20,20,24,${.15 + z * .7})`]);
+  }
+  dots(x, sc, pts, p, w, h);
+});
+
+/* ---------- cards ---------- */
+function card(kind, q, big, sub, draw) {
+  $("#idle")?.remove();
+  const el = document.createElement("section"); el.className = "card " + kind;
+  el.innerHTML = `<div class="q"></div>${draw ? "<canvas aria-hidden='true'></canvas>" : ""}<div class="big"></div><div class="sub"></div>`;
+  el.querySelector(".q").textContent = q; el.querySelector(".big").textContent = big; el.querySelector(".sub").textContent = sub || "";
+  el.setAttribute("aria-label", q + ": " + big + (sub ? ", " + sub : ""));
+  feed.append(el); if (draw) scene(el.querySelector("canvas"), draw);
+  requestAnimationFrame(() => feed.scrollTo({ top: feed.scrollHeight, behavior: calm ? "auto" : "smooth" }));
+  return el;
+}
+function countUp(el, to, fmt) { if (calm) { el.textContent = fmt(to); return; } const t0 = performance.now();
+  const step = (n) => { const k = Math.min(1, (n - t0) / 900); el.textContent = fmt(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
+
+/* ---------- what /ask knows: the projects on this site and the public notes ---------- */
+const PROJECTS = [];
+for (const p of SITE.projects) for (const q of p.parts || [p]) PROJECTS.push({ name: q.name, desc: p.parts ? p.desc : p.desc, accent: q.accent || p.accent, tags: p.tags || [], links: q.links || p.links || [], page: q.page || p.page || [], repo: q.repo || p.repo || "" });
+const ALIAS = { "Tern": ["tern browser", "browser"], "Stratus": ["mc browser", "minecraft browser", "minecraft in the browser"], "Nimbus Studio": ["nimbus", "vs code", "vscode", "ide", "code editor"],
+  "TI-84 Evo AI": ["ti84", "ti-84", "ti 84", "calculator", "calc"], "up's ai": ["up ai", "ups ai", "upsai", "discord bot", "bot client"], "Drift": ["ios spoofer", "iphone spoofer"], "Veyra": ["android spoofer"],
+  "Rooq+": ["rooq", "chess"], "Dihrill": ["minecraft mod", "horizon", "mod"], "Metro Atlas": ["metro", "skyscrapers", "metro portal"], "Endfeather": ["end feather", "feathercord", "endcord", "discord client"] };
+const low = (s) => s.toLowerCase();
+const words = (p) => [p.name, ...p.page, p.repo.split("/").pop() || "", ...(ALIAS[p.name] || [])].map(low).filter(Boolean).map((w) => w.replace(/[+]/g, "\\+").replace(/[.]/g, "\\."));
+function projectIn(text) { const t = low(text); let best = null, at = 1e9, len = 0;
+  for (const p of PROJECTS) for (const w of words(p)) { const m = t.search(new RegExp("(^|[^a-z0-9])" + w + "($|[^a-z0-9])")); if (m >= 0 && (w.length > len || (w.length === len && m < at))) { best = p; at = m; len = w.length; } }
+  return best; }
+let NOTES = { todo: [], bugs: [], fixes: [], ideas: [], updated: "" };
+const notesReady = fetch("notes.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : NOTES).then((n) => { NOTES = n; }).catch(() => {});
+const KIND = { todo: ["Todo", "#ff4a1c", "on the list"], bugs: ["Bugs", "#e5322d", "still open"], fixes: ["Fixes", "#1f9d5b", "fixed"], ideas: ["Ideas", "#8b3fd9", "ideas"] };
+
+/* ---------- pictures ---------- */
+function textDots(label, colour) {
+  const S = 220, H = 80, c = document.createElement("canvas"); c.width = S; c.height = H; const g = c.getContext("2d", { willReadFrequently: true });
+  let fs = 64; g.font = `800 ${fs}px ${getComputedStyle(document.body).fontFamily}`; while (g.measureText(label).width > S - 10 && fs > 18) { fs -= 2; g.font = `800 ${fs}px ${getComputedStyle(document.body).fontFamily}`; }
+  g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(label, S / 2, H / 2 + 2);
+  const img = g.getImageData(0, 0, S, H).data, src = []; for (let y = 0; y < H; y += 2) for (let x = 0; x < S; x += 2) if (img[(y * S + x) * 4 + 3] > 120) src.push([x, y]);
+  return (x, w, h, t, p, sc) => { const k = Math.min(w / S, h / H) * .95, ox = w / 2 - S * k / 2, oy = h / 2 - H * k / 2;
+    dots(x, sc, src.map(([a, b], i) => [ox + a * k, oy + b * k + Math.sin(t * 2 + a * .05) * 3, k * 1.7, i % 7 ? colour : "rgba(255,255,255,.85)"]), p, w, h); };
+}
+function ring(items, colour) {
+  const open = items.filter((i) => !i.done).length, n = Math.max(items.length, 1);
+  return (x, w, h, t, p, sc) => { const R = h * .4, pts = [], per = 42;
+    for (let k = 0; k < n; k++) for (let j = 0; j < per; j++) { const a = (k + j / per * .86) / n * TAU - Math.PI / 2 + t * .15, r = R * (.84 + .16 * (j % 3) / 2) + Math.sin(t * 2 + k + j * .3) * 1.5;
+      const col = !items.length ? "rgba(0,0,0,.15)" : items[k].done ? "#1f9d5b" : colour; pts.push([w / 2 + Math.cos(a) * r, h / 2 + Math.sin(a) * r, 2.6, col]); }
+    dots(x, sc, pts, p, w, h); x.fillStyle = "#121214"; x.font = `700 ${h * .24}px ${getComputedStyle(document.body).fontFamily}`; x.textAlign = "center"; x.textBaseline = "middle"; x.globalAlpha = Math.min(1, p * 2); x.fillText(String(items.length ? open : 0), w / 2, h / 2 + 2); x.globalAlpha = 1; };
+}
+function orbit(list) {
+  return (x, w, h, t, p, sc) => { const pts = [];
+    list.forEach((q, k) => { const a = k / list.length * TAU + t * .2, cx = w / 2 + Math.cos(a) * w * .3, cy = h / 2 + Math.sin(a) * h * .32;
+      for (let j = 0; j < 46; j++) { const b = j * 2.4 + t * (k % 2 ? .8 : -.8), r = 3 + Math.sqrt(j) * 3.1; pts.push([cx + Math.cos(b) * r, cy + Math.sin(b) * r, 2.4, q.accent]); } });
+    dots(x, sc, pts, p, w, h); };
+}
+
+/* ---------- answers ---------- */
+function chipRow(list) { const row = document.createElement("div"); row.className = "chips";
+  for (const s of list) { const b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = s; b.onclick = () => ask(s); row.append(b); } return row; }
+function linksRow(links) { const row = document.createElement("div"); row.className = "links";
+  for (const l of links) { const a = document.createElement("a"); a.href = l.url; a.textContent = l.label; if (!l.url.startsWith("/")) { a.target = "_blank"; a.rel = "noopener"; } row.append(a); } return row; }
+function listOf(items) { const ul = document.createElement("ul"); ul.className = "items";
+  for (const i of items) { const li = document.createElement("li"); if (i.done) li.className = "done"; const b = document.createElement("b"); b.textContent = i.id; li.append(b, document.createTextNode(i.text)); ul.append(li); } return ul; }
+function projectCard(q, p) {
+  const el = card("proj", q, p.name, p.tags.join(", "), textDots(p.name, p.accent)); el.style.setProperty("--a", p.accent);
+  const d = document.createElement("p"); d.className = "desc"; d.textContent = p.desc; el.append(d, linksRow(p.links));
+  const open = ["todo", "bugs"].flatMap((k) => NOTES[k].filter((i) => !i.done && projectIn(i.text) === p));
+  if (open.length) { const h = document.createElement("div"); h.className = "sub"; h.textContent = "Open in my notes:"; el.append(h, listOf(open)); }
+  return el;
+}
+function notesCard(q, kind, p) {
+  const [title, colour, word] = KIND[kind], all = NOTES[kind], items = p ? all.filter((i) => projectIn(i.text) === p) : all, open = items.filter((i) => !i.done).length;
+  const big = kind === "fixes" ? `${items.length} fixed` : kind === "ideas" ? `${items.length} idea${items.length === 1 ? "" : "s"}` : `${open} ${word}`;
+  const sub = (p ? p.name + " · " : "") + (items.length ? (NOTES.updated ? "from my notes, " + NOTES.updated : "from my notes") : kind === "fixes" ? "nothing marked fixed yet" : "nothing here right now");
+  const el = card("notes", q, title + ": " + big, sub, ring(items, colour)); if (items.length) el.append(listOf(items)); return el;
+}
+function overview(q, list, label) {
+  const el = card("all", q, `${list.length} project${list.length === 1 ? "" : "s"}`, label, orbit(list)); el.append(chipRow(list.map((p) => p.name))); return el;
+}
+function answer(q) {
+  const t = low(q).trim().replace(/[?!.]+$/, ""), p = projectIn(t);
+  const id = t.match(/\b([tbfi])\s?(\d+)\b/);
+  if (id) { const kind = { t: "todo", b: "bugs", f: "fixes", i: "ideas" }[id[1]], it = NOTES[kind].find((i) => i.id === id[1].toUpperCase() + id[2]);
+    if (it) { const el = card("notes", q, it.id + (it.done ? " · done" : ""), KIND[kind][0] + (it.date ? " · " + it.date : ""), ring([it], KIND[kind][1])); el.append(listOf([it])); return el; } }
+  if (/\b(todo|to-do|to do|working on|work on|next|plan|plans|roadmap|upcoming)\b/.test(t)) return notesCard(q, "todo", p);
+  if (/\b(bugs?|broken|issues?|problems?|crash\w*)\b/.test(t)) return notesCard(q, "bugs", p);
+  if (/\b(fix|fixes|fixed|solved|resolved|changelog|done)\b/.test(t)) return notesCard(q, "fixes", p);
+  if (/\bideas?\b/.test(t)) return notesCard(q, "ideas", p);
+  if (p) return projectCard(q, p);
+  const tags = [...new Set(PROJECTS.flatMap((x) => x.tags))], tag = tags.find((g) => new RegExp("(^|[^a-z])" + low(g).replace(/[+]/g, "\\+") + "($|[^a-z])").test(t) && g.length > 1);
+  if (tag) return overview(q, PROJECTS.filter((x) => x.tags.includes(tag)), "made with " + tag);
+  if (/\b(projects?|made|built|make|everything|portfolio|list|all|creations?|apps?|what do you do|who)\b/.test(t)) return overview(q, PROJECTS, "everything I've made, tap one");
+  const el = card("help", q, "I only answer questions about upwraps's projects and their todos, bugs and fixes.", "Try one of these:");
+  el.append(chipRow(["what are you working on", "any bugs in tern", "what is endfeather", "rust projects"])); return el;
+}
+
+/* ---------- input ---------- */
+const SUGGEST = ["what are you working on", "what have you made", "any bugs", "any bugs in tern", "what got fixed", "any ideas", "what is endfeather", "what is up's ai", "what is stratus",
+  "what is nimbus studio", "what is metro atlas", "what is the ti-84 evo ai", "what is rooq+", "what is dihrill", "what is drift", "what is veyra", "rust projects", "typescript projects", "links for tern", "todo for endfeather"];
+$("#starter").replaceWith(chipRow(["what are you working on", "what have you made", "any bugs"]));
+function hint() {
+  const v = input.value, l = v.toLowerCase(), s = v && SUGGEST.find((x) => x.startsWith(l) && x !== l);
+  ghost.innerHTML = ""; if (s) { const b = document.createElement("b"); b.textContent = v; ghost.append(b, document.createTextNode(s.slice(v.length))); }
+  go.disabled = !v.trim(); return s;
+}
+input.addEventListener("input", hint);
+input.addEventListener("keydown", (e) => { if ((e.key === "Tab" || (e.key === "ArrowRight" && input.selectionStart === input.value.length)) && hint()) { e.preventDefault(); input.value = hint(); hint(); } });
+async function ask(q) { q = q.trim(); if (!q) return; input.value = ""; hint(); await notesReady; answer(q); input.focus({ preventScroll: true }); }
+$("#f").addEventListener("submit", (e) => { e.preventDefault(); ask(input.value); });
+const start = new URLSearchParams(location.search).get("q"); if (start) ask(start);
+</script>
+</body>
+</html>

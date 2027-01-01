@@ -1,0 +1,7 @@
+rJBe7	8/7R/8/2K2k2/8/1P4p1/1r6/8 w - - 2 47	b3b4 g3g2 h7g7 b2e2 c5b5 f5f6 g7g8 e2e5 b5c4 e5g5	3073	100	16,3,1,25,20,14	837
+Nf5Ym	3r4/4Nppk/1RP4p/Q3b3/8/4P1PP/2pq1PK1/8 w - - 0 37	a5e5 d2d3 b6b3 d3b3 c6c7 b3b7 e3e4 d8c8 e7c8 c2c1q e5f5 h7h8 c8d6 b7c7 d6f7 h8g8	3057	100	16,4,1,28,14	887
+NiAgX	7r/8/8/6KP/8/6Bk/7P/8 b - - 0 56	h3g2 h5h6 g2h3 g3e5 h8g8 g5f5 g8a8 h6h7	3038	94	16,3,18,1,14	1418
+vssaj	8/8/8/p1b3P1/7R/k2p3P/2r2P2/1R4K1 w - - 1 36	g5g6 d3d2 g6g7 c2c1 g1g2 c1b1 g7g8q d2d1q	3064	97	16,4,1,28,14	679
+7Xv5r	8/8/6p1/3pPkP1/2pKb3/2Pp4/3B4/8 b - - 8 48	f5g4 e5e6 e4f5 d4d5 g4f3 d2c1 f3e2 e6e7	3012	100	16,35,3,1,25,14	708
+m3NzG	8/8/r1q3pk/3pPpNp/2pP1P1P/1p4P1/rP1K4/1RR1Q3 w - - 5 40	d2c3 c6b6 c3d2 b6d4 d2e2 a2b2 b1b2 d4b2 e1d2 b2a2 d2a2 a6a2 e2e3 b3b2 c1b1 c4c3 e3d3 a2a1 d3c2 d5d4 b1b2 c3b2	3000	99	16,61,3,2,15,25,14	643
+DJjDa	8/8/8/n1k1p1NP/4P1P1/1p6/2K5/8 w - - 0 51	c2b2 c5b4 g5f3 a5c4 b2b1 b4a3 f3e5 c4d2 b1c1 b3b2	3001	100	16,3,1,27,43,14	579

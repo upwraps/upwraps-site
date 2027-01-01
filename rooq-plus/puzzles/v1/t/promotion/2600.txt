@@ -1,0 +1,400 @@
+O0MKq	3Q4/p4ppk/1p5p/4P3/P5r1/B3q2P/1Q3pPK/8 w - - 1 35	b2c2 g4g6 d8d3 e3f4 g2g3 f2f1n d3f1 f4f1	2673	94	16,4,18,1,28,71,14	2108
+gJoey	8/5p2/7p/p4p2/3Kpk2/1P3P1P/P5P1/8 w - - 2 44	a2a3 e4f3 g2f3 f4f3 b3b4 a5b4 a3b4 f5f4 b4b5 f3g2 b5b6 f4f3 b6b7 f3f2 b7b8q f2f1q	2680	91	16,3,1,24,28,25,14	2147
+Ucnvv	3r2k1/6pp/R7/1pr1R3/P1pp4/2P5/1P3PPP/6K1 w - - 0 43	e5c5 d4c3 c5c8 d8c8 b2c3 b5b4 g1f1 b4c3 f1e2 c8d8 a6c6 d8d4 e2e3 c3c2 e3d4 c2c1q	2682	86	16,3,1,28,25,20,14	2474
+jgTs4	8/5kp1/2R1n3/7P/3pK3/2p5/8/8 w - - 6 50	e4d5 d4d3 c6c3 e6f4 d5e5 d3d2 e5f4 d2d1q	2663	94	16,3,1,28,14	1145
+ASsmt	r7/p3N1k1/p2PK3/1r6/5R2/8/8/8 b - - 6 55	a8e8 f4g4 g7h6 e6f7 h6h5 f7e8 h5g4 d6d7 b5b8 e7c8 b8b2 d7d8q	2680	87	16,3,1,28,14	1357
+Xmyfw	8/1p4k1/p2pP3/2pP1Kp1/2P5/2P5/8/8 b - - 0 57	b7b5 f5g5 b5b4 c3b4 c5b4 c4c5 b4b3 c5d6 b3b2 d6d7 b2b1q d7d8q	2630	96	16,3,1,24,28,14,39	1010
+gzzPt	8/4P3/5Rpk/3p3p/3P4/5P2/2p1K1P1/2r5 b - - 0 47	c1g1 f6c6 c2c1q c6c1 g1c1 e7e8q	2675	90	16,3,1,5,28,20	1582
+NiPpe	8/8/8/p1R4p/P5pP/1p4P1/1kb2P2/4K3 w - - 8 55	c5h5 b2a2 h5c5 c2d3 e1d2 b3b2 d2d3 b2b1q	2690	86	16,4,1,28,25,14	371
+DUJUg	8/2k3p1/7p/1P2p2P/2KpP1P1/2p5/2P5/8 w - - 1 39	c4d3 c7b6 d3c4 b6a5 c4c5 d4d3 b5b6 d3c2 b6b7 c2c1q	2616	88	16,4,1,24,28,14,39	327
+lQwds	1rk3r1/4R3/2BPp3/2p1Pp2/2P4p/8/4K3/8 b - - 4 40	b8b6 e7e8 g8e8 d6d7 c8c7 d7e8q	2637	85	16,22,3,1,27,8,5,28,12	918
+ZuIOY	8/7p/6p1/8/8/p5P1/7P/k1K5 b - - 3 45	a3a2 c1c2 h7h6 h2h3 h6h5 h3h4 g6g5 h4g5 h5h4 g5g6 h4h3 g6g7 h3h2 g7g8q h2h1q g8g7	2616	88	16,1,6,56,24,28,25,14,39	1152
+RvM7e	8/R3P3/1p5k/5K2/3P4/P3P3/6bp/8 b - - 0 40	h2h1q e7e8q h1h3 f5f6 h3h4 f6e6	2604	85	16,3,18,1,5,28	567
+5KzH4	8/8/1k6/p3pBp1/2KpP1Pp/7P/8/8 w - - 0 53	c4d5 b6b5 d5e5 d4d3 e5f6 d3d2 e4e5 d2d1q	2690	83	16,35,3,1,28,14	437
+Olz1a	8/1Bk5/P7/2P1p1pp/4Kb2/8/8/8 b - - 0 50	g5g4 b7d5 g4g3 a6a7 g3g2 a7a8q	2688	92	16,35,3,1,5,28,25	534
+9C4qx	4r3/P1R5/6p1/8/1K6/5kp1/1P6/8 w - - 0 67	c7f7 f3g4 f7f1 e8a8 f1a1 g3g2 b4b5 a8a7 a1a7 g2g1q	2673	83	16,3,18,21,1,28,20,14	367
+yWvXT	8/6p1/2k2p1p/2n1p3/3pP3/1N1P1PPP/3K4/8 w - - 0 41	b3c5 c6c5 d2c2 c5b4 c2b2 h6h5 f3f4 h5h4 f4e5 h4g3 e5e6 g3g2 e6e7 g2g1q	2655	98	16,3,1,28,25,14,39	632
+2V1um	8/3P2pk/5p2/3QpPp1/5rP1/3R3P/5q2/3K4 b - - 4 45	f2f1 d1c2 f4b4 d3d1 f1e2 d1d2 e2a6 d7d8q	2668	80	16,33,3,1,28,14	480
+TZfiT	r5k1/P3R3/4P1p1/Rp2b1p1/8/1KP5/3r4/8 b - - 0 41	d2d5 e7e8 a8e8 a7a8q e8a8 a5a8 e5b8 a8b8 g8g7 e6e7	2646	83	16,3,1,27,15,28,14	1006
+iw4i8	8/p7/1Pp5/P2b1k2/3K1p2/8/8/8 b - - 0 43	f4f3 b6b7 f3f2 b7b8q f5g4 b8b1	2689	88	16,35,3,18,1,5,28	442
+8WsSp	8/5k1p/2K5/3P2r1/R7/2P3p1/8/8 w - - 0 43	d5d6 g3g2 d6d7 g2g1q a4f4 f7e6 f4e4 e6f5	2680	90	16,3,18,1,28,20,14	1101
+t6ouW	8/4KP2/8/2k5/3p4/8/P2p1r2/7R b - - 1 56	c5c4 f7f8q f2f8 e7f8 d4d3 a2a4 c4b4 h1a1 b4b3 a4a5	2635	91	16,3,18,1,7,28,25,14	1036
+t52fc	8/1P6/8/8/5b2/p7/N7/1k3K2 w - - 1 63	a2c3 b1b2 c3d5 a3a2 d5f4 a2a1q f1e2 a1a7	2626	100	16,3,18,1,27,28,14	319
+rqDce	2q3k1/P4pp1/2p2P2/2PpP1P1/1p1Pb3/4QN2/2p2K2/8 w - - 1 44	e3d2 c8f5 a7a8q g8h7 g5g6 h7g6 d2g5 f5g5 f3g5 c2c1q	2622	88	16,3,1,28,14	806
+0hcxf	6k1/ppRP1pbp/8/4r1p1/6b1/3B3q/PP1Q1P2/6K1 b - - 0 29	g4f3 d7d8q g7f8 d3h7 h3h7 d8f8 g8f8 d2d6 f8g8 c7c8 g8g7 d6e5	2660	99	16,22,3,8,2,28,14	429
+ESMOm	8/8/8/NP1K4/8/5kp1/8/8 w - - 0 65	a5b3 g3g2 b3c5 g2g1q b5b6 g1g6	2640	94	16,3,1,43,5,7,28	326
+fXEBh	8/6pp/3B4/P7/rP1R4/7P/2kp2PK/8 w - - 0 49	d4c4 c2d3 c4c5 d3e4 d6g3 d2d1q c5e5 e4d4	2682	88	16,4,18,1,7,28,14	1482
+EEFjB	8/3k4/4pBB1/2p1P1P1/1p1pP3/p1nP4/2K5/8 w - - 0 40	g6f7 c5c4 d3c4 d4d3 c2d3 a3a2 g5g6 a2a1q	2624	80	16,3,1,28,12,14	373
+uJ7nG	4R3/8/8/8/5p2/7P/3pbK2/3k4 w - - 6 55	h3h4 e2g4 e8g8 d1c2 g8g4 d2d1q	2677	96	16,33,3,1,5,28,25	366
+RdjcJ	8/P2P1k2/8/6p1/6Pr/1p4K1/r6P/R7 b - - 0 40	b3b2 a1a2 b2b1q a7a8q b1b3 a8f3	2669	83	16,3,1,26,5,28,20	1204
+NvBzM	8/8/3p4/K1p1k3/P1P5/8/8/8 b - - 0 57	e5d4 a5b6 d4c4 a4a5 c4d3 a5a6 c5c4 a6a7 c4c3 a7a8q	2670	96	16,3,1,24,28,25,14	802
+ycBLy	8/8/4p3/5p1b/7P/2pk2P1/5PN1/2K5 b - - 3 41	h5g4 f2f3 g4f3 g2e1 d3e4 e1f3 e4f3 h4h5 f3g3 h5h6 f5f4 h6h7 f4f3 h7h8q	2648	84	16,3,1,8,28,25,12,14	596
+1hCfu	8/1p6/p1p1k3/8/PPPPKppp/8/6PP/8 b - - 1 42	b7b5 c4b5 f4f3 g2f3 g4g3 h2g3 h4h3 b5a6 h3h2 a6a7 h2h1q a7a8q	2689	97	16,3,1,24,28,14	358
+LleeE	8/3KP2k/p7/8/8/4r1p1/8/3R4 b - - 1 49	h7h6 d1d6 h6g7 e7e8q e3e8 d7e8	2637	89	16,3,1,5,28,20	1361
+rApPu	8/8/7p/2b2N1P/p1k3P1/4p3/P1K5/8 w - - 0 50	f5h6 e3e2 c2d2 c5e3 d2e3 e2e1q	2645	86	16,22,3,21,1,27,5,28	2904
+boCzC	8/8/4K3/8/pp1Bk3/4P3/8/8 w - - 0 62	e6d6 a4a3 d4c5 e4d3 c5b4 a3a2 b4c5 a2a1q	2689	85	16,35,3,1,28,14	423
+RFK3F	6rk/pppQP1p1/2n4p/8/2P2q2/2B5/PP3rBP/6RK b - - 0 28	c6e5 e7e8q f2g2 e8g8 h8g8 d7d5	2662	98	16,22,3,13,5,7,2,28	1440
+TZugB	8/8/2p1k3/5p1p/5K1P/2B5/p7/8 w - - 0 49	f4g5 e6d5 g5h5 f5f4 h5g4 d5e4 h4h5 f4f3 g4g3 e4e3 h5h6 f3f2 h6h7 f2f1q h7h8q f1g1	2698	96	16,35,3,1,28,25,14	824
+vzhUg	2k5/R7/2P5/2P1p3/4P1Kp/4nPb1/8/8 w - - 7 46	g4g5 h4h3 a7h7 h3h2 g5f6 e3d1 f6e6 d1f2 e6d6 h2h1q	2665	91	16,4,1,28,25,14	778
+kQAQ0	8/6p1/8/5pp1/2kP3P/4KPP1/8/8 b - - 0 42	g5h4 g3h4 g7g6 e3f4 c4d4 f4g5 d4e3 f3f4 e3f3 g5g6 f3f4 h4h5 f4g4 h5h6 f5f4 h6h7 f4f3 h7h8q	2691	85	16,3,1,24,28,25,14	801
+GERdG	8/8/6pp/p1pr4/Pk2NP1P/4K1P1/8/8 b - - 3 45	b4a4 e4c3 a4b3 c3d5 a5a4 h4h5 a4a3 h5g6 a3a2 g6g7 a2a1q g7g8q	2688	99	16,4,1,8,28,14	587
+6Tx2e	5R2/7p/p7/P1P5/4k2P/3p4/1K2p3/3b4 w - - 0 55	f8e8 e4d4 c5c6 d1a4 c6c7 a4e8 c7c8q e2e1q	2661	89	16,3,18,1,28,14	506
+Zwtts	8/3B2pp/5P2/p7/5kPP/1p4r1/7K/8 b - - 0 46	b3b2 f6f7 f4e3 f7f8q b2b1q f8a3	2670	94	16,4,1,5,28	343
+Dz5C0	8/4Rpk1/4n1p1/2PpPpP1/5P1r/3N4/6K1/8 b - - 0 35	e6f4 d3f4 h4f4 c5c6 g7f8 c6c7 f8e7 c7c8q	2644	86	16,4,1,7,28,14	997
+WCpoT	8/8/8/3pk1Kp/7P/8/6P1/8 w - - 2 49	g5h5 d5d4 h5g4 d4d3 g4f3 e5d4 h4h5 d4c3 h5h6 d3d2 f3e2 c3c2 e2e3 d2d1q	2688	87	16,3,1,24,28,25,14	502
+hgk0e	8/6p1/4ppkp/3n4/1pR1K1P1/7P/5P2/8 w - - 0 41	f2f4 b4b3 f4f5 g6h7 f5e6 b3b2 e4d5 b2b1q	2680	89	16,3,18,1,28,14	421
+UZbz3	8/p4KP1/8/3k2B1/3P3P/6r1/1p6/8 b - - 1 64	g3f3 f7e7 d5d4 g7g8q b2b1q g8h8	2664	89	16,3,18,1,5,28	517
+330rk	5R2/P7/1P6/7p/4kp1K/r3b2P/8/8 b - - 2 51	e3c5 a7a8q a3a8 f8a8 c5b6 h4h5	2664	86	16,3,1,5,28	308
+2GAeo	1q6/1P3pkp/N3p1p1/p7/5P2/6P1/P6P/1R4K1 b - - 4 33	b8a7 g1g2 a7a6 b1b2 a6c6 g2h3 c6f3 b7b8q	2669	85	16,3,18,1,7,28,25,12,14	854
+1lgIX	1k1r3r/pPp5/8/2N1R2p/2Pq2p1/P6P/5PP1/1R4K1 b - - 2 25	a7a5 c5a6 b8a7 b7b8q d8b8 a6b8	2614	87	16,4,1,5,28,32	963
+QJieT	8/6K1/2p5/kp6/8/1P5P/8/8 w - - 1 41	g7f6 c6c5 h3h4 c5c4 b3c4 b5b4 h4h5 b4b3 f6g7 b3b2 h5h6 b2b1q	2657	84	16,3,1,24,28,25,14	711
+Pb78T	8/8/5K2/3p1P1p/3k3P/8/8/8 b - - 0 51	d4e4 f6g5 d5d4 f5f6 d4d3 f6f7 d3d2 f7f8q d2d1q f8e8	2620	83	16,3,1,24,28,14	2307
+wv4AG	8/7p/6p1/5p2/3k4/5P1P/3K2P1/8 w - - 0 55	g2g3 g6g5 d2e2 f5f4 h3h4 f4g3 h4g5 d4e5 e2e3 e5f5 f3f4 f5g4 f4f5 g4h3 f5f6 g3g2 e3f2 h3h2 f6f7 g2g1q	2674	95	16,3,1,24,28,25,14	793
+qkzwV	r3q3/pp3Ppk/7p/3Q4/3Pr3/2P4p/P7/2R2RK1 b - - 0 28	e4g4 g1h1 e8e2 f7f8q e2g2 d5g2 h3g2 h1h2 g2f1q f8f1	2604	89	16,3,18,1,28,14	3237
+W1i80	8/8/4p2p/1k1pPP2/1p1K4/1P6/P7/8 b - - 0 46	e6f5 e5e6 b5c6 d4e5 f5f4 e5f6 f4f3 e6e7 c6c5 e7e8q	2688	88	16,3,1,24,28,14	1815
+m4CK7	2r5/pp4k1/8/3RP3/3P4/3K3p/PP6/8 w - - 0 41	e5e6 c8h8 e6e7 h3h2 d5h5 h8h5 e7e8q h2h1q	2635	84	16,3,1,28,25,20,14	1394
+4BrU2	8/8/2pk2p1/5p1p/1pPP1P1P/8/2K5/8 b - - 4 46	c6c5 d4c5 d6c5 c2b3 g6g5 h4g5 h5h4 g5g6 h4h3 g6g7 h3h2 g7g8q	2653	93	16,3,1,24,28,14,39	2204
+jyXts	8/1p3p2/4p3/4P3/1k3PP1/4K3/8/8 b - - 0 38	b7b5 f4f5 e6f5 e5e6 f7e6 g4g5 b4a3 g5g6 b5b4 g6g7 b4b3 g7g8q	2670	91	16,3,1,24,28,25,12,14	430
+5Ef3G	4R3/8/8/8/6p1/5nP1/1pk1KP2/8 w - - 0 57	e8b8 b2b1q b8b1 c2b1	2688	86	16,3,1,28,0	418
+8F4TR	8/6p1/3P3p/2k1K2P/p1p3p1/P1P5/8/8 b - - 0 50	g4g3 d6d7 g3g2 d7d8q g2g1q d8d5 c5b6 d5d4 g1d4 e5d4 b6c6 d4c4	2618	84	16,3,1,24,28,14	1018
+OvLju	3r4/1p3Q2/1q2P1pk/p1p4p/6r1/1P6/KPP5/5R2 b - - 0 43	g4e4 f1f6 e4g4 e6e7 b6c7 e7e8q d8e8 f7c7	2656	85	16,4,17,1,28,14	315
+ZcmN1	8/5p1k/4pP1P/p1K3P1/2n5/1P6/8/8 b - - 0 59	c4a3 c5d6 a3c4 b3c4 a5a4 c4c5 a4a3 c5c6 a3a2 c6c7 a2a1q c7c8q	2666	89	16,3,1,43,28,25,14	623
+FMgIo	8/8/1p1P1K2/8/k3PP2/8/1p6/8 w - - 0 58	e4e5 b2b1q d6d7 b1h7 f6e6 h7h4	2659	90	16,3,1,5,28	555
+qcMPj	8/3b1B2/p3p3/3pP3/1K1P4/2P5/1k6/8 w - - 2 45	c3c4 a6a5 b4a5 d5c4 d4d5 c4c3 d5e6 d7e8 f7e8 c3c2 a5b5 c2c1q	2670	89	16,35,3,21,1,28,12,14	2452
+Et6MH	8/8/8/3k2pp/1P2p3/4K3/6P1/8 b - - 1 51	g5g4 g2g3 h5h4 g3h4 g4g3 b4b5 d5c4 b5b6 g3g2 e3f2 e4e3 f2g2 c4d3 b6b7 e3e2 b7b8q e2e1q b8g3 e1g3 g2g3 d3e4 g3g4 e4e5 g4g5 e5e6 g5g6 e6e7 g6g7	2694	93	16,3,18,1,24,28,25,14	470
+S4Gmk	8/8/5p1p/6b1/8/1p1Rp1PP/2k1K3/8 w - - 0 67	d3d1 b3b2 h3h4 b2b1q d1b1 c2b1 h4g5 f6g5	2672	84	16,3,1,28,14	616
+sJJRh	8/8/2B4K/4p3/p7/k1p5/P1P4P/8 w - - 0 50	c6a4 a3a4 h6g5 a4a3 h2h4 a3b2 h4h5 b2c2 h5h6 c2d3 h6h7 c3c2 g5f5 c2c1q	2661	94	16,3,1,26,28,14	856
+0xCrA	8/7R/7P/5p2/8/2k3PK/1p2r3/8 w - - 0 52	h7b7 e2e6 h6h7 e6h6 h3g2 h6h7 b7h7 b2b1q	2657	95	16,3,21,1,28,20,14	3024
+gFQiI	8/P5R1/1k6/2n5/3p4/8/1PpKp3/8 w - - 0 48	a7a8q c2c1q d2e2 d4d3 e2f3 c1f1 f3g3 f1g1 a8g2 g1g2 g3g2 d3d2	2618	84	16,3,1,27,7,28,14	1058
+dGSpT	5k2/pp3p1P/3p4/8/8/2PK3R/1B3qP1/8 b - - 1 33	f2f5 d3e2 f5c2 e2e3 c2b2 h7h8q	2609	93	16,4,18,1,5,28	437
+1DPt6	4Q3/5ppk/4p1bp/3p4/2p2P2/5B1P/P5PK/1r6 w - - 7 34	a2a4 c4c3 f4f5 c3c2 f5g6 f7g6 e8e6 c2c1q	2600	80	16,4,1,28,12,14	578
+K0cIQ	8/1pk3P1/4PR2/8/6K1/4r3/3p4/8 w - - 0 50	f6f1 e3e1 f1f7 c7c6 f7d7 d2d1q d7d1 e1d1 e6e7 d1g1 g4f5 c6d7	2697	91	16,3,18,1,28,20,14	529
+oxRZb	8/p5P1/1p6/4kPK1/8/P7/1P6/7r b - - 0 52	e5d6 f5f6 h1g1 g5f5 d6d5 f6f7 g1g7 f7f8q	2633	88	16,3,18,1,28,20,14	732
+iE0tJ	8/p3k3/2P1N3/1P2Kp1n/6p1/8/P7/8 w - - 1 46	e5f5 h5g7 e6g7 g4g3 b5b6 a7b6 f5e5 g3g2 g7f5 e7e8 e5d6 g2g1q	2638	81	16,3,1,43,28,12,14	1185
+DYb2c	8/p1p4k/6N1/1p6/8/6PK/5P1P/8 w - - 0 39	g6e7 a7a5 e7d5 a5a4 d5c7 a4a3 c7b5 a3a2 b5d4 a2a1q	2684	85	16,4,1,43,28,25,12,14	1609
+t2GuM	1q4k1/5pp1/p2P3p/2R5/2PQ4/5N1P/Pr2rPP1/6K1 b - - 0 30	e2f2 d4f2 b2f2 d6d7 b8d6 c5c8 g8h7 d7d8q d6d8 c8d8	2613	87	16,3,1,7,28,12,14	3046
+oF9pB	8/p6k/5Ppp/1pp5/2b2NQ1/4q1n1/Pr4PK/3R4 b - - 5 31	c4f7 g4g6 f7g6 d1d7 g6f7 d7f7 h7g8 f7g7 g8f8 f4g6 f8e8 f6f7 e8d7 f7f8q	2602	86	16,3,21,17,30,2,28,12,14	1969
+HkUNq	3r2k1/p1p2p2/2p1p1pP/2PqP2P/3P2Q1/5N2/8/6K1 b - - 0 31	d8f8 h5g6 d5b3 h6h7 g8g7 g6f7 g7f7 g4f4 f7g7 f4f8 g7f8 h7h8q	2609	93	16,4,22,17,30,1,28,14	1348
+YIQkN	6k1/1q3p1p/R3b1p1/2PpP3/3Q2P1/1rpB1N1P/8/7K w - - 3 41	f3g5 b7a6 d3a6 c3c2 d4d2 b3b1 h1h2 c2c1q d2c1 b1c1	2655	87	16,3,27,2,28,12,14	2058
+VnB5K	8/4k1P1/2p3qP/8/8/8/5KR1/8 b - - 2 60	g6f7 f2e1 f7g8 h6h7 g8h7 g7g8q	2677	91	16,3,18,1,5,28,47	957
+9Rbio	5k2/8/p3KPP1/3pP3/8/8/8/3r4 b - - 2 59	d5d4 e6d7 d1f1 e5e6 f1f6 e6e7 f8g7 e7e8q	2684	86	16,3,21,1,27,28,20,14	603
+aXcx8	8/p7/1p6/8/3K4/8/7P/2k5 b - - 1 54	c1c2 h2h4 b6b5 d4c5 c2c3 h4h5 b5b4 h5h6 b4b3 h6h7 c3c2 h7h8q	2623	82	16,3,1,24,28,25,14	322
+jPfG0	8/8/R7/r5P1/pk3P2/6K1/8/8 w - - 1 63	g5g6 a5a6 f4f5 a4a3 g6g7 a3a2 g7g8q a2a1q	2674	93	16,3,1,26,28,20,14	310
+FWDis	8/8/5p2/p6k/P6P/1Pp1K3/8/8 w - - 2 38	b3b4 f6f5 e3d3 f5f4 b4a5 f4f3 a5a6 f3f2 d3c3 f2f1q	2634	84	16,3,1,24,28,25,14	705
+UIHRC	r7/4k1P1/1p2p1K1/2p5/6P1/8/3p4/5R2 b - - 1 62	a8d8 f1d1 c5c4 d1d2 d8d2 g7g8q	2646	87	16,3,21,1,5,28,20	639
+oQWul	3r2k1/1P3pp1/Q3p2p/8/8/P1qp3P/5PP1/5RK1 b - - 0 29	d3d2 a6d6 d8d6 b7b8q g8h7 b8d6	2650	79	16,4,22,21,1,8,5,28	317
+BvXPA	8/6k1/2q1r1pp/p5p1/8/PQ5P/2pr2PB/R1R4K w - - 2 43	b3b2 g7h7 c1g1 d2g2 g1g2 e6e2 a1g1 e2g2 g1g2 c2c1q b2c1 c6c1	2694	84	16,4,22,18,2,15,28,12,14	807
+uitPw	1r6/5P2/4R3/7p/4K2P/8/pk6/8 w - - 0 60	e6e8 b8b4 e4f5 a2a1q f7f8q a1b1	2668	88	16,3,1,5,28,20	1906
+24nok	8/3k4/1K3p1p/2PP4/1p6/1P3p2/P6P/8 w - - 0 44	b6b7 f3f2 c5c6 d7d6 c6c7 f2f1q c7c8q f1b5 b7a7 b5c5 c8c5 d6c5 d5d6 c5d6 a7b6 f6f5 b6b5 f5f4	2674	93	16,3,18,1,7,24,28,25,14	539
+wlMfk	8/8/4p2p/1k2Pp1P/p2K4/P7/6P1/8 w - - 0 49	d4c3 b5c5 g2g3 c5d5 c3b4 d5e4 b4a4 e4f3 a4b4 f3g3 a3a4 f5f4 a4a5 f4f3 a5a6 f3f2 a6a7 f2f1q	2696	99	16,3,1,24,28,25,14	366
+Gw4NE	5k2/1R6/7K/7P/5PP1/8/1p6/5r2 w - - 1 48	h6g5 b2b1q b7b1 f1b1 g5g6 b1b4 g4g5 b4f4	2609	84	16,3,1,28,14	535
+1AJoP	8/2P2pk1/p2Qp3/3p1r2/1P4K1/P3R3/2q2P2/8 b - - 2 40	c2f2 c7c8q f5g5 g4g5 f2e3 d6f4 f7f6 g5g4 f6f5 g4g5 e3g1 g5h4 g1h1 h4g3	2684	96	16,3,18,1,7,28,14	602
+LdOxF	8/p6p/8/PP3p2/2p2P2/2k3KP/8/8 b - - 0 37	c3d3 b5b6 a7b6 a5b6 c4c3 b6b7 c3c2 b7b8q c2c1q b8b5	2669	85	16,3,1,24,28,14	1782
+yk0V6	8/p7/1p5k/2p2p2/2P2P1p/1P4P1/P1PK3P/8 w - - 0 37	g3g4 f5g4 d2e3 h6g6 e3e4 h4h3 f4f5 g6g5 f5f6 g4g3 f6f7 g3h2 f7f8q h2h1q	2673	91	16,4,1,24,28,14	1104
+4y755	8/1p4pk/5pp1/4p3/3pP3/p1qP2PP/3N2B1/2Q3K1 w - - 2 34	c1c3 d4c3 d2b3 c3c2 b3c1 b7b5 g1f2 b5b4 f2e2 a3a2 c1a2 b4b3 a2c1 b3b2 e2d2 b2b1q	2668	84	16,3,1,28,25,14	462
+1dr7t	2r5/1RP2p2/1k6/4n3/2p1B2p/6p1/P5P1/6K1 b - - 2 41	b6c5 e4f5 c4c3 f5c8 c3c2 b7b5 c5d4 b5d5 d4d5 c8e6 f7e6 c7c8q	2654	89	16,4,22,33,1,28,14	615
+8x7Qr	6r1/8/7P/2R3P1/8/1k6/p4PK1/8 w - - 7 48	c5b5 b3a4 h6h7 g8a8 b5f5 a2a1q	2634	95	16,4,18,1,5,28,25,20	1897
+Tdrrw	k7/P7/2K5/5pp1/7p/6P1/7P/8 w - - 0 46	c6d5 f5f4 g3f4 g5g4 d5d6 g4g3 h2g3 h4h3 f4f5 h3h2 f5f6 h2h1q	2668	99	16,3,1,24,28,25,12,14	661
+13lGl	6k1/PbN1rpp1/3p2q1/3P4/2pB3p/3n1P2/3Q2PP/1R4K1 b - - 4 30	h4h3 c7e6 f7e6 b1b7 e7b7 a7a8q b7b8 a8b8	2690	82	16,3,8,2,28,14	561
+DUr2d	7q/7P/5PK1/4k1P1/8/8/8/8 b - - 0 55	h8e8 g6g7 e8h5 h7h8q h5g5 g7f7	2648	88	16,4,18,1,5,28,38	2254
+8Emv3	2Q5/p4pbk/1p2P1pp/2p4n/4P3/1P3N1P/PBq3PK/8 b - - 0 30	h5f4 f3e1 c2b2 e6f7 h6h5 c8g8 h7h6 f7f8q g7f8 g8f8	2685	100	16,3,1,28,12,14	538
+Ply4g	1q4k1/6p1/2p1P3/2Np2Pp/3PpQbP/1P4K1/8/8 b - - 0 34	b8b4 f4f7 g8h7 g5g6 h7h6 e6e7 b4d4 f7f4 h6g6 e7e8q	2610	98	16,3,1,28,14	1710
+PL8kn	8/8/3K4/2B1Q1P1/k7/3q4/4p3/8 w - - 2 60	c5d4 d3d2 g5g6 e2e1q e5e1 d2e1	2675	93	16,3,1,5,28	304
+CJkIp	8/8/6p1/5pPP/4nP2/4K3/pk6/N7 w - - 1 51	h5h6 b2a1 h6h7 a1b1 h7h8q a2a1q	2649	84	16,33,3,1,26,43,5,28	971
+UIhDb	8/8/1RP1p3/4kp2/6pP/rP2K3/8/8 b - - 0 46	g4g3 c6c7 g3g2 b6e6 e5e6 c7c8q	2687	96	16,22,3,17,1,5,28,20	564
+fhEG5	8/r6p/Pk2p1p1/1P3p2/1KP1p3/4P3/7P/8 b - - 2 49	h7h5 c4c5 b6c7 b5b6 c7b8 b6a7 b8a7 b4b5 f5f4 e3f4 e4e3 c5c6 e3e2 c6c7 e2e1q c7c8q	2654	89	16,4,1,27,8,28,20,14	405
+ErUdn	8/6KP/5R2/8/4k3/8/1P3p2/6r1 w - - 6 56	f6g6 e4f5 h7h8q g1g6 g7h7 f2f1q h8c8 g6e6	2662	89	16,3,18,1,28,20,14	864
+1Zy8H	8/8/4Pk1p/3n4/8/1p6/2pK3P/4R3 w - - 2 45	d2c1 f6e7 c1b2 d5b4 b2b3 b4d3 e1e3 c2c1q	2670	88	16,3,1,28,25,14	683
+6utNH	8/1K6/8/P1B5/4k3/6p1/5p2/8 w - - 0 76	a5a6 f2f1q a6a7 f1f7	2618	83	16,3,1,7,28,0	744
+c9p6w	8/1PPN4/5pk1/6pp/8/3pp1P1/6KP/r7 b - - 2 42	d3d2 b7b8q d2d1q b8g8 g6f5 g8h7	2695	92	16,3,1,5,28	747
+VvNgq	8/8/1p6/5K1p/1k3P1P/8/8/8 b - - 0 40	b4c4 f5e5 b6b5 f4f5 b5b4 f5f6 b4b3 f6f7 b3b2 f7f8q b2b1q f8c8	2632	79	16,3,1,24,28,25,14	1680
+B52CT	6k1/6pp/R2B4/4Kp2/5P2/4p1P1/p2r4/8 w - - 0 54	e5f5 g7g6 f5e6 d2d6 e6d6 e3e2 a6a2 e2e1q	2687	89	16,3,1,28,12,14	415
+aK1sO	5b2/1Q4pk/P2q2pp/8/6P1/7P/5PK1/8 b - - 2 36	h6h5 a6a7 h5g4 a7a8q g4h3 g2h3	2618	86	16,3,1,5,28	587
+Cl3Xk	8/8/2P5/2KP4/5k1p/5P1b/8/8 b - - 0 43	f4f3 d5d6 f3g2 c5d4 h3g4 d6d7 h4h3 d7d8q	2693	86	16,35,3,1,28,14	794
+EgOSk	8/8/p3k1pp/8/pPK1P1PP/8/8/8 b - - 0 35	a4a3 c4b3 e6e5 b3a3 e5f4 e4e5 f4e5 a3a4 e5f4 a4a5 f4g4 a5a6 g4h3 b4b5 g6g5 h4g5 h6g5 b5b6 g5g4 b6b7 g4g3 b7b8q	2651	92	16,3,1,24,28,25,14	2417
+XmTW2	5r2/4R1p1/4P1k1/7p/p1pBK3/P4Pr1/1P6/8 b - - 0 45	g3f3 e7g7 g6h6 e6e7 f8f4 e4e5 h6g7 e7e8q	2630	85	16,4,1,28,14	666
+8CkhD	8/1p3k1p/1np2P2/6PP/2n2N2/p5K1/8/1B6 b - - 0 48	b6d5 b1g6 h7g6 h5g6 f7g8 f6f7 g8g7 f4e6 g7g6 f7f8q	2681	88	16,3,21,1,27,28,12,14	1841
+p3IFz	2r2rk1/p3pp1p/1p1p2P1/7n/4q3/1QR1B2P/PP4P1/5RK1 b - - 0 20	c8c3 b3f7 f8f7 g6f7 g8f8 e3h6 h5g7 h6g7 f8g7 f7f8q	2653	88	16,22,3,13,2,28,12,14	330
+oq2cD	4B3/8/1p1kp3/1K4p1/6P1/5P1p/P6P/4n3 w - - 7 44	b5b6 e1f3 a2a4 f3h2 a4a5 h2f3 a5a6 h3h2 a6a7 h2h1q	2660	91	16,3,1,28,25,14	642
+ZWdIK	8/7p/8/1P5R/2p3P1/3p2kP/3K4/5n2 w - - 2 50	d2e1 c4c3 h5d5 d3d2 e1f1 c3c2 f1e2 c2c1q	2696	88	16,3,1,27,28,12,14	2633
+FKqJA	8/8/4p3/4Kp2/5P2/5PkP/8/8 b - - 28 63	g3f3 h3h4 f3g4 e5f6 g4f4 h4h5 f4e3 h5h6 f5f4 h6h7 f4f3 h7h8q	2669	85	16,3,1,24,28,25,14	945
+zydrb	k4r2/P5R1/8/3P4/2p1P2K/n1p5/P4P1P/1R6 w - - 3 37	b1b7 f8h8 g7h7 h8h7 b7h7 c3c2 d5d6 c2c1q d6d7 c1f4	2688	92	16,3,1,28,14	2266
+2fEVz	8/1p5p/4K1p1/3p2P1/1P1P2P1/1k6/8/8 b - - 0 50	b3b4 e6d5 b7b5 d5e5 b4c4 d4d5 b5b4 d5d6 b4b3 d6d7 b3b2 d7d8q b2b1q d8d5 c4c3 d5d4	2660	83	16,3,1,24,28,25,14	746
+yFxyN	8/8/2p5/8/8/p5P1/Nk2KP2/8 w - - 6 49	a2b4 c6c5 b4d3 b2b1 d3c5 a3a2 c5d3 a2a1q	2607	79	16,4,18,1,43,28,14	930
+oUgDN	3r2k1/5pP1/p4K2/1p2r2Q/5p2/1B6/PPP1q3/7R b - - 10 37	e5h5 b3f7 g8h7 g7g8q d8g8 f7h5 e2e5 f6e5	2680	83	16,3,1,8,28,14	1104
+cdfuS	6R1/3b4/6pR/p1b1k3/2P5/pPK2p2/P7/8 w - - 0 57	g8g6 d7f5 c3d2 f3f2 g6c6 f2f1q c6c5 e5f4 c5f5 f4f5	2625	95	16,3,18,1,7,37,28,65,14	2941
+S7Wiu	8/8/8/P7/1pK2p2/5k2/8/8 b - - 0 58	f3g2 a5a6 f4f3 a6a7 b4b3 a7a8q b3b2 a8g8	2658	85	16,3,1,24,28,14	1180
+ZJxez	8/7k/p5p1/1p5p/1PrBpP2/P4qP1/3p1N1P/1Q3RK1 w - - 2 48	d4f6 e4e3 f2d1 e3e2 f1f3 c4c1 b1b3 e2d1q b3d1 c1d1	2693	87	16,4,1,8,28,12,14	567
+zI65H	4r3/p1b4k/1p3Pqp/3p4/2pp4/Q3R1P1/PPPN1PK1/R7 b - - 0 30	e8e3 f6f7 e3a3 f7f8n h7g7 f8g6	2692	98	16,3,1,8,5,7,28,12,71	1546
+tKd4q	8/8/4p3/3k1p1K/5P1P/8/8/8 b - - 0 57	d5e4 h5g6 e4f4 h4h5 f4e3 h5h6 f5f4 h6h7 f4f3 h7h8q	2687	97	16,3,1,24,28,25,14	1327
+tGXRO	8/8/8/7k/p2pB3/r4PR1/5PKP/3b4 w - - 0 39	f3f4 a3g3 f2g3 a4a3 e4d5 d4d3 g2f2 d3d2 f2e3 d1b3 d5b3 a3a2 e3d2 a2a1q	2643	86	16,3,1,28,12,14	1469
+4gi0e	8/8/7N/2p3pP/1k1n1pP1/5P2/5K2/8 b - - 0 49	b4b3 h6f7 c5c4 h5h6 c4c3 h6h7 c3c2 h7h8q	2654	84	16,3,1,43,28,14	496
+y0aUp	k7/5ppp/PP2p3/KN6/5r2/8/8/8 b - - 2 42	f4f5 a5b4 g7g5 b5c7 a8b8 a6a7 b8b7 a7a8q	2682	94	16,3,1,27,28,14	2045
+WIOfd	4r2k/1p4pP/p1pp2P1/3b3P/PP6/2P1p3/1K2Q3/8 w - - 0 37	c3c4 d5f3 e2f3 e3e2 h5h6 e2e1q h6g7 h8g7 f3f7 g7h6 h7h8r e8h8	2693	85	16,4,1,28,14	506
+DRdAF	2r5/3K4/2P4p/2P5/p7/8/1k5P/N7 b - - 12 44	c8c6 d7c6 a4a3 c6d6 b2a1 c5c6 a1b1 c6c7 a3a2 c7c8q	2660	94	16,3,1,26,28,14	500
+JxwLO	2k5/1p4N1/p2PK2p/2Pn4/PP4p1/8/8/8 b - - 3 43	g4g3 e6d5 g3g2 c5c6 b7c6 d5c6 g2g1q d6d7 c8d8 g7e6 d8e7 d7d8q	2644	88	16,4,1,26,43,28,14	1182
+YJxJc	4R3/3P1p2/5kp1/8/3K4/8/6b1/7q b - - 0 53	g2c6 d7d8q f6f5 e8e5 f5g4 e5g5 g4f3 d8f6	2689	88	16,3,1,28,14	445
+gAkhD	2r5/8/1P1B4/4p3/2pk4/8/2P1K3/8 b - - 2 39	e5e4 b6b7 c8g8 b7b8q g8b8 d6b8 e4e3 e2d1	2668	86	16,3,18,1,28,14	1016
+YzBeY	3K4/8/4k3/p7/5Pp1/6B1/8/8 w - - 0 51	d8c7 e6f5 g3f2 a5a4 f2c5 g4g3 c7c6 g3g2 c6d5 a4a3 c5a3 g2g1q	2623	82	16,35,3,21,1,28,25,14	433
+2GdCH	8/8/1p6/8/p1k2KP1/P7/8/8 b - - 0 43	b6b5 g4g5 c4d5 g5g6 d5e6 f4g5 b5b4 g5h6 b4b3 g6g7 b3b2 g7g8q	2618	84	16,3,1,24,28,25,14	471
+T0Jod	8/4k3/3n4/1n2KP1P/4P3/8/1p6/3R4 w - - 1 57	h5h6 d6f7 e5f4 b5c3 d1e1 c3e2 f4e3 e2c1 e3d2 b2b1q	2634	82	16,3,1,28,25,14	356
+w4nHf	8/8/1p6/8/p4P2/6PK/2rpk1P1/1R5R w - - 0 50	b1b6 c2c1 b6b1 c1b1 h1b1 a4a3 b1a1 d2d1q	2609	81	16,4,1,28,20,14	1036
+TGyL9	2kr4/1p2b3/pP1q4/P1p2p2/2B2p2/3P3p/1B1Q1P2/RN4K1 w - - 0 27	b1c3 d6g6 g1f1 h3h2 d2f4 h2h1q	2688	95	16,3,5,2,28	410
+fId8Z	8/4bk2/Q1P3pp/8/1P1p4/5qPP/5P2/6K1 b - - 0 52	d4d3 a6c4 f7g7 c6c7 d3d2 c4d4 g7h7 d4d2 f3c6 d2d8 e7d8 c7d8q	2694	82	16,3,1,7,28,14	541
+lqjUQ	8/1P4R1/8/8/7p/7k/1r6/5K2 b - - 1 63	h3h2 g7g2 b2g2 b7b8q h2h1 b8h8	2691	90	16,4,21,1,5,28,20	737
+i1zC6	r1r3k1/5p1p/p3p1p1/6qP/3PQ3/3B4/Pp6/1K1R3R w - - 1 24	h5g6 g5c1 d1c1 b2c1q h1c1 a8b8 b1a1 c8c1	2654	94	16,3,21,2,28,12,14	1288
+LWAHY	8/5k2/2p1nP2/1p2PK2/3PB3/2P5/7p/8 w - - 3 50	e4c6 b5b4 d4d5 e6g7 f6g7 h2h1q	2645	85	16,4,1,5,28	1092
+p8sOR	1Q2R1nk/6pp/K7/3q4/6P1/1p5P/8/8 w - - 0 40	a6a7 d5f7 a7b6 b3b2 b6c5 f7e8 b8e8 b2b1q	2664	84	16,3,1,28,14	2337
+KFF49	6B1/1p6/8/p1p3P1/2P2P1P/8/kb6/6K1 w - - 0 35	f4f5 a5a4 f5f6 a4a3 h4h5 a2b3 f6f7 b2g7 h5h6 a3a2 h6g7 a2a1q	2648	94	16,35,3,1,28,25,14	451
+ZFtqL	8/1R6/5p1k/6pP/6K1/1p4P1/8/1r6 w - g6 0 42	h5g6 b3b2 g4h3 b1h1 h3g2 b2b1q	2632	91	16,33,3,1,5,28,20	387
+ufzNU	6r1/1P1P4/5k2/p7/P3p3/8/5Kp1/2R5 b - - 3 45	f6e6 d7d8n g8d8 c1c8 e4e3 f2g2	2629	89	16,3,1,5,28,71	886
+DmGKf	8/8/4bK2/1N2P3/8/5kp1/8/8 w - - 0 62	f6e6 g3g2 b5d4 f3e3 e6d5 g2g1q	2643	95	16,3,18,1,43,5,28	521
+VTOaq	8/4r1k1/2p4R/R7/4n1P1/1P3p2/P3p3/4K3 w - - 4 45	h6c6 e4c5 a5c5 f3f2 e1f2 e2e1q	2655	82	16,22,3,1,27,5,28,12	1160
+Tgq2H	2r5/7R/p7/5p1P/1P1BpP2/3kP1P1/4n1K1/8 w - - 1 38	h5h6 e2d4 e3d4 c8e8 d4d5 e4e3 d5d6 e3e2 d6d7 e2e1q d7e8r e1e8	2676	82	16,4,1,7,28,25,14	428
+QYbO3	6k1/6P1/5P1P/4K3/1p6/8/8/1b6 b - - 0 53	b1a2 e5d6 b4b3 h6h7 g8h7 f6f7 h7g7 d6e7 g7g6 f7f8q	2663	83	16,35,3,1,27,28,12,14	772
+NSMAd	8/p7/8/P1p4p/5k1P/3K1P2/8/8 w - - 3 49	d3c4 f4g3 f3f4 g3h4 c4d5 h4g4 d5e5 c5c4 f4f5 c4c3 f5f6 c3c2 f6f7 c2c1q	2675	100	16,3,1,7,37,24,28,25,14	1153
+aOjKf	6k1/1R6/2p1P3/1pP5/4pp2/1P6/r7/3K4 b - - 1 63	e4e3 b7b8 g8g7 e6e7 e3e2 d1e1 f4f3 e7e8q a2a1 e1d2 e2e1q e8e1	2674	84	16,3,1,28,20,14	1017
+FoZsk	8/4k3/8/p2PN3/1pK2p2/6p1/PP1n2P1/8 w - - 1 39	c4c5 f4f3 d5d6 e7e6 d6d7 f3g2 d7d8q g2g1q	2683	86	16,3,18,1,43,7,28,14	503
+k7KCN	rn3rk1/1p4P1/2p1p2p/q1npP3/3Q4/2N1P3/PpP2P2/1K1R3R b - - 0 20	f8f7 d4h4 c5e4 c3a4 f7f6 e5f6 a5a4 f6f7 g8f7 g7g8q f7g8 d1g1	2692	92	16,4,22,27,13,2,28,14	483
+ksJ1R	8/7p/1p6/p2K1pk1/P2P4/1P6/5P2/8 b - - 0 39	h7h5 d5e6 h5h4 d4d5 h4h3 d5d6 g5f4 d6d7 h3h2 d7d8q	2633	88	16,3,1,7,24,28,25,14	384
+zj7l7	4r3/r6p/7P/2P5/2R1pk2/2B1R1p1/4K3/8 w - - 2 47	c5c6 g3g2 c3d2 g2g1q	2618	87	16,4,1,28,0	796
+Tz1Gi	8/1Pkp2pp/3Npp2/2P2P2/2PK2P1/8/7r/8 b - - 0 38	h2h4 f5e6 h4g4 d4c3 d7e6 c5c6 c7d6 b7b8q	2646	87	16,3,1,28,14	421
+LhmAy	1k4rr/ppb2p1q/8/5N2/4P3/1Q1P1Bpp/PP6/2R2R1K w - - 0 32	c1c7 g3g2 h1h2 g2f1n h2h1 b8c7 e4e5 h7f5	2650	95	16,3,27,8,2,28,71,14	2589
+PvWpb	6q1/1R1Q4/2P1r1k1/3p1p1n/p2Pp2b/P3P2P/6P1/2BK4 b - - 3 41	e6e7 d7d6 e7e6 b7b8 g8f7 d6e6 f7e6 c6c7 e6a6 c7c8q a6d3 c1d2 d3f1 d1c2	2661	94	16,4,2,28,12,14	3745
+sG0Q8	2r5/p5R1/1p3P2/3K4/4p2p/P1P2p2/1P3P1k/8 w - - 2 53	f6f7 e4e3 g7g8 c8g8 f7g8q e3f2 g8g5 f2f1q	2679	88	16,4,1,28,20,14	306
+BT7Tr	8/P7/1n1N4/3P4/3K1k2/7p/8/8 w - - 1 48	d6c8 b6a8 c8b6 h3h2 b6a8 h2h1q a8b6 h1a1	2602	86	16,3,1,43,28,25,14	3450
+cHC4r	8/8/PkP1n3/1P6/2K5/8/8/8 b - - 4 60	e6d8 c4d5 b6b5 a6a7 d8c6 a7a8q	2652	85	16,3,1,43,5,28	449
+VX76u	8/4Np2/4pPP1/3pP3/nk1P4/1p1P4/1K6/8 w - - 1 47	b2c1 b4c3 c1b1 b3b2 e7c6 c3b3 c6a5 b3a3 g6f7 a4c3 b1c2 b2b1q	2679	91	16,3,18,1,27,43,28,14	440
+oEskO	8/5BK1/6P1/2n5/1k6/p7/8/8 b - - 2 73	c5e4 g7f8 e4d6 g6g7 d6f7 g7g8q	2628	83	16,3,1,5,28	1301
+EqTX1	8/6PQ/1kpqp3/p2p4/Pp1n4/1P1P4/1K2R3/8 b - - 0 47	d4e2 g7g8q d6e5 d3d4 e5d4 b2c2 d4c3 c2d1	2696	93	16,3,18,1,28,14	366
+hsxzO	8/1pk5/2p5/7P/p1PP2R1/1r6/5PP1/2b2NK1 w - - 0 39	f2f4 a4a3 h5h6 a3a2 h6h7 c1e3 f1e3 a2a1q	2632	94	16,3,1,28,14	4055
+1wA4S	3r2k1/pp2P3/2pN1P2/5K2/8/1P6/P7/7r b - - 0 37	h1f1 f5g6 f1f6 g6f6 d8d6 f6e5 d6g6 e7e8q	2671	92	16,3,18,1,28,14	397
+ZUKpe	2r3k1/R4pp1/4P2p/3p1P1P/2rP4/1qP2R2/3Q1K2/8 b - - 0 29	c4c3 f3c3 c8c3 a7a8 g8h7 e6f7 c3f3 f2e2 f3f5 f7f8n	2690	97	16,3,21,1,28,71,14	3051
+yHwN8	4r3/8/4pNRP/kb2P3/1p4R1/2p1KP2/2Pr2P1/8 w - - 4 39	h6h7 b4b3 c2b3 d2e2 e3f4 c3c2 f6e8 c2c1q	2669	98	16,3,1,28,14	925
+7ljfd	7k/p1b4p/PP5r/2P1p1p1/2P1p3/5rPb/1B3P1P/3R1RK1 b - - 0 33	a7b6 d1d8 c7d8 a6a7 f3f8 a7a8q	2656	96	16,4,5,2,28,12	1756
+Hjy5t	r2R4/4P1p1/7p/4K3/6PP/1pp1k3/8/8 b - - 4 58	a8a5 e5d6 a5a6 d6d5 c3c2 e7e8q	2632	86	16,4,18,1,5,7,28,20	967
+CrBqW	8/4knKP/8/8/1p6/8/3N4/8 b - - 3 85	e7e6 d2f3 e6e7 f3e5 f7e5 h7h8q	2694	92	16,3,21,1,43,5,28,25	427
+WKwNk	6k1/3R3p/P7/3p4/8/4p3/1P5P/3r1NK1 w - - 0 43	g1g2 e3e2 f1e3 e2e1q e3d1 e1e4	2631	87	16,3,1,5,28	442
+8GOf8	8/1B2bQ2/2p1Pp1k/2q5/8/3p2P1/5PK1/8 w - - 0 43	f7e8 d3d2 b7c6 d2d1q e8h8 h6g6 c6e4 f6f5	2664	89	16,3,1,7,28,14	2325
+9Xmp8	8/8/8/4KP2/5Q2/2p5/2k1q3/8 w - - 2 65	e5d6 e2d2 f4d2 c3d2 f5f6 d2d1q d6e7 d1e1 e7f8 e1b4	2647	84	16,3,1,28,38,14	470
+ukSOW	8/8/8/6kp/3PP3/2p3P1/1pK5/8 w - - 0 45	c2b1 h5h4 g3h4 g5f4 h4h5 f4e3 h5h6 e3d2 h6h7 c3c2 b1b2 c2c1q	2667	90	16,3,18,1,27,24,28,14	895
+vG0nn	8/8/8/4K3/4Rp2/3P1rk1/8/8 w - - 0 58	d3d4 f3e3 d4d5 g3f3 e4e3 f4e3 d5d6 e3e2 d6d7 e2e1q	2639	86	16,3,1,28,20,14	926
+AybEY	7r/2P1R2P/5p2/3K4/8/1p3k2/1P2p3/8 b - - 1 46	h8h7 e7h7 e2e1q h7h3 f3g2 c7c8q	2634	81	16,3,1,5,28,20	436
+B8rXm	b5k1/6p1/pq5p/1p1n1r2/2P5/1Q2P2P/PP1R2P1/6K1 b - - 0 36	d5e3 c4c5 a8d5 c5b6 d5b3 d2d8 g8h7 b6b7 b3d5 b7b8q	2672	91	16,4,17,30,1,28,14	533
+AOtjP	1b6/4k3/2K5/1PP1p3/p1N1Ppp1/7P/8/8 w - - 0 44	h3g4 f4f3 c6b7 f3f2 c4e3 a4a3 b7b8 a3a2 c5c6 a2a1q c6c7 a1c1 c7c8q c1e3	2655	95	16,3,1,28,14	810
+u0HNx	8/8/2R5/7p/5p1P/4pkp1/8/5K2 w - - 0 64	c6c3 f3g4 c3c4 g4h3 c4f4 h3h2 f1e2 g3g2 e2e3 g2g1q	2693	94	16,3,1,28,20,14	1150
+OVpW5	8/6P1/p2R4/8/2b5/2k5/3p1P2/6K1 w - - 0 50	f2f4 c3c2 g1f2 d2d1q d6d1 c2d1 f2e3 d1c2 e3d4 c2b3 g7g8q c4g8	2661	92	16,3,1,28,14	711
+utqIK	5k2/2R5/1r5p/3PK2P/8/1p6/8/8 w - - 0 47	d5d6 b3b2 c7c8 f8f7 d6d7 b6e6 e5d5 b2b1q	2652	85	16,3,1,28,20,14	1009
+VwzTj	6k1/1b3p2/p2P2p1/1p2P3/1Pr3q1/P5N1/3Q1PB1/6K1 b - - 0 39	b7g2 d6d7 g4h3 d7d8q g8h7 d8d7 c4c1 d2c1	2672	83	16,4,1,15,28,14	1424
+t7Jeo	8/8/p1p5/1p6/1P1k1K2/P5P1/8/8 b - - 1 51	d4d5 g3g4 c6c5 b4c5 d5c5 f4e5 a6a5 g4g5 b5b4 a3b4 a5b4 g5g6 b4b3 g6g7 b3b2 g7g8q b2b1q g8c8	2665	91	16,3,1,24,28,25,14	541
+Ys9iF	8/1p6/p1p5/P1k3K1/5pP1/5P2/8/8 b - - 0 53	c5b4 g5f4 c6c5 f4e3 b4a3 g4g5 c5c4 e3d4 a3b3 g5g6 c4c3 g6g7 c3c2 g7g8q	2652	89	16,3,1,24,28,25,14	365
+ctHZk	1Q6/2B3bk/6pp/8/4P3/1n1p1P2/2p3K1/3B4 w - - 0 42	b8b7 b3c5 d1c2 d3c2 b7b5 c2c1q	2644	84	16,4,1,5,7,28,36	621
+Xn4X9	8/8/3Kpp2/6pp/8/5P1P/3k2P1/8 b - - 1 42	d2e3 d6e6 e3f2 g2g4 h5h4 e6f6 f2g3 f6g5 g3h3 g5f4 h3g2 g4g5 h4h3 g5g6 h3h2 g6g7 h2h1q g7g8q g2f1 g8c4	2671	86	16,3,1,24,28,25,14	2891
+hgn6n	8/8/5ppp/p5P1/Pk2KP1P/8/8/8 b - - 0 45	f6g5 h4h5 g6h5 f4f5 b4c5 f5f6 c5d6 e4f5 h5h4 f5g6 h4h3 f6f7 d6e7 g6g7 h3h2 f7f8q	2664	89	16,3,1,24,28,25,14	571
+nLZa9	5rk1/ppp3p1/2n1P3/3Q4/5q2/7P/PP3PP1/3R2K1 b - - 2 29	f8d8 d5d8 c6d8 e6e7 d8f7 e7e8q	2607	95	16,4,1,5,28,12	1186
+lvtqj	8/8/6p1/2k4P/P1p3P1/4p3/2K5/8 b - - 1 44	c5b4 h5h6 c4c3 h6h7 e3e2 h7h8q e2e1q h8d4	2626	94	16,3,1,24,28,14	586
+zU7qF	2r2r2/pp4pk/1qn1pp1p/3p2P1/3P1P2/2N1Q3/PPP5/2K3RR b - - 0 20	b6d4 g5g6 h7h8 h1h6 g7h6 g6g7 h8h7 g7f8n c8f8 e3g3 d4g1 g3g1	2630	92	16,4,21,8,2,28,25,12,71,14	425
+jNzJ6	6k1/8/p1qP1r1p/1pP2p2/1Pn1p3/P7/2Q2P1P/3R3K b - - 1 36	f5f4 d6d7 e4e3 f2f3 c6f3 c2g2 f3g2 h1g2 f4f3 g2g3 f6f8 d7d8q	2647	90	16,4,18,1,27,28,14	937
+g2cZJ	8/8/6p1/3k1p2/6pP/3PK1P1/8/8 w - - 3 78	d3d4 d5c4 e3f4 c4d4 f4g5 d4e4 g5g6 f5f4 h4h5 f4g3 h5h6 g3g2 h6h7 g2g1q h7h8q g1b6	2699	85	16,3,1,24,28,14,39	956
+4jVIl	3r2r1/PQ1nk2p/4p3/1B1pnp2/1P6/2P3qP/5RP1/4R1K1 b - - 0 37	g3h3 e1e5 h3c3 a7a8q	2606	82	16,4,2,15,28,0	338
+0B1Wu	2r2rk1/1p3p2/4b1p1/6PR/2p5/1P4Q1/P3PP2/2K2B2 w - - 0 22	h5h6 c4b3 c1b2 c8c2 b2b1 b3a2 b1c2 a2a1q g3c3 e6f5 e2e4 f5e4	2631	89	16,3,17,30,1,27,28,14	633
+6D1Wc	1b6/8/P6p/8/8/5p2/2kp4/1R3K2 w - - 4 50	b1a1 b8e5 a6a7 e5a1 a7a8q d2d1q	2661	82	16,3,1,5,28	415
+wC7J7	8/6K1/3PQp2/5Pp1/4Pq2/2b5/2k5/8 b - - 0 80	c3e5 d6d7 e5c7 e4e5 f4e5 e6e5 c7e5 d7d8q	2633	83	16,3,1,28,14	672
+3hIzP	8/8/1Bp5/P6b/2p1pp2/2Pk4/1P3K1P/8 w - - 0 38	a5a6 d3d2 a6a7 e4e3 f2g1 f4f3 a7a8q f3f2 g1g2 h5f3 g2f3 f2f1q	2623	92	16,22,35,3,21,1,27,28,14	2960
+QP1r8	8/8/p1p5/2P2k1p/PP4p1/4K1P1/8/8 w - - 0 40	e3d4 h5h4 g3h4 g4g3 d4e3 f5g4 h4h5 g4h3 h5h6 g3g2 e3f2 h3h2 f2e2 g2g1q	2630	82	16,3,1,24,28,14	494
+tyA7A	8/1k3q2/p1b5/8/6Q1/2P3B1/P2p2PP/6K1 w - - 2 39	g4d1 f7d5 g1f2 c6a4 d1a4 d2d1q a4d1 d5d1	2633	88	16,3,1,28,14	439
+AIT87	8/3PK1k1/1pr4p/p7/7P/2P5/P7/8 b - - 2 41	c6c7 e7e6 c7c3 d7d8q c3e3 e6f5	2617	90	16,3,18,1,5,28,20	561
+QjhHE	8/3R1pk1/4P1p1/7p/1p3N1P/1n3PK1/p1r3P1/8 w - - 0 42	d7f7 g7h6 e6e7 c2c8 f7f8 a2a1q f8c8 a1e1	2648	89	16,3,18,1,28,25,14	542
+Iv4s5	8/8/6p1/1pp5/p1k4P/P1P1K3/1P6/8 w - - 2 41	e3f4 c4b3 f4g5 b3b2 g5g6 b2a3 h4h5 a3b3 h5h6 a4a3 h6h7 a3a2 h7h8q a2a1q	2634	99	16,3,1,24,28,14	1023
+wLPGR	5Q2/7r/3p4/1PpPk3/2PpP3/1K2b3/5pp1/5R2 w - - 0 48	f8e8 e5f4 e8f8 f4g3 f1f2 e3f2 f8g8 g3f3 g8h7 g2g1q	2666	92	16,3,18,1,28,14	396
+QrS6f	8/6pp/8/8/8/8/p1K3PP/k7 b - - 1 44	h7h6 h2h3 h6h5 h3h4 g7g6 g2g3 g6g5 h4g5 h5h4 g5g6 h4h3 g6g7 h3h2 g7g8q h2h1q g8g7	2651	92	16,1,6,56,24,28,25,14,39	1913
+qZgha	8/8/8/3pk3/P4ppP/3P4/5K2/8 b - - 0 48	e5d4 a4a5 d4d3 a5a6 g4g3 f2f3 g3g2 f3g2 d3e2 a6a7 f4f3 g2g3 f3f2 a7a8q f2f1q a8a6	2664	97	16,3,18,1,24,28,25,14	560
+zyskP	8/1r5k/3P2pp/2B1p3/2P2p2/3Q3P/p4PPK/r7 w - - 0 44	d6d7 b7b1 g2g3 f4f3 d3f3 b1h1 f3h1 a1h1 h2h1 a2a1q h1h2 a1d1	2644	82	16,22,3,1,28,25,14	672
+eJckS	8/6R1/1k6/p3K3/Pp1pP3/3r4/6P1/8 w - - 3 40	g2g4 b4b3 e5d5 d3c3 d5d4 b3b2 d4c3 b2b1q	2671	86	16,3,1,28,25,20,14	3743
+p1d8L	3r2k1/p4p2/5q1p/4RPp1/6P1/4Q3/b1pB2BP/6K1 w - - 0 30	g2f3 f6e5 e3e5 d8d2 e5e8 g8h7 e8e1 d2d1 f3d1 c2c1q	2645	92	16,4,2,15,28,14	965
+AIdTA	8/1P6/K2kp3/7p/1r3R1P/8/3p2P1/8 w - - 0 75	f4d4 b4d4 b7b8q d6e7 b8g8 d2d1q	2612	90	16,3,1,5,28,20	405
+aGOh1	8/8/8/1pBk4/1P2nK2/4P3/8/8 w - - 10 63	f4f5 e4c5 b4c5 d5c5 e3e4 b5b4 e4e5 b4b3 e5e6 b3b2 e6e7 b2b1q	2692	87	16,3,1,28,25,14	819
+eLfMN	8/8/P7/1K6/3kp3/1n6/8/8 b - - 0 57	b3c5 a6a7 c5e6 b5c6 e6f4 a7a8q	2662	89	16,3,1,43,5,7,28	1479
+Ub1cu	8/1pk1P1p1/5bpr/p7/P1K1Q3/1Pp5/5qPP/3R4 b - - 0 29	h6h4 d1d7 c7b6 d7b7 b6a6 e7e8q h4e4 e8e4 f2f1 c4c5 f1f5 e4f5	2653	88	16,3,1,28,14	506
+U4Rwr	4rrk1/p4pbp/3P2P1/2pB1q2/1p1nN3/P5Q1/1P6/1K1R3R b - - 0 27	f5d5 g6h7 g8h8 g3g7 h8g7 h7h8q f8h8 d1g1 d5g5 g1g5 g7f8 h1h8	2653	96	16,22,17,13,6,56,2,28,12,14	1269
+0gWNO	7k/8/Bp1P4/p7/2P5/P5p1/r7/6K1 b - - 0 45	a2a3 a6b7 a3a1 g1g2 h8g7 d6d7 a1d1 b7d5 g7f6 d7d8q	2634	84	16,3,1,28,25,14	1039
+yGQy0	r7/1p4k1/2pN3R/2n5/5R2/1P5P/pr3PP1/6K1 w - - 1 36	f4f6 a2a1q g1h2 a1b1 d6f5 b1f5	2681	89	16,4,1,5,28,25	602
+CePLV	8/p2p4/1pb5/6R1/1P5P/2K2p2/P4k2/8 w - - 0 39	h4h5 f2e3 g5e5 e3f4 h5h6 f3f2 h6h7 f2f1q	2699	91	16,3,18,1,28,14	868
+IQAzq	2k3r1/bpp1Pp1r/3p3p/pP2p2Q/P1q1P3/7N/R5P1/2BR3K b - - 0 27	c4a2 h5g4 f7f5 g4f5 c8b8 f5f8 g8f8 e7f8q	2636	88	16,31,8,6,45,2,28,14	3973
+wJIed	8/2p2pk1/6pp/ppqBP3/4Q2P/2p3P1/P4P2/6K1 w - - 0 33	e5e6 c3c2 g1g2 c2c1q e6e7 c1b2 e4e1 c5d5	2622	92	16,4,1,28,14	436
+mkm6H	r5k1/2r3pp/2P1q3/P2p4/Q6P/4p1P1/5P2/1RR3K1 w - - 0 37	b1b7 e3f2 g1g2 e6e1 c1e1 f2e1q	2619	84	16,4,33,1,5,28	754
+FXC4g	6k1/R4p2/8/4N1b1/P3PPK1/r6p/8/8 w - - 0 57	f4g5 h3h2 g5g6 h2h1q g6f7 g8g7	2646	84	16,3,18,1,5,28	732
+1uSqs	8/8/8/4p1kP/4p1P1/3r2RK/8/8 w - - 0 49	h3g2 e4e3 h5h6 e3e2 g3d3 e2e1q	2656	82	16,3,1,5,28,20	894
+ldJH0	8/4n1P1/3kPK2/1p6/1Pp5/2P5/8/8 b - - 0 48	e7d5 f6g6 d5e7 g6f7 e7f5 g7g8n d6e5 e6e7	2679	93	16,3,18,1,43,7,28,71,14,39	4018
+nRVVv	6Q1/8/6pp/5p1k/7P/1p3P2/2q2NK1/8 w - - 1 48	g2g3 b3b2 f2e4 c2e4 f3e4 b2b1q	2651	88	16,4,1,5,28	2381
+nzGPW	8/8/5p2/p1K2k2/P1P5/8/8/8 b - - 0 57	f5e4 c5d6 f6f5 c4c5 f5f4 c5c6 f4f3 c6c7 f3f2 c7c8q f2f1q c8e8	2656	91	16,3,1,24,28,25,14	549
+8eC8y	8/8/5K2/4pp1p/5k2/5P1P/5P2/8 w - - 0 43	f6g6 h5h4 g6f6 e5e4 f3e4 f5e4 f6g6 f4f3 g6f5 f3g2 f5e4 g2h3 e4f3 h3h2 f3g4 h4h3 f2f4 h2g2 f4f5 h3h2 f5f6 h2h1q	2665	87	16,3,1,24,28,25,14	881
+cx2g1	8/7p/3P2k1/5Rp1/4Pp2/1q3P1P/6PK/8 b - - 0 45	b3d3 f5d5 d3f1 d6d7 g5g4 d5g5 g6g5 d7d8q	2689	87	16,22,3,1,28,47,14	424
+VFZWP	4r3/1p6/1p2P2P/1P3p2/5p2/3k1r2/1K1B3R/8 b - - 2 48	f3f1 h6h7 f4f3 e6e7 f3f2 h7h8q f1b1 b2b1	2666	94	16,3,1,28,14	624
+hr3bK	8/1Q6/4p2P/3bP3/2p5/1p1k4/1K6/8 w - - 0 58	h6h7 c4c3 b2a3 d5b7 h7h8q b3b2 h8h3 d3d4 h3e6 b2b1q	2699	84	16,3,1,28,14	707
+rJ2g4	8/6pp/2K2P2/kP3P1P/3b4/8/8/8 b - - 0 56	d4f6 h5h6 g7h6 b5b6 a5a6 b6b7 a6a7 c6c7 f6e5 c7c8 a7b6 f5f6 e5f6 b7b8q	2635	90	16,35,3,18,21,1,28,14	639
+xNde2	8/6bp/6p1/5p2/1P2k3/R2p2PP/1P3PK1/8 w - - 0 34	a3b3 d3d2 b3e3 e4d4 e3e7 d4c4 e7c7 c4b3 c7g7 d2d1q	2677	90	16,4,1,28,14	354
+MIyZx	1b6/1P6/K3k3/2B5/8/7p/8/8 w - - 0 78	c5a7 h3h2 a7b8 h2h1q b8d6 h1c6 a6a7 c6d7	2616	88	16,35,3,1,8,28,14	729
+KTfg8	8/p3q1bk/1p1p2pp/3P4/2P4P/1P2p1Q1/P5P1/3R2K1 w - - 0 29	d1d3 e3e2 g3e1 e7e4 d3d2 g7d4 g1h2 d4f2 e1f2 e4e5 g2g3 e2e1q f2f7 e5g7	2698	99	16,4,1,28,12,14	698
+OZ6XA	8/8/8/PR6/2nk4/3p4/4p1P1/4K3 w - - 0 52	a5a6 c4a3 a6a7 a3c2 e1f2 e2e1q	2692	89	16,3,1,27,5,28	410
+YP5Nc	8/8/8/P1p3K1/7p/7P/P1pk1P2/R2b4 w - - 3 49	g5h4 d2c3 a5a6 c3b2 a6a7 b2a1 a7a8q c2c1q	2627	85	16,3,1,28,36,14	702
+yaQcB	3k4/5p1p/2PP1K2/4Np2/8/1r4PP/4p3/8 b - - 1 50	e2e1q e5f7 d8c8 d6d7 c8c7 d7d8q c7c6 f7e5 c6b5 d8e8	2616	82	16,3,1,27,28,14	1577
+W20Fh	8/8/1p3kpK/1P2p2p/7P/5PP1/8/8 w - - 0 41	g3g4 h5g4 f3g4 e5e4 g4g5 f6f5 h4h5 e4e3 h5g6 e3e2 g6g7 e2e1q g7g8q e1h4	2630	88	16,3,1,24,28,25,14	870
+4cMpi	8/5R2/2k1PK2/8/pP6/P7/2pb4/8 w - - 0 53	e6e7 c6d7 f7f8 d2g5 f6g5 c2c1q	2666	84	16,22,3,1,5,28	1271
+4zU07	8/p4K2/k4BP1/1b1p4/3P4/1p6/7r/4R3 b - - 0 47	b3b2 g6g7 h2e2 g7g8q e2e1 g8c8	2647	88	16,4,1,5,28	625
+aUuYB	1r1n2k1/2p3q1/3pP1B1/3P4/p7/P5QP/1P4PK/8 b - - 0 33	b8b2 g6h7 g8h7 g3g7 h7g7 e6e7 d8f7 e7e8q	2663	95	16,4,22,17,1,27,15,28,12,14	523
+zbmO0	r4r1k/1q2b1p1/p2p1pPp/1p5R/4PP1P/1Q6/PPP5/2K3R1 b - - 1 26	b7e4 h5h6 g7h6 g6g7 h8h7 g7f8n a8f8 b3g3 e4f4 g3f4	2640	86	16,3,8,2,28,25,12,71,14	2364
+vUzor	3N2k1/6p1/P1K5/8/8/1P6/7p/8 w - - 0 45	a6a7 h2h1q c6c7 h1a8 d8c6 g8f7	2630	90	16,3,18,1,5,7,37,28	1100
+2KBSd	8/8/6P1/8/4p3/R6K/p1r2P2/3k4 b - - 0 69	c2f2 g6g7 f2f3 a3f3 e4f3 g7g8q f3f2 g8c4 a2a1q c4f1 d1d2 f1a1	2624	84	16,3,1,28,20,29,14	935
+sY48B	8/8/2p3K1/p1Pp4/P2Pk3/8/5P2/8 w - - 2 47	g6g5 e4d4 f2f4 d4c4 f4f5 d5d4 f5f6 d4d3 f6f7 d3d2 f7f8q d2d1q	2676	90	16,4,1,7,24,28,25,14	1962
+bcwh1	6k1/2q1r3/p1p1rPPQ/1p1n3P/2pP4/P1P5/1P1K4/4RR2 b - - 0 33	e6f6 e1e7 c7e7 f1e1 e7d7 e1e8 d7e8 h6h7 g8f8 g6g7 f8e7 g7g8q	2626	86	16,4,33,21,17,30,27,2,28,12,14	496
+D87ny	8/8/5P1p/8/6PP/2nk4/Rp4K1/8 w - - 1 75	f6f7 b2b1q a2f2 c3e2 f2e2 b1b7	2617	90	16,3,1,5,28,25	504
+AQxBp	7K/1q6/5Q2/7k/8/8/1p1N4/8 w - - 7 63	d2f3 b7b8 h8g7 b8g3 g7f7 b2b1q f6h8 h5g4 f3h2 g4f4	2644	91	16,3,18,1,7,28,14	1502
+gb7zS	8/KPB5/8/7k/p1p3p1/1r2P1P1/8/8 b - - 0 66	a4a3 c7e5 h5g6 e3e4 c4c3 e5c3 b3c3 b7b8q	2664	87	16,4,21,1,28,25,14	556
+mUVXu	8/6Rp/8/2k5/5P2/2pp3P/6P1/6K1 w - - 0 45	f4f5 d3d2 g7c7 c5b4 g1f2 d2d1q	2676	92	16,3,18,1,5,28,20	501
+0o7FF	3k4/1R2N3/3p4/1p1PpP2/1P3pp1/7r/5K2/8 w - - 0 46	e7g6 g4g3 f2f3 e5e4 f3e4 g3g2 g6f4 g2g1q	2677	96	16,3,1,27,28,14	739
+4aKfu	8/8/1B6/2P5/3nkp1P/4p3/4K1P1/8 w - - 1 53	e2e1 f4f3 g2f3 e4f3 c5c6 d4c2 e1d1 e3e2 d1c2 e2e1q	2680	87	16,3,21,1,27,28,14	527
+aS6hO	3b4/1p6/3Pk3/1PP1p1p1/p3KP2/5P2/5B2/8 b - - 0 34	g5f4 c5c6 b7c6 b5b6 a4a3 b6b7 a3a2 b7b8q a2a1q b8c8	2657	85	16,35,3,1,28,14	579
+BdSHF	8/pp6/7K/7P/2p5/3k4/PP6/8 b - - 0 40	d3c2 h6g5 c2b2 h5h6 c4c3 h6h7 b2b1 h7h8q c3c2 h8h7	2657	86	16,3,1,24,28,14	2393
+BlQEc	8/2P2kp1/2q2r1p/8/8/3Q2B1/6PK/8 b - - 6 50	h6h5 d3d8 h5h4 c7c8q c6c8 d8c8	2693	88	16,3,1,5,28	2086
+22STh	8/8/4p3/p1R5/kp4PP/8/2p5/1K1b4 w - - 0 45	c5c2 d1c2 b1c2 b4b3 c2b2 a4b4 h4h5 a5a4 h5h6 a4a3 b2b1 b4c3 h6h7 a3a2 b1a1 b3b2 a1a2 c3c2 a2a3 b2b1q	2660	82	16,22,3,1,27,28,25,14	618
+eHGME	4rrk1/p4qp1/7R/5p2/2pp4/3B1RQ1/PPP3PP/7K w - - 0 33	f3f5 c4d3 f5f7 f8f7 h2h4 d3d2 g3g4 f7f1 h1h2 d2d1q g4d1 f1d1	2655	82	16,4,2,28,14	536
+1jLMy	8/8/p1p1K3/P2pP2p/3k4/7P/8/8 b - - 0 55	c6c5 e6f5 c5c4 e5e6 c4c3 e6e7 c3c2 e7e8q c2c1q e8e5 d4d3 e5d5 d3e3 d5e4 e3f2 e4f4 c1f4 f5f4	2633	97	16,3,21,1,24,28,14	466
+cNGWC	5rk1/p1P3p1/1p5p/5q2/4r3/4PnP1/P1Q2PKP/1R1R4 b - - 0 25	f3e5 d1d8 f5f3 g2g1 e4c4 c7c8q c4c8 d8c8	2673	99	16,3,18,2,28,14	555
+ZZx3M	8/pp6/3k1P2/3P2pp/4K3/1P6/P7/8 b - - 0 34	h5h4 e4f5 h4h3 f6f7 d6e7 f5g6 h3h2 d5d6 e7d7 f7f8q h2h1q f8e7	2660	89	16,3,21,1,27,24,28,14	1746
+qthrv	8/8/p3p3/2P5/PP1b2k1/7p/8/7K b - - 1 45	e6e5 c5c6 d4b6 a4a5 b6c7 b4b5 a6b5 a5a6 e5e4 a6a7 e4e3 a7a8q e3e2 a8c8 g4f3 c8h3	2645	90	16,35,3,21,1,8,28,29,14	1733
+Uy4wj	8/p7/1p2k1p1/1Pp1p2p/2P3PP/P2P1K2/8/8 b - - 0 37	e6f6 g4h5 g6h5 f3e4 f6e6 a3a4 e6f6 e4d5 f6f5 d5c6 f5f4 c6b7 f4e3 b7a7 e3d3 a4a5 e5e4 a5b6 e4e3 b6b7 e3e2 b7b8q	2621	85	16,3,1,24,28,25,14,39	3375
+dhgnR	6r1/2K5/2p1k3/7p/1P1PPB2/6P1/8/8 b - - 8 57	g8g4 c7c6 h5h4 d4d5 e6f7 d5d6 h4g3 d6d7 g4f4 d7d8q	2668	84	16,3,1,27,28,14	405
+COrnz	2r5/P7/3R4/7p/7P/6P1/2kp2K1/8 w - - 0 50	g2h3 d2d1q d6d1 c2d1 g3g4 d1e2 g4h5 e2f3	2695	84	16,3,18,1,28,14	814
+ZH4Qp	6k1/6p1/1P2pq1p/3p2n1/1P1P2b1/6P1/3N1P1P/Q5K1 b - - 0 33	g5f3 d2f3 f6f3 b6b7 g4h3 b7b8q g8h7 a1b1 h3f5 b8f8	2657	91	16,3,1,28,14	360
+q4Iis	8/1kp2Q1P/1p6/p4K2/3q4/8/8/8 b - - 0 66	d4h8 f7d5 b7a7 d5g8 h8d4 h7h8q	2663	96	16,3,1,5,28,38	736
+yOPHs	4rrk1/pp1P2bp/6p1/2p2b2/4n2q/P1PNp2P/1P2Q1BB/K2R3R b - - 0 26	e4c3 d7e8q f8e8 b2c3 h4c4 e2a2	2642	83	16,4,33,34,5,2,15,28	2504
+P6NGx	8/8/8/8/4KP2/3p3p/3B3k/8 w - - 0 58	f4f5 h2g1 d2e3 g1f1 f5f6 h3h2 e4d3 h2h1q	2679	80	16,35,3,18,1,7,28,14	753
+oUbjC	8/8/8/4K3/7P/p2qB3/1kp2Q2/8 w - - 0 59	h4h5 a3a2 e3d4 b2b1 f2e1 c2c1q e1b4 b1c2	2616	84	16,3,18,1,28,14	304
+qJlbQ	8/4kp2/4p2R/8/5P2/p5PP/8/2b3K1 w - - 0 38	h6h5 c1e3 g1g2 e3b6 h5b5 a3a2 b5b6 a2a1q	2616	81	16,4,1,28,25,14	905
+Fla5Q	8/ppk2K2/4P2R/7p/2P5/1P3r1p/P7/8 w - - 2 39	f7e7 f3f5 h6f6 f5f6 e7f6 h3h2 e6e7 h2h1q e7e8q h1c6 e8c6 c7c6	2659	86	16,3,1,28,25,20,14	660
+ox0qf	1Rb5/2P2pkp/6p1/p7/P2P1B2/4P2P/5PPK/2q5 b - - 2 30	g6g5 f4e5 f7f6 b8c8 f6e5 d4d5 c1c5 d5d6 c5d6 c8g8 g7g8 c7c8q	2684	91	16,4,22,1,28,25,14	1762
+Zz53k	8/p1pKRrk1/1p5p/3P2p1/2P3P1/8/PP6/8 b - - 9 39	h6h5 e7f7 g7f7 g4h5 g5g4 d7c7 g4g3 d5d6 g3g2 d6d7 g2g1q d7d8q	2696	97	16,3,1,28,20,14	723
+bQ7Bv	8/5k2/5P2/3KP3/3B2r1/8/8/8 b - - 4 52	g4g8 e5e6 f7g6 d5d6 g8d8 d6e7 d8d4 f6f7 d4a4 f7f8q	2692	85	16,3,1,28,12,14	763
+cO1k8	8/8/8/2Np4/2kPp1Pp/p6P/2K5/8 w - - 2 42	g4g5 e4e3 c5b3 e3e2 b3d2 c4d4 g5g6 d4e3 g6g7 e2e1q g7g8q e1d2	2638	86	16,3,1,43,28,14	926
+sTG2x	4r1k1/1P1RP1p1/3p3p/1n6/6P1/p4P2/6P1/6K1 b - - 0 40	g8f7 b7b8q e8b8 d7d8 f7e7 d8b8 a3a2 b8a8	2623	83	16,4,22,1,28,14	548
+mnX2b	8/3k2P1/8/6nP/3B4/4P3/6r1/4K3 b - - 2 61	g5f3 e1f1 g2d2 d4e5 f3e5 g7g8q	2614	82	16,3,1,5,28,25	511
+8Emcz	3r4/2RP4/1PK1k3/2P5/8/8/P5p1/8 w - - 0 55	b6b7 g2g1q c7c8 g1h1 c6b6 h1b1	2680	92	16,3,1,5,28	306
+5gzVX	6r1/2PK4/7k/8/2R3p1/7p/8/8 w - - 0 52	c7c8q g8c8 c4c8 h6h7 c8c4 h3h2 c4g4 h2h1q	2661	91	16,3,1,28,14	339
+kEz0B	8/4R3/1p3PP1/2p5/2n3k1/4p3/5r2/2K5 b - - 0 61	e3e2 g6g7 g4f3 g7g8q f2f1 c1c2 c4e3 e7e3	2605	83	16,3,1,7,28,14	321
+OizQZ	8/6p1/4k3/2p1p2p/P2pK3/3P2PP/8/8 b - - 0 45	g7g6 a4a5 c5c4 a5a6 c4c3 a6a7 c3c2 a7a8q	2622	85	16,3,1,24,28,25,14	329
+GncFU	8/p2r2k1/1p1PrPpp/2p5/2P2PPP/1R6/4RK2/8 b - - 0 37	g7f6 g4g5 f6f5 e2e6 f5e6 b3e3 e6f7 g5h6 d7d6 e3e8 f7e8 h6h7 e8f7 h7h8q	2683	91	16,22,3,1,28,25,20,12,14	444
+GQn7E	5b2/3k4/5PK1/3PB2p/1p4p1/6P1/8/8 b - - 1 53	b4b3 g6h5 f8d6 f6f7 d6e5 f7f8q	2642	81	16,35,3,1,5,28	436
+MLqNV	8/6Pp/p1p5/7P/2P3R1/3k1PK1/1p6/6r1 w - - 1 41	g3h4 b2b1q g7g8q b1e1 h4g5 e1e3 g5f6 e3f3	2625	83	16,3,1,28,14	1059
+8wKta	8/4r3/P4pk1/2R5/1K6/7p/2P5/8 w - - 0 44	c5c3 e7e4 b4a3 h3h2 c3h3 e4e3 h3e3 h2h1q	2623	85	16,3,21,1,7,28,20,14	490
+nuoOM	8/1p2n1P1/1k5K/8/3N4/p7/7P/8 w - - 1 48	h6h7 a3a2 d4f5 e7d5 h7g6 a2a1q	2694	89	16,3,1,43,5,28,25	384
+LX1IQ	8/7p/3k1ppB/8/p3p1P1/4P2P/5P2/6K1 w - - 0 34	g1g2 d6e7 g4g5 e7f7 g5f6 a4a3 h6f4 f7f6 f4b8 a3a2 b8a7 a2a1q a7d4 a1d4 e3d4 f6e6	2689	100	16,35,3,18,1,34,28,14	398
+hGz7D	5rk1/5ppp/1pQ5/1P3P1B/3P4/2p1q2P/6P1/1R5K w - - 0 33	c6f3 c3c2 h5f7 g8h8 f3e3 c2b1q	2600	83	16,4,18,1,5,28	816
+vdLZq	2K5/5k2/1p4p1/6Bp/p2P3P/1p6/P7/8 w - - 0 45	g5c1 b3a2 c1b2 a4a3 b2a1 b6b5 d4d5 b5b4 d5d6 b4b3 d6d7 b3b2 a1b2 a3b2 d7d8q b2b1q	2656	86	16,35,3,1,28,25,36,14	720
+WwD7P	8/2p2k2/1p1p1P1p/p2P1K1P/P7/2P5/8/8 b - - 1 42	f7f8 f5g6 b6b5 g6h6 b5b4 c3b4 a5b4 a4a5 b4b3 a5a6 b3b2 a6a7 f8f7 a7a8q	2667	84	16,3,1,24,28,25,14	530
+fiK2t	1k1q4/2N5/PP6/K7/2P5/8/8/8 b - - 2 66	d8g5 a5a4 g5d2 a6a7 b8b7 a7a8q b7b6 c7d5 b6c5 a8c8	2603	94	16,3,18,1,27,28,14	510
+9MelJ	8/3k4/p5P1/P2PP3/1p4K1/1P4n1/7b/8 b - - 4 43	d7e8 g6g7 e8f7 d5d6 g3h5 d6d7 h5g7 d7d8q	2638	87	16,3,1,28,14	308
+AcVVk	8/8/p1p1k3/Pp2P1Kp/1P5P/8/8/8 w - - 5 42	g5h5 c6c5 h5g5 c5b4 h4h5 b4b3 h5h6 b3b2 h6h7 b2b1q h7h8q b1f5 g5h4 f5e4 h4g3 e4e5 h8e5 e6e5	2671	82	16,3,1,24,28,14	3246
+zV3qn	8/8/3q2p1/p1p3k1/4P3/2QP3P/6P1/6K1 w - - 1 38	e4e5 d6d4 c3d4 c5d4 g2g4 a5a4 h3h4 g5g4 e5e6 a4a3 e6e7 a3a2 e7e8q a2a1q	2654	88	16,3,1,28,38,25,14	318
+L8QUa	8/8/5p2/p1K2k2/P1P5/8/8/8 b - - 0 48	f5e4 c5d6 f6f5 c4c5 f5f4 c5c6 f4f3 c6c7 f3f2 c7c8q f2f1q c8e8	2630	88	16,3,1,24,28,25,14	606
+FDj4W	4r3/P4kpp/2p2p2/2Pp4/3B4/3q1PPb/1Q5P/R5K1 b - - 0 32	e8e2 a7a8q e2b2 a1a7 f7g6 a8e8 g6h6 d4e3 g7g5 e8f8	2648	85	16,4,1,28,14	1113
+jiFyv	3r4/r5kp/1P2Q1p1/p7/P2q3n/3P4/1P3P1P/2R2R1K b - - 0 29	a7b7 c1c7 b7c7 b6c7 d4f4 e6e5 f4e5 c7d8q	2647	91	16,4,2,28,14	411
+OJfZ5	8/7P/bP1k4/pR6/P2b4/3Kp3/8/8 b - - 3 47	a6b5 d3d4 e3e2 b6b7 e2e1q b7b8q	2661	94	16,35,3,1,26,5,28	653
+TDZcz	8/4n3/3K4/6pk/1P6/P6P/8/8 b - - 3 57	e7f5 d6c5 h5h4 b4b5 h4h3 b5b6 g5g4 b6b7 g4g3 b7b8q	2639	85	16,3,18,1,43,7,28,25,14	1328
+6qHBY	8/p2P2pk/1p2N1pp/8/1P2qP2/6P1/P2R3P/6K1 b - - 4 41	e4e3 g1f1 e3d2 d7d8q d2c1 f1f2 c1c2 f2e3	2666	84	16,4,18,1,28,14	501
+0efCP	8/PK6/3Rn2p/5k2/1P4p1/8/8/r7 b - - 1 44	h6h5 d6d5 f5g6 d5a5 a1f1 a7a8q	2602	82	16,4,1,5,28	1453
+isxGF	8/p2kr2P/3p4/1Q6/5P1P/1p6/1qbK4/2R5 b - - 1 33	d7e6 h7h8q b2h8 c1e1	2625	88	16,3,1,7,37,28,0	439
+nBHKU	6k1/2RPq1p1/3P4/2K4p/8/2P5/8/8 b - - 0 39	e7e3 c5b5 e3e5 c7c5 e5d6 c5c8 g8h7 d7d8q	2657	83	16,3,18,1,28,47,14	543
+IKPSf	8/8/3Q4/1p6/2kpKPP1/2b5/1p6/8 w - - 0 48	d6c6 c4b4 c6d6 b4a4 d6a6 c3a5 e4d4 b2b1q	2680	89	16,4,1,28,14	541
+fJ1JK	8/8/4p3/4k1p1/6P1/K7/P7/8 b - - 0 52	e5d4 a3b2 e6e5 a2a4 d4e3 a4a5 e5e4 a5a6 e3f2 a6a7 e4e3 a7a8q	2656	83	16,3,1,24,28,25,14	522
+3tggS	5B2/3k4/3P4/3R4/5Kp1/5p1p/5P2/6r1 w - - 2 62	f8g7 g4g3 f4f3 g3g2 g7e5 g1h1 e5g3 g2g1q	2661	90	16,33,3,1,28,25,14	1261
+MQHUa	8/5R2/4K3/3p4/6p1/6kp/2P5/8 w - - 0 51	e6d5 g3h2 c2c4 g4g3 c4c5 g3g2 c5c6 g2g1q	2628	91	16,3,1,28,20,14	1820
+yCiWx	8/1b5p/1P4pP/2P1p3/8/3k2K1/5B2/8 b - - 3 88	e5e4 g3f4 e4e3 f2e3 g6g5 f4e5 d3e3 e5d6 g5g4 c5c6 g4g3 c6b7 g3g2 b7b8q	2686	87	16,35,3,1,28,12,14	1512
+RjflT	8/N7/8/8/2p3p1/6K1/PPk2P2/3b4 w - - 1 54	a2a4 c2b2 a7b5 d1a4 b5d6 c4c3 d6c4 b2a1 c4e3 a4d1 e3d1 c3c2 d1e3 c2c1q	2697	90	16,3,17,1,28,25,14	497
+xtOsO	8/5R2/6p1/1p2P1k1/4R3/1P3Prp/5r2/7K w - - 0 44	e4e1 g3g2 e1g1 g2g1 h1g1 h3h2 g1f2 h2h1q	2602	88	16,22,3,21,1,27,28,25,20,14	3028
+qHqqJ	8/8/4p2p/1k1pPP2/3K4/8/8/8 b - - 0 47	e6f5 e5e6 b5c6 d4e5 d5d4 e5f6 d4d3 e6e7 d3d2 e7e8q	2694	87	16,3,1,24,28,14	439
+oecil	8/4PRp1/5Npk/4K3/8/p7/8/3r4 w - - 2 46	f6e4 a3a2 e5e6 a2a1q f7f2 a1a6 e6f7 a6c4 f7f8 c4e4	2612	82	16,3,1,8,28,14	610
+xkk60	8/8/6pk/3Q4/4BK1P/p7/5q1P/8 w - - 14 68	f4e5 a3a2 e5e6 a2a1q d5g5 h6g7	2633	87	16,3,1,5,28	619
+uHn6z	7k/1p6/1p2q1pp/1P6/P1p5/2P1p3/1KB1Q3/8 w - - 0 44	e2f3 e3e2 c2g6 e6e7 g6c2 e2e1q	2607	78	16,3,1,5,28,25	908
+WtMkn	8/7p/4p2P/P1p3p1/P1Pb1k2/3Kp3/5p2/7R w - - 0 47	d3e2 g5g4 a5a6 g4g3 a6a7 g3g2 a7a8q g2g1n h1g1 f2g1q	2693	100	16,3,1,27,28,25,71,14	1443
+NvGxZ	8/4k3/4n1p1/PK6/4pp2/1P6/2P1N3/8 w - - 0 47	a5a6 f4f3 e2c3 e6c7 b5c6 f3f2 c6c7 f2f1q	2679	91	16,3,1,43,28,14	563
+zlP93	3Q4/2Rb1p1k/1p2p2p/p3P2q/1P1N4/P6p/5P2/6K1 w - - 0 32	d4e2 h5g4 g1f1 h3h2 d8a8 g4h3 f1e1 h2h1q a8h1 h3h1	2696	91	16,33,3,1,8,7,28,14	396
+JyS9O	8/8/8/2k2p2/4p3/1P2KpP1/P4P2/8 w - - 1 44	e3f4 c5d4 b3b4 d4d3 b4b5 e4e3 b5b6 e3f2 b6b7 f2f1q b7b8q f1c1	2665	85	16,3,1,24,28,14	391
+etxU3	6Q1/5P2/7q/8/8/6PK/1kp4P/8 w - - 1 64	h3g2 c2c1q g8b8 b2a2 b8a8 c1a3	2695	97	16,3,18,1,5,28,38	588
+rGJqu	8/8/8/8/3kb2p/3p4/7K/5R2 w - - 10 52	f1f4 d3d2 f4f1 e4f5 f1f5 d2d1q	2641	87	16,3,21,1,5,28,25	562
+WaLRF	6k1/6p1/4P2p/3Q4/p7/1p5P/Pq4P1/6K1 b - - 0 30	b3a2 e6e7 g8h7 e7e8q b2b6 g1h2	2662	90	16,3,18,17,30,1,5,28,38	897
+j2s07	8/6Kp/6pP/8/p7/Pk6/8/8 b - - 6 50	b3a3 g7h7 a3b2 h7g8 b2b1 h6h7 a4a3 h7h8q a3a2 h8h1	2603	85	16,3,1,24,28,14	1091
+E7hU5	2kr1r2/pp3p1Q/4P3/2p1P3/4P3/8/PqPp2PP/2R2RK1 w - - 0 21	c1b1 f7e6 b1b2 f8f1 g1f1 d2d1q	2613	87	16,22,3,17,1,13,5,28,12	590
+JQHYK	8/2B4p/2p1p1k1/1pP5/p1pPp3/P1P1P3/5K1P/8 w - - 2 36	f2g3 b5b4 d4d5 b4a3 d5d6 a3a2 d6d7 a2a1q	2695	89	16,35,3,1,28,14	413
+p2Bmm	8/2p5/R4P2/2b4p/8/1pk4K/8/8 w - - 0 46	f6f7 b3b2 a6c6 b2b1q c6c5 c3b4 f7f8q b1h1 h3g3 h1g1	2629	89	16,3,18,1,27,28,14	1503
+tp1gv	8/8/1p1KP1k1/p1p3P1/P1q5/1P6/8/8 b - - 0 53	c4e6 d6e6 b6b5 a4b5 a5a4 b5b6 a4a3 b6b7 a3a2 b7b8q a2a1q b8g8	2679	82	16,3,1,26,28,14	346
+O0ijR	1R6/4kp2/7P/3pp3/q1pP3P/p1P5/2R2P2/1K6 b - - 0 36	e5d4 h6h7 a3a2 c2a2 a4d1 b1b2 d4c3 b2a3 c3c2 h7h8q c2c1q a3b4 d1b3 b4c5	2614	98	16,3,1,7,28,47,14	329
+nBbXp	4R3/8/PPKp4/3P1k2/5p2/8/6p1/1r6 w - - 0 50	a6a7 b1b6 c6b6 g2g1q	2628	85	16,4,22,1,28,20,0	434
+MVhZx	7k/2p3p1/1p1p4/1P1P3p/2PQP1PP/6K1/5P2/6q1 w - - 3 40	g3f3 h5g4 f3e2 g4g3 d4e3 g3g2 e3g5 g1f1 e2f3 g2g1n	2670	96	16,3,1,28,38,71,14	4269
+XJpCm	8/2p5/2K5/5p2/2P2k2/1P5p/7P/8 w - - 0 53	b3b4 f4e4 b4b5 f5f4 c6c7 f4f3 b5b6 f3f2 b6b7 f2f1q b7b8q f1c4	2684	98	16,3,1,24,28,25,14	817
+749WE	8/5b1p/5kp1/5p2/3N4/5P2/rp2B1PP/1R3K2 w - - 0 40	f3f4 a2a1 e2d3 f7a2 b1e1 a2c4 d3c4 a1e1 f1e1 b2b1q	2686	85	16,22,33,3,1,15,28,14	508
+LuYp1	8/2p2k2/6RP/6P1/5PK1/3p4/8/2r5 w - - 1 53	g6f6 f7e7 h6h7 d3d2 g4f5 d2d1q f6e6 e7d7 h7h8q d1d3 e6e4 c1c5	2693	95	16,3,18,1,28,20,14	423
+Cj1iU	8/5pkp/4p1p1/p1P5/5P2/1P5P/3n2BK/8 b - - 0 34	d2b3 c5c6 a5a4 g2e4 a4a3 e4b1 b3d2 c6c7 d2b1 c7c8q	2659	82	16,4,1,28,14	1039
+kggZw	8/p7/1p3kp1/2p5/P1PpK3/3P2P1/2P5/8 b - - 3 44	f6g5 e4d5 g5g4 d5c6 g6g5 c6b7 g4g3 b7a7 g3f2 a7b6 g5g4 a4a5 g4g3 a5a6 g3g2 a6a7 g2g1q a7a8q g1b1 b6c5	2687	87	16,3,1,24,28,25,14	2318
+8xsyb	8/8/5pb1/p2kp1p1/P5P1/1PK4P/8/3N4 w - - 0 47	b3b4 a5b4 c3b4 d5d4 a4a5 g6d3 d1c3 e5e4 c3b5 d3b5 b4b5 e4e3 a5a6 e3e2 a6a7 e2e1q a7a8q e1b1	2661	92	16,3,1,7,28,25,14	1110
+IXFQH	2R5/8/4p2P/8/5PK1/3k4/2p5/4r3 w - - 2 58	g4g5 c2c1q c8c1 e1c1 f4f5 c1c5 g5g6 c5f5 h6h7 f5f8	2673	91	16,3,18,1,15,28,14	522
+d1Rys	8/1p6/p7/k4p2/P1KP4/4P3/8/8 b - - 0 55	a5a4 d4d5 b7b5 c4d4 b5b4 d5d6 b4b3 d4c3 a4a3 d6d7 b3b2 d7d8q	2639	87	16,3,18,1,24,28,25,14	2026
+h4pDi	8/8/1P2n2k/4P2P/4K1p1/8/8/8 b - - 0 66	h6h5 e4f5 e6d4 f5f6 g4g3 b6b7 d4c6 e5e6 h5h4 e6e7 g3g2 e7e8q	2622	99	16,3,18,1,43,28,14	2054
+uiSi2	8/8/3b4/1K1B2p1/P1P3kp/8/8/8 b - - 0 54	g4f5 a4a5 h4h3 a5a6 d6b8 b5b6 g5g4 b6b7 g4g3 b7b8 g3g2 a6a7 g2g1q a7a8q	2676	86	16,35,3,1,28,25,14	312
+gcJMA	8/5pkp/1PBR3b/K7/7r/8/8/8 b - - 0 50	h4h2 b6b7 h2a2 c6a4 a2b2 a4b5 h6f4 b7b8q	2657	99	16,3,18,1,28,25,14	400
+Nrdyk	8/5p1k/2qP2bp/1p3P2/8/3Q2P1/7K/8 b - - 0 47	g6h5 d6d7 h5e2 d3d4 c6c2 d7d8q e2f3 d4d2	2659	88	16,3,18,1,28,25,14	1736
+BIAgD	2r1qbk1/1R1R1b1p/2p2pp1/Q2n4/P2P4/2p2BP1/5PNP/6K1 w - - 0 27	h2h4 c8a8 f3d5 a8a5 d5f7 e8f7 d7f7 c3c2 g2e3 c2c1q	2668	88	16,4,2,28,12,36,14	840
+ispWZ	3rk3/1RRb4/P3p3/8/2BP1p2/2P2P1p/2r5/4K3 w - - 0 37	a6a7 h3h2 c7d7 h2h1q c4f1 h1h4	2639	82	16,4,1,27,5,28	402
+thG3O	8/5pk1/R7/5PK1/8/7p/6b1/8 w - - 0 45	f5f6 g7g8 a6a2 h3h2 a2g2 h2h1q	2641	88	16,3,18,1,5,28	565
+YhIXH	5rnk/5p1p/3p2p1/1b1P1NQN/1p2P1P1/2p2P1P/1P3RK1/q7 w - - 0 34	h5f6 c3b2 g5h4 h7h5 f6h5 g6g5 h4g5 b2b1q	2692	83	16,3,2,28,14	539
+3NG9D	k7/b7/7R/8/6p1/7p/8/1K6 w - - 0 50	b1c2 a7b8 c2d3 g4g3 h6h3 g3g2 h3e3 g2g1q	2646	82	16,3,1,28,25,14	383
+BbDAe	8/4k3/8/2pPpP2/p3K3/8/1P6/8 b - - 1 48	e7d6 f5f6 c5c4 e4f5 a4a3 b2a3 c4c3 f6f7 d6e7 f5g6 c3c2 d5d6 e7e6 f7f8q	2690	90	16,3,21,1,24,28,14	2197
+eqwdg	8/8/8/5p1p/3K1P1k/4P3/8/8 w - - 0 56	d4e5 h4g3 e5f5 h5h4 f5e6 h4h3 f4f5 h3h2 f5f6 h2h1q	2632	90	16,3,1,24,28,25,14	1763
+AdTtG	8/8/8/3p2k1/4p1P1/4P1K1/8/8 b - - 1 53	g5f6 g3f4 f6e6 g4g5 e6d6 g5g6 d6e6 f4g5 d5d4 g5h6 d4e3 g6g7 e3e2 g7g8q	2674	90	16,3,1,24,28,25,14,39	319
+Dj7gT	6k1/5pp1/7p/pNP5/8/2R1KP1n/r7/8 b - - 0 35	a2b2 c5c6 b2b5 c6c7 b5e5 e3d2 h3f4 c7c8q	2635	85	16,3,18,1,28,12,14	1175
+zGc4G	8/2p5/3k1p1p/2b1pPpP/2P3P1/p4P2/P1K2B2/8 w - - 2 38	f2c5 d6c5 c2c3 c7c6 c3b3 c5d4 b3a3 d4e3 a3b3 e3f3 a2a4 e5e4 a4a5 e4e3 a5a6 e3e2 a6a7 e2e1q	2646	88	16,3,1,7,28,25,14,39	1965
+XA2aZ	4r3/1P3k2/7p/2P3p1/3K4/8/5p2/1R6 b - - 1 48	g5g4 c5c6 e8e1 b7b8q f2f1q b8c7 f7g6 c7d6	2613	89	16,3,1,27,28,20,14	492
+EE3pv	8/7N/4k3/p7/r2b1P2/6P1/5P1P/3R2K1 w - - 0 40	h2h4 a4a1 d1a1 d4a1 h7g5 e6d5 g1f1 a5a4 g5f3 a1c3 f1e2 a4a3 e2d3 a3a2 d3c3 a2a1q	2687	88	16,4,1,15,28,25,14	2985
+uBrot	8/3k4/1Pb1p3/2KpP2p/3Pp2P/4P1p1/8/5B2 b - - 1 42	c6a4 f1h3 a4c6 h3e6 d7e6 c5c6 g3g2 b6b7 g2g1q b7b8q	2672	95	16,35,3,21,1,28,14,39	535
+MoYho	8/4Qpk1/6p1/3Pp1Pp/2P1P2P/5P2/1r6/1q2NK2 b - - 3 55	b2b6 d5d6 b1b4 e7f6 g7g8 d6d7 b4c4 f1g2 c4e2 g2h3 b6f6 d7d8q g8h7 d8f6	2653	90	16,3,1,8,7,28,12,14	2021
+MlnV3	8/8/3BP3/5k2/5P1p/1r6/6K1/8 b - - 0 45	f5g4 e6e7 h4h3 g2f2 b3b2 f2e3 b2b1 d6e5 b1e1 e3f2 h3h2 e7e8q	2660	86	16,4,18,1,28,25,14	850
+uKBW0	8/1p3r1k/1BP4p/2QnP3/4p3/5q2/3K1P2/3R4 b - - 0 36	f3d3 d2c1 d5f4 c6c7 f4e2 c1b2 d3d1 c7c8q	2653	85	16,4,1,28,14	508
+DD92d	5k2/8/3N1PP1/p6K/r7/8/8/8 b - - 0 43	a4a1 g6g7 f8g8 d6e4 g8f7 e4g5 f7f6 g7g8q	2667	86	16,3,21,1,27,28,25,14	704
+YUkQh	6R1/4P3/8/8/8/4K2k/r5p1/8 b - - 0 63	a2a1 e7e8q a1e1 e3f3 e1e8 g8e8 g2g1n f3f2	2662	88	16,3,18,1,28,14	650
+NIozC	8/4k3/1p4P1/2p3Kp/p1n5/P7/1P4B1/8 b - - 2 48	e7f8 g5h6 c4e3 g2h3 e3d5 g6g7 f8f7 h3e6 f7e6 g7g8q	2656	87	16,22,3,21,1,27,28,25,14	1016
+yO6Pu	8/8/2p3p1/2Pk2P1/1K2p2P/P7/8/8 w - - 0 51	a3a4 e4e3 b4c3 d5e4 h4h5 e4f3 h5g6 e3e2 c3d2 f3f2 g6g7 e2e1q	2660	88	16,3,1,24,28,14	1152
+L54H4	8/2b5/K1P5/8/5p2/3k2p1/6P1/6B1 w - - 2 42	g1b6 c7b6 a6b6 f4f3 b6a5 f3g2 c6c7 g2g1q	2639	93	16,35,3,1,7,28,14	1066
+qMs8N	8/b3k3/P3Pp2/3K1P2/5P1B/6p1/8/8 w - - 0 61	h4f6 e7f6 d5d6 g3g2 e6e7 g2g1q	2694	92	16,35,3,1,26,5,7,28	430
+FQLmp	6k1/1B3ppp/8/1Pb1p3/2p5/3pP1B1/P4PPP/5K2 w - - 0 29	f1e1 c4c3 g3e5 c3c2 e1d2 c5a3 d2d3 c2c1q	2636	85	16,4,35,1,28,25,14	856
+uEDIq	8/8/p2k1p2/3P1ppp/2K5/P5PP/5P2/8 w - - 0 37	f2f3 g5g4 f3g4 h5g4 h3h4 f5f4 h4h5 f4g3 h5h6 g3g2 h6h7 g2g1q	2683	93	16,4,1,24,28,14	734
+Uu8U1	1r6/3Pk3/4P1p1/3K3p/3R4/p6P/8/8 b - - 3 57	b8a8 d4f4 a8a5 d5c6 a3a2 f4f7 e7e6 d7d8q a5a6 c6b5	2694	85	16,3,18,21,1,27,28,25,20,14	506
+SntCO	8/8/2k3p1/1pp2p1p/P3p2P/1PK3P1/5P2/8 b - - 0 44	b5b4 c3c4 g6g5 h4g5 h5h4 g5g6 h4h3 g6g7 h3h2 g7g8q	2651	91	16,4,18,1,24,28,14	483
+c9uU5	8/8/8/3KBn1p/4p3/5k1P/5P2/8 w - - 2 46	e5d4 f5d4 d5d4 h5h4 d4e5 f3g2 e5e4 g2h3 e4f3 h3h2 f3g4 h4h3 f2f4 h2g2 f4f5 h3h2 f5f6 h2h1q	2661	93	16,3,1,28,25,14	752
+77AfD	8/8/p6P/6R1/k2NK3/rp6/6P1/8 w - - 2 41	d4c6 b3b2 g5a5 a4b3 c6d4 b3c4 a5a3 b2b1q	2678	90	16,3,1,28,14	1605
+covoo	2b1k3/4P1p1/2p2pN1/3p1PP1/1p1P1R2/8/3r4/6K1 b - - 0 46	b4b3 f4h4 d2e2 h4h8 e8d7 h8d8 d7c7 g6e5 b3b2 d8c8 c7b7 c8b8 b7b8 e7e8q	2665	95	16,22,3,1,27,28,25,14	471
+blvWv	3R4/p3P1pk/7p/P4p2/1p2b2P/1P2PpP1/6r1/5K2 b - - 3 37	e4b7 d8d6 g2c2 e7e8q c2c1 f1f2	2602	80	16,3,1,5,28	395
+oyrdA	1k1r2r1/1p1n1QP1/1q2p2B/2b2p2/p7/P7/1PR2PP1/2R3K1 b - - 0 31	b8a8 h6g5 d7e5 g5d8 g8d8 g7g8q e5f7 g8f7	2669	100	16,4,2,28,14	1102
+VlIys	2r1k2r/4bp1p/p1bP1p2/5P2/2p1N1PP/P1N2Q2/1PP4q/2K1R3 b k - 2 22	e7d8 e4f6 e8f8 d6d7 c6f3 d7c8q	2609	88	16,3,46,5,2,15,28	539
+t6yDv	8/4P1R1/p2k4/5K2/5P2/rp6/8/8 b - - 0 56	b3b2 e7e8q b2b1q f5f6 b1a1 f6f7	2635	83	16,3,18,1,5,28	312
+XL0LP	8/7p/4K2P/3p4/3k1P2/8/8/8 b - - 0 48	d4e4 f4f5 d5d4 f5f6 d4d3 f6f7 d3d2 f7f8q d2d1q f8f5 e4e3 f5e5 e3f2 e5h2	2641	87	16,3,1,24,28,25,14	488
+HRUrX	8/8/3p4/3Pk3/1pP2p2/pP3K2/P7/8 w - - 0 49	f3g4 e5e4 c4c5 d6c5 d5d6 f4f3 g4g3 e4e3 d6d7 f3f2 d7d8q f2f1q	2672	92	16,3,1,24,28,14	403
+rUyK7	8/6k1/7p/3K1P2/2pP4/B1p5/Pn6/8 b - - 0 39	h6h5 d5e6 b2d3 f5f6 g7g6 a3c1 d3c1 f6f7 c1d3 f7f8q	2659	83	16,3,1,27,28,25,12,14	1256
+w9eVQ	8/5pkp/2Q3p1/P1p5/3p4/3q3P/1P4PK/8 b - - 1 36	c5c4 a5a6 d3e3 a6a7 e3e5 g2g3 d4d3 a7a8q d3d2 c6f3	2652	91	16,3,18,1,28,38,14	1751
+47IRQ	8/5p1k/5Kp1/7p/2Q2P2/8/6qP/8 b - - 3 59	g2b7 c4f7 b7f7 f6f7 h5h4 h2h3 h7h6 f7g8 h6h5 g8h7 g6g5 f4f5 g5g4 f5f6 g4h3 f6f7 h5g4 f7f8q	2689	93	16,3,1,28,38,25,14,39	957
+Nkx6g	8/8/1p6/1P1P1k2/2P1p3/6p1/4K3/8 w - - 1 48	e2e3 f5g4 d5d6 g3g2 e3f2 g4h3 d6d7 e4e3 f2f3 g2g1q	2687	99	16,3,21,1,27,24,28,14	1810
+acYvg	1Q6/B5kp/3p3r/4q1p1/6P1/1B2p1P1/1P2NbK1/R2Q4 w - - 1 32	b8d6 e5e4 g2f1 h6h1 e2g1 e3e2 f1f2 e2e1q d1e1 h1h2 f2f1 e4g2	2689	97	16,8,6,56,2,28,12,14	2126
+OBWUp	4rB2/1p1k2P1/p1p3r1/7p/3P1P2/1P3Kp1/1P6/7R b - - 1 34	d7e6 f4f5 e6f5 h1h5 f5f6 h5h6 g6h6 g7g8q	2639	82	16,4,22,21,1,27,28,14	1392
+YIhSP	8/5P1p/6pk/P2P4/1P3P1P/2r5/4q1B1/6RK b - - 0 47	e2g4 f7f8q h6h5 g1f1 g4h4 h1g1	2610	86	16,3,1,5,28,25	435
+xZcEF	8/1p6/p7/8/3pk2P/1R2p2K/P5P1/1Br5 b - - 7 49	c1b1 b3b1 e3e2 h4h5 d4d3 h5h6 d3d2 h6h7 e2e1q h7h8q e1b1 h8h7 e4e3 h7b1	2611	81	16,3,1,26,28,25,20,29,14	792
+PeLZl	5rk1/5pP1/4p3/1p1pP2P/3P4/q1r2N2/3QKP2/7R b - - 0 29	f8c8 h5h6 c3c2 h6h7 g8g7 h7h8q c8h8 h1g1 g7f8 d2c2	2652	85	16,3,1,28,12,14	1237
+asnYu	8/pp6/3p4/3P4/P1Pk1p2/1P2p3/4K3/8 b - - 0 41	d4c3 c4c5 c3d4 c5c6 f4f3 e2f3 d4d3 c6c7 e3e2 c7c8q	2675	86	16,3,1,24,28,14	959
+8Yd8Z	rn3r1k/5p1P/p2p2p1/1p1P1bN1/1Q1Bp1p1/P7/2q1BP2/2b1K2R b K - 1 21	f7f6 d4f6 f8f6 g5f7 f6f7 b4d4 f7g7 d4g7 h8g7 h7h8q g7f7 h1h7	2647	85	16,22,27,13,6,56,2,28,12,14	8212
+Rpl9G	5k2/2Q5/6p1/2p5/6p1/1P1b2P1/P2pr3/6K1 w - - 2 47	c7c5 f8g7 c5c3 g7h7 c3d3 e2e1 g1f2 d2d1q d3d1 e1d1	2672	85	16,3,18,1,27,7,28,12,14	441
+7LnOw	r2b3k/pp1B2p1/n5q1/3p2Pp/P6P/2p5/1P2Q3/R3K2R w KQ - 0 25	d7e8 c3b2 e8g6 b2a1q e1f2 a1d4 f2g2 d4g4 e2g4 h5g4	2605	94	16,4,27,2,28,14	1483
+6oxPF	1r2r1k1/8/2p2PPP/3bPP2/5K2/8/p7/R7 b - - 2 44	b8b1 e5e6 d5e6 f5e6 e8e6 f6f7 g8f8 h6h7 e6g6 h7h8q	2648	88	16,3,1,27,28,14	1272
+WWnzh	3r4/PR3pk1/6p1/2r4p/4R2P/2p3P1/2K1PP2/8 w - - 2 35	b7b8 d8d2 c2b3 d2b2 b3a3 c3c2 b8b2 c2c1q	2631	85	16,3,1,27,28,20,14	455
+2MM8L	4r3/2P1P3/8/8/2K4p/6k1/1P4p1/4R3 w - - 0 53	c4d5 h4h3 d5c6 h3h2 c6d7 h2h1q e1h1 g2h1q d7e8 h1c6	2696	93	16,3,1,28,20,14	498
+l1rba	6k1/5pp1/3P3p/8/4P3/5N1P/1pr1bqP1/1Q4RK w - - 3 41	d6d7 e2f3 b1c2 f3g2 g1g2 f2c2 d7d8q g8h7 g2c2 b2b1q h1g2 b1c2	2635	84	16,3,1,8,28,14	1513
+ZPDnu	8/1p6/4p3/4PpKp/PPk4P/8/8/8 b - - 2 40	c4b4 g5h5 b4a4 h5g5 b7b5 h4h5 b5b4 h5h6 b4b3 h6h7 b3b2 h7h8q b2b1q h8e8 b1b5 e8e6	2603	94	16,3,1,24,28,25,14	874
+eb5pV	8/6p1/4p3/8/3K2Pk/3P3P/8/8 b - - 3 41	h4h3 g4g5 h3g4 d4e5 g4g5 d3d4 g5h4 e5e6 g7g5 d4d5 g5g4 d5d6 g4g3 d6d7 g3g2 d7d8q	2661	85	16,3,1,24,28,25,14	1918
+MaJmX	8/pQP1bk1p/4p3/4Pp1K/5P2/6P1/P1r4p/8 w - - 0 35	g3g4 c2c1 g4f5 h2h1q b7h1 c1h1	2658	90	16,3,1,5,28	357
